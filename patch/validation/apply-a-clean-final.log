@@ -1,0 +1,4 @@
+patching file bolt/include/bolt/Core/BinaryFunction.h
+patching file bolt/lib/Core/BinaryEmitter.cpp
+patching file bolt/lib/Core/BinaryFunction.cpp
+patching file bolt/lib/Rewrite/DWARFRewriter.cpp

@@ -1,0 +1,279 @@
+warning: could not convert 'main' from the host encoding (ANSI_X3.4-1968) to UTF-32.
+This normally should not happen, please file a bug report.
+
+Program stopped.
+0x0000729ddfd43540 in ?? () from /lib64/ld-linux-x86-64.so.2
+LOAD_BASE 0x560aca600000
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+OBS CodeGen-hot 0x8b9c550 RDI 0x560af56ebb00 RSI 0x560af5741d08 ZF 0
+x/i $pc
+=> 0x560ad319c550 <_ZN5clang7CodeGen12CodeGenTypes24arrangeGlobalDeclarationENS_10GlobalDeclE+16>:	cmp    $0x27,%eax
+info scope *$pc
+Scope for *$pc:
+Symbol this is multi-location:
+  Range 0x560ad319c540-0x560ad319c55a: a variable in $rdi
+, length 8.
+Symbol GD is multi-location:
+  Range 0x560ad319c540-0x560ad319c55a: a variable in $rsi [8-byte piece], and a variable in $rdx [4-byte piece]
+, length 16.
+info args
+this = 0x560af56ebb00
+GD = {Value = {Value = {Data = "\b\035t\365\nV\000"}}, MultiVersionIndex = 0}
+info locals
+No locals.
+info frame
+Stack level 0, frame at 0x7ffd3dd12320:
+ rip = 0x560ad319c550 in clang::CodeGen::CodeGenTypes::arrangeGlobalDeclaration (/home/yyliu/project/pass-design/source/llvm-project-8dba343b74e73d6645f3214acedeaeb4455ed8d5/clang/lib/CodeGen/CGCall.cpp:643); saved rip = 0x560ad32254e0
+ called by frame at 0x7ffd3dd123f0
+ source language c++.
+ Arglist at 0x7ffd3dd12310, args: this=0x560af56ebb00, GD=...
+ Locals at 0x7ffd3dd12310, Previous frame's sp is 0x7ffd3dd12320
+ Saved registers:
+  rip at 0x7ffd3dd12318
+info registers rdi rsi eflags
+rdi            0x560af56ebb00      94605067336448
+rsi            0x560af5741d08      94605067689224
+eflags         0x206               [ PF IF ]
+bt 4
+#0  0x0000560ad319c550 in clang::CodeGen::CodeGenTypes::arrangeGlobalDeclaration (this=0x560af56ebb00, GD=...) at /home/yyliu/project/pass-design/source/llvm-project-8dba343b74e73d6645f3214acedeaeb4455ed8d5/clang/lib/CodeGen/CGCall.cpp:643
+#1  0x0000560ad32254e0 in clang::CodeGen::CodeGenModule::SetFunctionAttributes(clang::GlobalDecl, llvm::Function*, bool, bool) ()
+#2  0x0000560ad3036635 in clang::CodeGen::CodeGenModule::GetOrCreateLLVMFunction(llvm::StringRef, llvm::Type*, clang::GlobalDecl, bool, bool, bool, llvm::AttributeList, clang::CodeGen::ForDefinition_t) ()
+#3  0x0000560ad3036365 in clang::CodeGen::CodeGenModule::getAddrAndTypeOfCXXStructor(clang::GlobalDecl, clang::CodeGen::CGFunctionInfo const*, llvm::FunctionType*, bool, clang::CodeGen::ForDefinition_t) ()
+VALUE CodeGen-hot this 0x560af56ebb00 MATCH
+print this
+$1 = (clang::CodeGen::CodeGenTypes *) 0x560af56ebb00
+print this@entry
+DW_OP_entry_value resolving cannot find DW_TAG_call_site 0x560ad32254e0 in clang::CodeGen::CodeGenModule::SetFunctionAttributes(clang::GlobalDecl, llvm::Function*, bool, bool)
+CALLER clang::CodeGen::CodeGenModule::SetFunctionAttributes(clang::GlobalDecl, llvm::Function*, bool, bool) 0x560ad32254e0
+No symbol table info available.
+OBS CodeGen-tail 0x8b9c555 RDI 0x560af56ebb00 RSI 0x560af5741d08 ZF 1
+x/i $pc
+=> 0x560ad319c555 <_ZN5clang7CodeGen12CodeGenTypes24arrangeGlobalDeclarationENS_10GlobalDeclE+21>:	jmp    0x560ad319ba40 <_ZN5clang7CodeGen12CodeGenTypes29arrangeCXXStructorDeclarationENS_10GlobalDeclE>
+info scope *$pc
+Scope for *$pc:
+Symbol this is multi-location:
+  Range 0x560ad319c540-0x560ad319c55a: a variable in $rdi
+, length 8.
+Symbol GD is multi-location:
+  Range 0x560ad319c540-0x560ad319c55a: a variable in $rsi [8-byte piece], and a variable in $rdx [4-byte piece]
+, length 16.
+info args
+this = 0x560af56ebb00
+GD = {Value = {Value = {Data = "\b\035t\365\nV\000"}}, MultiVersionIndex = 0}
+info locals
+No locals.
+info frame
+Stack level 0, frame at 0x7ffd3dd12320:
+ rip = 0x560ad319c555 in clang::CodeGen::CodeGenTypes::arrangeGlobalDeclaration (/home/yyliu/project/pass-design/source/llvm-project-8dba343b74e73d6645f3214acedeaeb4455ed8d5/clang/lib/CodeGen/CGCall.cpp:643); saved rip = 0x560ad32254e0
+ called by frame at 0x7ffd3dd123f0
+ source language c++.
+ Arglist at 0x7ffd3dd12310, args: this=0x560af56ebb00, GD=...
+ Locals at 0x7ffd3dd12310, Previous frame's sp is 0x7ffd3dd12320
+ Saved registers:
+  rip at 0x7ffd3dd12318
+info registers rdi rsi eflags
+rdi            0x560af56ebb00      94605067336448
+rsi            0x560af5741d08      94605067689224
+eflags         0x246               [ PF ZF IF ]
+bt 4
+#0  0x0000560ad319c555 in clang::CodeGen::CodeGenTypes::arrangeGlobalDeclaration (this=0x560af56ebb00, GD=...) at /home/yyliu/project/pass-design/source/llvm-project-8dba343b74e73d6645f3214acedeaeb4455ed8d5/clang/lib/CodeGen/CGCall.cpp:643
+#1  0x0000560ad32254e0 in clang::CodeGen::CodeGenModule::SetFunctionAttributes(clang::GlobalDecl, llvm::Function*, bool, bool) ()
+#2  0x0000560ad3036635 in clang::CodeGen::CodeGenModule::GetOrCreateLLVMFunction(llvm::StringRef, llvm::Type*, clang::GlobalDecl, bool, bool, bool, llvm::AttributeList, clang::CodeGen::ForDefinition_t) ()
+#3  0x0000560ad3036365 in clang::CodeGen::CodeGenModule::getAddrAndTypeOfCXXStructor(clang::GlobalDecl, clang::CodeGen::CGFunctionInfo const*, llvm::FunctionType*, bool, clang::CodeGen::ForDefinition_t) ()
+VALUE CodeGen-tail this 0x560af56ebb00 MATCH
+print this
+$2 = (clang::CodeGen::CodeGenTypes *) 0x560af56ebb00
+print this@entry
+DW_OP_entry_value resolving cannot find DW_TAG_call_site 0x560ad32254e0 in clang::CodeGen::CodeGenModule::SetFunctionAttributes(clang::GlobalDecl, llvm::Function*, bool, bool)
+CALLER clang::CodeGen::CodeGenModule::SetFunctionAttributes(clang::GlobalDecl, llvm::Function*, bool, bool) 0x560ad32254e0
+No symbol table info available.
+OBS Parser-hot 0x8b500c3 RDI 0x560af5737e50 RSI 0x560af57691b8 ZF 0
+x/i $pc
+=> 0x560ad31500c3 <_ZN5clang6Parser33tryParseCXXPackIndexingExpressionENS_12ActionResultIPNS_4ExprELb1EEE+3>:	je     0x560ad370ffab <_ZN5clang6Parser33tryParseCXXPackIndexingExpressionENS_12ActionResultIPNS_4ExprELb1EEE+6029035>
+info scope *$pc
+Scope for *$pc:
+Symbol this is multi-location:
+  Range 0x560ad31500c0-0x560ad31500da: a variable in $rdi
+  Range 0x560ad370ff80-0x560ad370ffb2: a variable in $rdi
+  Range 0x560ad31500da-0x560ad31500de: a complex DWARF expression:
+     0: DW_OP_entry_value
+       2: DW_OP_reg5 [$rdi]
+     3: DW_OP_stack_value
+
+  Base address 0x910ffb2  Range 0x560ad370ffb2-0x560ad370ffb5: a variable in $rdi
+  Range 0x560ad370ffb5-0x560ad370ffcb: a variable in $rbx
+, length 8.
+Symbol PackIdExpression is multi-location:
+  Range 0x560ad31500c0-0x560ad31500da: a variable in $rsi
+  Range 0x560ad370ff80-0x560ad370ffb2: a variable in $rsi
+  Range 0x560ad31500da-0x560ad31500de: a complex DWARF expression:
+     0: DW_OP_entry_value
+       2: DW_OP_reg4 [$rsi]
+     3: DW_OP_stack_value
+
+  Base address 0x910ffb2  Range 0x560ad370ffb2-0x560ad370ffbb: a variable in $rsi
+  Range 0x560ad370ffbb-0x560ad370ffcb: a variable in $r14
+, length 8.
+Symbol E is multi-location:
+  Range 0x560ad31500c0-0x560ad31500da: a variable in $rsi
+  Range 0x560ad370ff80-0x560ad370ffb2: a variable in $rsi
+  Range 0x560ad31500da-0x560ad31500de: a variable in $rsi
+  Base address 0x910ffb2  Range 0x560ad370ffb2-0x560ad370ffbb: a variable in $rsi
+  Range 0x560ad370ffbb-0x560ad370ffcb: a variable in $r14
+, length 8.
+info args
+this = 0x560af5737e50
+PackIdExpression = {static UnsetValue = 0, static InvalidValue = 1, Value = 94605067850168}
+info locals
+E = {static UnsetValue = 0, static InvalidValue = 1, Value = 94605067850168}
+info frame
+Stack level 0, frame at 0x7ffd3dd15a90:
+ rip = 0x560ad31500c3 in clang::Parser::tryParseCXXPackIndexingExpression (/home/yyliu/project/pass-design/source/llvm-project-8dba343b74e73d6645f3214acedeaeb4455ed8d5/clang/lib/Parse/ParseExprCXX.cpp:685); saved rip = 0x560ad3150397
+ called by frame at 0x7ffd3dd16a40
+ source language c++.
+ Arglist at 0x7ffd3dd15a80, args: this=0x560af5737e50, PackIdExpression=...
+ Locals at 0x7ffd3dd15a80, Previous frame's sp is 0x7ffd3dd15a90
+ Saved registers:
+  rip at 0x7ffd3dd15a88
+info registers rdi rsi eflags
+rdi            0x560af5737e50      94605067648592
+rsi            0x560af57691b8      94605067850168
+eflags         0x206               [ PF IF ]
+bt 4
+#0  0x0000560ad31500c3 in clang::Parser::tryParseCXXPackIndexingExpression (this=0x560af5737e50, PackIdExpression=...) at /home/yyliu/project/pass-design/source/llvm-project-8dba343b74e73d6645f3214acedeaeb4455ed8d5/clang/lib/Parse/ParseExprCXX.cpp:685
+#1  0x0000560ad3150397 in clang::Parser::ParseCastExpression(clang::CastParseKind, bool, bool&, clang::TypoCorrectionTypeBehavior, bool, bool*) ()
+#2  0x0000560ad314fbcb in clang::Parser::ParseAssignmentExpression(clang::TypoCorrectionTypeBehavior) ()
+#3  0x0000560ad314fc09 in clang::Parser::ParseExpression(clang::TypoCorrectionTypeBehavior) ()
+VALUE Parser-hot this 0x560af5737e50 MATCH
+print this
+$3 = (clang::Parser *) 0x560af5737e50
+print this@entry
+DW_OP_entry_value resolving cannot find DW_TAG_call_site 0x560ad3150397 in clang::Parser::ParseCastExpression(clang::CastParseKind, bool, bool&, clang::TypoCorrectionTypeBehavior, bool, bool*)
+VALUE Parser-hot PackIdExpression 0x560af57691b8 MATCH
+print PackIdExpression
+$4 = {static UnsetValue = 0, static InvalidValue = 1, Value = 94605067850168}
+print PackIdExpression@entry
+DW_OP_entry_value resolving cannot find DW_TAG_call_site 0x560ad3150397 in clang::Parser::ParseCastExpression(clang::CastParseKind, bool, bool&, clang::TypoCorrectionTypeBehavior, bool, bool*)
+CALLER clang::Parser::ParseCastExpression(clang::CastParseKind, bool, bool&, clang::TypoCorrectionTypeBehavior, bool, bool*) 0x560ad3150397
+No symbol table info available.
+OBS Parser-cold-entry 0x910ff80 RDI 0x560af5737e50 RSI 0x560af57691b8 ZF 1
+x/i $pc
+=> 0x560ad370ff80 <_ZN5clang6Parser33tryParseCXXPackIndexingExpressionENS_12ActionResultIPNS_4ExprELb1EEE.cold>:	push   %r14
+info scope *$pc
+Scope for *$pc:
+Symbol clang::Parser::NextToken() is a function at address 0x560ad370ff80, length 1.
+Symbol this is multi-location:
+  Base address 0x910ff84  Range 0x560ad370ff84-0x560ad370ffab: a variable in $rdi
+  Range 0x560ad370ffb5-0x560ad370ffcb: a variable in $rbx
+, length 8.
+info args
+this = 0x560af5737e50
+PackIdExpression = {static UnsetValue = 0, static InvalidValue = 1, Value = 94605067850168}
+info locals
+E = {static UnsetValue = 0, static InvalidValue = 1, Value = 94605067850168}
+info frame
+Stack level 0, frame at 0x7ffd3dd15a90:
+ rip = 0x560ad370ff80 in clang::Parser::tryParseCXXPackIndexingExpression (/home/yyliu/project/pass-design/source/llvm-project-8dba343b74e73d6645f3214acedeaeb4455ed8d5/clang/lib/Parse/ParseExprCXX.cpp:686); saved rip = 0x560ad3150397
+ called by frame at 0x7ffd3dd16a40
+ source language c++.
+ Arglist at 0x7ffd3dd15a80, args: this=0x560af5737e50, PackIdExpression=...
+ Locals at 0x7ffd3dd15a80, Previous frame's sp is 0x7ffd3dd15a90
+ Saved registers:
+  rip at 0x7ffd3dd15a88
+info registers rdi rsi eflags
+rdi            0x560af5737e50      94605067648592
+rsi            0x560af57691b8      94605067850168
+eflags         0x246               [ PF ZF IF ]
+bt 4
+#0  clang::Parser::tryParseCXXPackIndexingExpression (this=0x560af5737e50, PackIdExpression=...) at /home/yyliu/project/pass-design/source/llvm-project-8dba343b74e73d6645f3214acedeaeb4455ed8d5/clang/lib/Parse/ParseExprCXX.cpp:686
+#1  0x0000560ad3150397 in clang::Parser::ParseCastExpression(clang::CastParseKind, bool, bool&, clang::TypoCorrectionTypeBehavior, bool, bool*) ()
+#2  0x0000560ad314fbcb in clang::Parser::ParseAssignmentExpression(clang::TypoCorrectionTypeBehavior) ()
+#3  0x0000560ad314fc09 in clang::Parser::ParseExpression(clang::TypoCorrectionTypeBehavior) ()
+VALUE Parser-cold-entry this 0x560af5737e50 MATCH
+print this
+$5 = (clang::Parser *) 0x560af5737e50
+print this@entry
+DW_OP_entry_value resolving cannot find DW_TAG_call_site 0x560ad3150397 in clang::Parser::ParseCastExpression(clang::CastParseKind, bool, bool&, clang::TypoCorrectionTypeBehavior, bool, bool*)
+VALUE Parser-cold-entry PackIdExpression 0x560af57691b8 MATCH
+print PackIdExpression
+$6 = {static UnsetValue = 0, static InvalidValue = 1, Value = 94605067850168}
+print PackIdExpression@entry
+DW_OP_entry_value resolving cannot find DW_TAG_call_site 0x560ad3150397 in clang::Parser::ParseCastExpression(clang::CastParseKind, bool, bool&, clang::TypoCorrectionTypeBehavior, bool, bool*)
+CALLER clang::Parser::ParseCastExpression(clang::CastParseKind, bool, bool&, clang::TypoCorrectionTypeBehavior, bool, bool*) 0x560ad3150397
+No symbol table info available.
+OBS Parser-tail 0x910ffd8 RDI 0x560af5737e50 RSI 0x560af57691b8 ZF 1
+x/i $pc
+=> 0x560ad370ffd8 <_ZN5clang6Parser33tryParseCXXPackIndexingExpressionENS_12ActionResultIPNS_4ExprELb1EEE+6029080>:	je     0x560acf4c1630 <_ZN5clang6Parser30ParseCXXPackIndexingExpressionENS_12ActionResultIPNS_4ExprELb1EEE>
+info scope *$pc
+Scope for *$pc:
+Symbol this is multi-location:
+  Range 0x560ad31500c0-0x560ad31500da: a variable in $rdi
+  Range 0x560ad370ff80-0x560ad370ffb2: a variable in $rdi
+  Range 0x560ad31500da-0x560ad31500de: a complex DWARF expression:
+     0: DW_OP_entry_value
+       2: DW_OP_reg5 [$rdi]
+     3: DW_OP_stack_value
+
+  Base address 0x910ffb2  Range 0x560ad370ffb2-0x560ad370ffb5: a variable in $rdi
+  Range 0x560ad370ffb5-0x560ad370ffcb: a variable in $rbx
+, length 8.
+Symbol PackIdExpression is multi-location:
+  Range 0x560ad31500c0-0x560ad31500da: a variable in $rsi
+  Range 0x560ad370ff80-0x560ad370ffb2: a variable in $rsi
+  Range 0x560ad31500da-0x560ad31500de: a complex DWARF expression:
+     0: DW_OP_entry_value
+       2: DW_OP_reg4 [$rsi]
+     3: DW_OP_stack_value
+
+  Base address 0x910ffb2  Range 0x560ad370ffb2-0x560ad370ffbb: a variable in $rsi
+  Range 0x560ad370ffbb-0x560ad370ffcb: a variable in $r14
+, length 8.
+Symbol E is multi-location:
+  Range 0x560ad31500c0-0x560ad31500da: a variable in $rsi
+  Range 0x560ad370ff80-0x560ad370ffb2: a variable in $rsi
+  Range 0x560ad31500da-0x560ad31500de: a variable in $rsi
+  Base address 0x910ffb2  Range 0x560ad370ffb2-0x560ad370ffbb: a variable in $rsi
+  Range 0x560ad370ffbb-0x560ad370ffcb: a variable in $r14
+, length 8.
+info args
+this = <optimized out>
+PackIdExpression = <optimized out>
+info locals
+E = <optimized out>
+info frame
+Stack level 0, frame at 0x7ffd3dd15a90:
+ rip = 0x560ad370ffd8 in clang::Parser::tryParseCXXPackIndexingExpression (/home/yyliu/project/pass-design/source/llvm-project-8dba343b74e73d6645f3214acedeaeb4455ed8d5/clang/lib/Parse/ParseExprCXX.cpp:685); saved rip = 0x560ad3150397
+ called by frame at 0x7ffd3dd16a40
+ source language c++.
+ Arglist at 0x7ffd3dd15a80, args: this=<optimized out>, PackIdExpression=...
+ Locals at 0x7ffd3dd15a80, Previous frame's sp is 0x7ffd3dd15a90
+ Saved registers:
+  rip at 0x7ffd3dd15a88
+info registers rdi rsi eflags
+rdi            0x560af5737e50      94605067648592
+rsi            0x560af57691b8      94605067850168
+eflags         0x246               [ PF ZF IF ]
+bt 4
+#0  0x0000560ad370ffd8 in clang::Parser::tryParseCXXPackIndexingExpression (this=<optimized out>, PackIdExpression=...) at /home/yyliu/project/pass-design/source/llvm-project-8dba343b74e73d6645f3214acedeaeb4455ed8d5/clang/lib/Parse/ParseExprCXX.cpp:685
+#1  0x0000560ad3150397 in clang::Parser::ParseCastExpression(clang::CastParseKind, bool, bool&, clang::TypoCorrectionTypeBehavior, bool, bool*) ()
+#2  0x0000560ad314fbcb in clang::Parser::ParseAssignmentExpression(clang::TypoCorrectionTypeBehavior) ()
+#3  0x0000560ad314fc09 in clang::Parser::ParseExpression(clang::TypoCorrectionTypeBehavior) ()
+VALUE Parser-tail this UNAVAILABLE value has been optimized out
+print this
+$7 = <optimized out>
+print this@entry
+DW_OP_entry_value resolving cannot find DW_TAG_call_site 0x560ad3150397 in clang::Parser::ParseCastExpression(clang::CastParseKind, bool, bool&, clang::TypoCorrectionTypeBehavior, bool, bool*)
+VALUE Parser-tail PackIdExpression UNAVAILABLE value has been optimized out
+print PackIdExpression
+$8 = <optimized out>
+print PackIdExpression@entry
+DW_OP_entry_value resolving cannot find DW_TAG_call_site 0x560ad3150397 in clang::Parser::ParseCastExpression(clang::CastParseKind, bool, bool&, clang::TypoCorrectionTypeBehavior, bool, bool*)
+CALLER clang::Parser::ParseCastExpression(clang::CastParseKind, bool, bool&, clang::TypoCorrectionTypeBehavior, bool, bool*) 0x560ad3150397
+No symbol table info available.
+[Inferior 1 (process 385) exited normally]
+HITS CodeGen-hot 1
+HITS CodeGen-tail 1
+HITS Parser-hot 1
+HITS Parser-tail 1
+HITS Parser-cold-entry 1

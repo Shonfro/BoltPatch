@@ -1,0 +1,1 @@
+bin/patch-a/llvm-bolt workload/regression/foreign.elf -o results/regression/patch-a-foreign.elf --update-debug-sections --debug-loclist-failclosed --enable-bat --print-cache-metrics -v=1 

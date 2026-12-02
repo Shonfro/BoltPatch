@@ -1,0 +1,4 @@
+BOLT-INFO: BOLT version: <unknown>
+BOLT-INFO: pre-processing profile using YAML profile reader
+BOLT-INFO: 15241 out of 248916 functions in the binary (6.1%) have non-empty execution profile
+BOLT-INFO: SCTC: patched 362 tail calls (356 forward) tail calls (6 backward) from a total of 362 while removing 8 double jumps and removing 367 basic blocks totalling 1823 bytes of code. CTCs total execution count is 23628 and the number of times CTCs are taken is 12548

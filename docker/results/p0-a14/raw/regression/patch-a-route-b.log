@@ -1,0 +1,138 @@
+BOLT-INFO: shared object or position-independent executable detected
+BOLT-INFO: Target architecture: x86_64
+BOLT-INFO: BOLT version: <unknown>
+BOLT-INFO: first alloc address is 0x0
+BOLT-INFO: creating new program header table at address 0x200000, offset 0x200000
+BOLT-INFO: marking .init_array as GNU_RELRO
+BOLT-INFO: marking .fini_array as GNU_RELRO
+BOLT-INFO: marking .dynamic as GNU_RELRO
+BOLT-INFO: marking .got as GNU_RELRO
+BOLT-WARNING: GNU_RELRO segment has partial file offset overlap with section .got.plt
+BOLT-INFO: enabling relocation mode
+BOLT-INFO: enabling lite mode
+BOLT-WARNING: split function detected on input : _Z4worki.cold. The support is limited in relocation mode
+BOLT-INFO: setting size of function _init/1(*2) to 27 (was 0)
+BOLT-INFO: setting size of function __BOLT_PSEUDO_.plt to 16 (was 0)
+BOLT-INFO: setting size of function _Z12log_negativei@PLT to 16 (was 0)
+BOLT-INFO: setting size of function _Z6reporti@PLT to 16 (was 0)
+BOLT-INFO: setting size of function __cxa_finalize@PLT to 8 (was 0)
+BOLT-INFO: setting size of function deregister_tm_clones/1(*2) to 48 (was 0)
+BOLT-INFO: setting size of function register_tm_clones/1(*2) to 64 (was 0)
+BOLT-INFO: setting size of function __do_global_dtors_aux/1(*2) to 64 (was 0)
+BOLT-INFO: setting size of function frame_dummy/1(*2) to 12 (was 0)
+BOLT-INFO: setting size of function _fini/1(*2) to 13 (was 0)
+BOLT-INFO: marking _Z4worki.cold/1(*2) as a fragment of _Z4worki
+BOLT-INFO: processing _Z4worki.cold/1(*2) as a sibling of non-ignored function
+BOLT-INFO: 1 out of 1 CUs will be updated
+BOLT-WARNING: failed to post-process indirect branches for BOLT-WARNING: failed to post-process indirect branches for deregister_tm_clones/1(*2)
+register_tm_clones/1(*2)
+BOLT-INFO: Starting pass: estimate-edge-counts
+BOLT-INFO: Finished pass: estimate-edge-counts
+BOLT-INFO: Starting pass: set dyno-stats before optimizations
+BOLT-INFO: Finished pass: set dyno-stats before optimizations
+BOLT-INFO: Starting pass: print-stats
+BOLT-INFO: 0 out of 10 functions in the binary (0.0%) have non-empty execution profile
+BOLT-INFO: Finished pass: print-stats
+BOLT-INFO: Starting pass: profile-quality-stats
+BOLT-INFO: Finished pass: profile-quality-stats
+BOLT-INFO: Starting pass: validate-internal-calls
+BOLT-INFO: Finished pass: validate-internal-calls
+BOLT-INFO: Starting pass: validate-mem-refs
+BOLT-INFO: Finished pass: validate-mem-refs
+BOLT-INFO: Starting pass: shorten-instructions
+BOLT-INFO: 1 instructions were shortened
+BOLT-INFO: Finished pass: shorten-instructions
+BOLT-INFO: Starting pass: remove-nops
+BOLT-INFO: Finished pass: remove-nops
+BOLT-INFO: Starting pass: normalize CFG
+BOLT-INFO: removed 3 empty blocks
+BOLT-INFO: Finished pass: normalize CFG
+BOLT-INFO: Starting pass: strip-rep-ret
+BOLT-INFO: Finished pass: strip-rep-ret
+BOLT-INFO: Starting pass: indirect-call-promotion
+BOLT-INFO: Finished pass: indirect-call-promotion
+BOLT-INFO: Starting pass: inlining
+BOLT-INFO: Finished pass: inlining
+BOLT-INFO: Starting pass: plt-call-optimization
+BOLT-INFO: Finished pass: plt-call-optimization
+BOLT-INFO: Starting pass: reorder-blocks
+BOLT-INFO: Finished pass: reorder-blocks
+BOLT-INFO: Starting pass: eliminate-unreachable
+BOLT-INFO: Finished pass: eliminate-unreachable
+BOLT-INFO: Starting pass: split-functions
+BOLT-INFO: Finished pass: split-functions
+BOLT-INFO: Starting pass: loop-inversion-opt
+BOLT-INFO: Finished pass: loop-inversion-opt
+BOLT-INFO: Starting pass: tail-duplication
+BOLT-INFO: Finished pass: tail-duplication
+BOLT-INFO: Starting pass: fix-branches
+BOLT-INFO: Finished pass: fix-branches
+BOLT-INFO: Starting pass: reorder-functions
+BOLT-INFO: Finished pass: reorder-functions
+BOLT-INFO: Starting pass: populate-output-functions
+BOLT-INFO: Finished pass: populate-output-functions
+BOLT-INFO: Starting pass: split-functions
+BOLT-INFO: Finished pass: split-functions
+BOLT-INFO: Starting pass: simplify-conditional-tail-calls
+BOLT-INFO: SCTC: patched 1 tail calls (1 forward) tail calls (0 backward) from a total of 1 while removing 0 double jumps and removing 1 basic blocks totalling 5 bytes of code. CTCs total execution count is 0 and the number of times CTCs are taken is 0
+BOLT-INFO: Finished pass: simplify-conditional-tail-calls
+BOLT-INFO: Starting pass: peepholes
+BOLT-INFO: Finished pass: peepholes
+BOLT-INFO: Starting pass: assign-sections
+BOLT-INFO: Finished pass: assign-sections
+BOLT-INFO: Starting pass: aligner
+BOLT-INFO: Finished pass: aligner
+BOLT-INFO: Starting pass: reorder-data
+BOLT-INFO: Finished pass: reorder-data
+BOLT-INFO: Starting pass: patch-entries
+BOLT-INFO: Finished pass: patch-entries
+BOLT-INFO: Starting pass: finalize-functions
+BOLT-INFO: Finished pass: finalize-functions
+BOLT-INFO: Starting pass: frame-optimizer
+BOLT-INFO: Finished pass: frame-optimizer
+BOLT-INFO: Starting pass: alloc-combiner
+BOLT-INFO: Finished pass: alloc-combiner
+BOLT-INFO: Starting pass: retpoline-insertion
+BOLT-INFO: Finished pass: retpoline-insertion
+BOLT-INFO: Starting pass: inst-lowering
+BOLT-INFO: Finished pass: inst-lowering
+BOLT-INFO: Starting pass: lower-annotations
+BOLT-INFO: Finished pass: lower-annotations
+BOLT-INFO: Starting pass: clean-mc-state
+BOLT-INFO: Finished pass: clean-mc-state
+BOLT-INFO: cache metrics after emitting functions:
+  There are 13 functions; 0 (0.00%) are in the hot section, 0 (0.00%) have profile
+  There are 28 basic blocks; 0 (0.00%) are in the hot section
+  Hot code takes 0.33% of binary (1 bytes out of 307, 0.00 huge pages)
+  Expected i-TLB cache hit ratio: -nan%
+  TSP score: 0.00% (0 out of 0)
+BOLT-INFO: patched build-id (flipped last bit)
+P0-A CU=0xc DIE=0x7a input=[0x1070, 0x107e) physical=0x6e physical-cu=0x0 linkage=_Z4worki linkage-source=concrete linkage-cu=0x0 linkage-die=0x6e anchor-status=RESOLVED context/anchor=_Z4worki owner=_Z4worki related=1 reloc=1 expr=55 original-range=[0x113c, 0x1161) original-range=[0x1070, 0x107e) family-member=_Z4worki family-member=_Z4worki.cold/1(*2) emitted=1 folded=0 translated=[0x400022, 0x40002b) bb-in=[0x1070, 0x1079) bb-out=[0x400022, 0x40002b) verified=[0x400022, 0x40002b) bb-in=[0x1079, 0x107e) bb-out=[0x0, 0x0) rejected=UNVERIFIED_MAPPING output=none
+P0-A CU=0xc DIE=0x7a input=[0x113c, 0x1145) physical=0x6e physical-cu=0x0 linkage=_Z4worki linkage-source=concrete linkage-cu=0x0 linkage-die=0x6e anchor-status=RESOLVED context/anchor=_Z4worki owner=_Z4worki.cold/1(*2) related=1 reloc=1 expr=55 original-range=[0x113c, 0x1161) original-range=[0x1070, 0x107e) family-member=_Z4worki family-member=_Z4worki.cold/1(*2) emitted=1 folded=0 translated=[0x400100, 0x400109) bb-in=[0x113c, 0x1148) bb-out=[0x400100, 0x40010c) verified=[0x400100, 0x400109) output=[0x400100, 0x400109)
+P0-A CU=0xc DIE=0x7a input=[0x1145, 0x1153) physical=0x6e physical-cu=0x0 linkage=_Z4worki linkage-source=concrete linkage-cu=0x0 linkage-die=0x6e anchor-status=RESOLVED context/anchor=_Z4worki owner=_Z4worki.cold/1(*2) related=1 reloc=1 expr=a301559f original-range=[0x113c, 0x1161) original-range=[0x1070, 0x107e) family-member=_Z4worki family-member=_Z4worki.cold/1(*2) emitted=1 folded=0 translated=[0x400109, 0x400117) bb-in=[0x113c, 0x1148) bb-out=[0x400100, 0x40010c) verified=[0x400109, 0x40010c) bb-in=[0x1148, 0x1153) bb-out=[0x40010c, 0x400117) verified=[0x40010c, 0x400117) output=[0x400109, 0x400117)
+P0-A CU=0xc DIE=0x7a input=[0x1153, 0x1158) physical=0x6e physical-cu=0x0 linkage=_Z4worki linkage-source=concrete linkage-cu=0x0 linkage-die=0x6e anchor-status=RESOLVED context/anchor=_Z4worki owner=_Z4worki.cold/1(*2) related=1 reloc=1 expr=55 original-range=[0x113c, 0x1161) original-range=[0x1070, 0x107e) family-member=_Z4worki family-member=_Z4worki.cold/1(*2) emitted=1 folded=0 translated=[0x400117, 0x40011c) bb-in=[0x1153, 0x1161) bb-out=[0x400117, 0x400125) verified=[0x400117, 0x40011c) output=[0x400117, 0x40011c)
+P0-A CU=0xc DIE=0x7a input=[0x1158, 0x1161) physical=0x6e physical-cu=0x0 linkage=_Z4worki linkage-source=concrete linkage-cu=0x0 linkage-die=0x6e anchor-status=RESOLVED context/anchor=_Z4worki owner=_Z4worki.cold/1(*2) related=1 reloc=1 expr=a301559f original-range=[0x113c, 0x1161) original-range=[0x1070, 0x107e) family-member=_Z4worki family-member=_Z4worki.cold/1(*2) emitted=1 folded=0 translated=[0x40011c, 0x400125) bb-in=[0x1153, 0x1161) bb-out=[0x400117, 0x400125) verified=[0x40011c, 0x400125) output=[0x40011c, 0x400125)
+BOLT: writing new section .text
+ data at 0x7a4a60200000
+ of size 307
+ at offset 4194304 with content size 307
+BOLT: writing new section .bolt.new.eh_frame
+ data at 0x5b26c66986d0
+ of size 96
+ at offset 4194616 with content size 96
+BOLT: writing new section .relocated.eh_frame
+ data at 0x5b26c66afc80
+ of size 160
+ at offset 4194712 with content size 160
+BOLT-INFO: writing section header for .text
+BOLT-INFO: writing section header for .eh_frame
+BOLT-INFO: writing section header for .eh_frame_hdr
+BOLT-INFO: Wrote 9 BAT maps
+BOLT-INFO: Wrote 9 function and 31 basic block hashes
+BOLT-INFO: BAT section size (bytes): 504
+BOLT-INFO: writing section header for .text
+BOLT-INFO: writing section header for .eh_frame
+BOLT-INFO: writing section header for .eh_frame_hdr
+BOLT-INFO: writing section header for .debug_aranges
+BOLT-INFO: writing section header for .note.bolt_info
+BOLT-INFO: writing section header for .note.bolt_bat
