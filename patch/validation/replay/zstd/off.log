@@ -1,0 +1,2185 @@
+BOLT-INFO: shared object or position-independent executable detected
+BOLT-INFO: Target architecture: x86_64
+BOLT-INFO: BOLT version: <unknown>
+BOLT-INFO: first alloc address is 0x0
+BOLT-INFO: creating new program header table at address 0x200000, offset 0x200000
+BOLT-INFO: marking .init_array as GNU_RELRO
+BOLT-INFO: marking .fini_array as GNU_RELRO
+BOLT-INFO: marking .data.rel.ro as GNU_RELRO
+BOLT-INFO: marking .dynamic as GNU_RELRO
+BOLT-INFO: marking .got as GNU_RELRO
+BOLT-WARNING: GNU_RELRO segment has partial file offset overlap with section .got.plt
+BOLT-INFO: enabling relocation mode
+BOLT-WARNING: split function detected on input : FSE_readNCount_bmi2.cold. The support is limited in relocation mode
+BOLT-INFO: setting size of function _init(*2) to 27 (was 0)
+BOLT-INFO: setting size of function __BOLT_PSEUDO_.plt to 16 (was 0)
+BOLT-INFO: setting size of function getenv@PLT to 16 (was 0)
+BOLT-INFO: setting size of function raise@PLT to 16 (was 0)
+BOLT-INFO: setting size of function free@PLT to 16 (was 0)
+BOLT-INFO: setting size of function utimensat@PLT to 16 (was 0)
+BOLT-INFO: setting size of function abort@PLT to 16 (was 0)
+BOLT-INFO: setting size of function __errno_location@PLT to 16 (was 0)
+BOLT-INFO: setting size of function remove@PLT to 16 (was 0)
+BOLT-INFO: setting size of function strncmp@PLT to 16 (was 0)
+BOLT-INFO: setting size of function strcpy@PLT to 16 (was 0)
+BOLT-INFO: setting size of function pthread_cond_broadcast@PLT to 16 (was 0)
+BOLT-INFO: setting size of function mkdir@PLT to 16 (was 0)
+BOLT-INFO: setting size of function ferror@PLT to 16 (was 0)
+BOLT-INFO: setting size of function qsort@PLT to 16 (was 0)
+BOLT-INFO: setting size of function isatty@PLT to 16 (was 0)
+BOLT-INFO: setting size of function fread@PLT to 16 (was 0)
+BOLT-INFO: setting size of function backtrace_symbols@PLT to 16 (was 0)
+BOLT-INFO: setting size of function clock_gettime@PLT to 16 (was 0)
+BOLT-INFO: setting size of function pthread_cond_wait@PLT to 16 (was 0)
+BOLT-INFO: setting size of function clock@PLT to 16 (was 0)
+BOLT-INFO: setting size of function fclose@PLT to 16 (was 0)
+BOLT-INFO: setting size of function opendir@PLT to 16 (was 0)
+BOLT-INFO: setting size of function strlen@PLT to 16 (was 0)
+BOLT-INFO: setting size of function backtrace@PLT to 16 (was 0)
+BOLT-INFO: setting size of function mmap@PLT to 16 (was 0)
+BOLT-INFO: setting size of function strchr@PLT to 16 (was 0)
+BOLT-INFO: setting size of function pthread_mutex_destroy@PLT to 16 (was 0)
+BOLT-INFO: setting size of function strrchr@PLT to 16 (was 0)
+BOLT-INFO: setting size of function __assert_fail@PLT to 16 (was 0)
+BOLT-INFO: setting size of function fputs@PLT to 16 (was 0)
+BOLT-INFO: setting size of function setpriority@PLT to 16 (was 0)
+BOLT-INFO: setting size of function memset@PLT to 16 (was 0)
+BOLT-INFO: setting size of function close@PLT to 16 (was 0)
+BOLT-INFO: setting size of function closedir@PLT to 16 (was 0)
+BOLT-INFO: setting size of function fputc@PLT to 16 (was 0)
+BOLT-INFO: setting size of function lstat@PLT to 16 (was 0)
+BOLT-INFO: setting size of function memcmp@PLT to 16 (was 0)
+BOLT-INFO: setting size of function fgets@PLT to 16 (was 0)
+BOLT-INFO: setting size of function pthread_cond_signal@PLT to 16 (was 0)
+BOLT-INFO: setting size of function calloc@PLT to 16 (was 0)
+BOLT-INFO: setting size of function strcmp@PLT to 16 (was 0)
+BOLT-INFO: setting size of function fprintf@PLT to 16 (was 0)
+BOLT-INFO: setting size of function ftell@PLT to 16 (was 0)
+BOLT-INFO: setting size of function feof@PLT to 16 (was 0)
+BOLT-INFO: setting size of function stat@PLT to 16 (was 0)
+BOLT-INFO: setting size of function strtol@PLT to 16 (was 0)
+BOLT-INFO: setting size of function memcpy@PLT to 16 (was 0)
+BOLT-INFO: setting size of function __sysv_signal@PLT to 16 (was 0)
+BOLT-INFO: setting size of function fileno@PLT to 16 (was 0)
+BOLT-INFO: setting size of function qsort_r@PLT to 16 (was 0)
+BOLT-INFO: setting size of function pthread_cond_init@PLT to 16 (was 0)
+BOLT-INFO: setting size of function readdir@PLT to 16 (was 0)
+BOLT-INFO: setting size of function pthread_mutex_unlock@PLT to 16 (was 0)
+BOLT-INFO: setting size of function malloc@PLT to 16 (was 0)
+BOLT-INFO: setting size of function fflush@PLT to 16 (was 0)
+BOLT-INFO: setting size of function fseek@PLT to 16 (was 0)
+BOLT-INFO: setting size of function chown@PLT to 16 (was 0)
+BOLT-INFO: setting size of function realloc@PLT to 16 (was 0)
+BOLT-INFO: setting size of function fdopen@PLT to 16 (was 0)
+BOLT-INFO: setting size of function munmap@PLT to 16 (was 0)
+BOLT-INFO: setting size of function fchmod@PLT to 16 (was 0)
+BOLT-INFO: setting size of function setvbuf@PLT to 16 (was 0)
+BOLT-INFO: setting size of function chmod@PLT to 16 (was 0)
+BOLT-INFO: setting size of function pthread_create@PLT to 16 (was 0)
+BOLT-INFO: setting size of function memmove@PLT to 16 (was 0)
+BOLT-INFO: setting size of function pthread_cond_destroy@PLT to 16 (was 0)
+BOLT-INFO: setting size of function open@PLT to 16 (was 0)
+BOLT-INFO: setting size of function fchown@PLT to 16 (was 0)
+BOLT-INFO: setting size of function fopen@PLT to 16 (was 0)
+BOLT-INFO: setting size of function perror@PLT to 16 (was 0)
+BOLT-INFO: setting size of function sysconf@PLT to 16 (was 0)
+BOLT-INFO: setting size of function exit@PLT to 16 (was 0)
+BOLT-INFO: setting size of function fwrite@PLT to 16 (was 0)
+BOLT-INFO: setting size of function pthread_join@PLT to 16 (was 0)
+BOLT-INFO: setting size of function strdup@PLT to 16 (was 0)
+BOLT-INFO: setting size of function strerror@PLT to 16 (was 0)
+BOLT-INFO: setting size of function pthread_mutex_init@PLT to 16 (was 0)
+BOLT-INFO: setting size of function fstat@PLT to 16 (was 0)
+BOLT-INFO: setting size of function getc@PLT to 16 (was 0)
+BOLT-INFO: setting size of function strstr@PLT to 16 (was 0)
+BOLT-INFO: setting size of function pthread_mutex_lock@PLT to 16 (was 0)
+BOLT-INFO: setting size of function __cxa_finalize@PLT to 8 (was 0)
+BOLT-INFO: setting size of function deregister_tm_clones/1(*2) to 48 (was 0)
+BOLT-INFO: setting size of function register_tm_clones/1(*2) to 64 (was 0)
+BOLT-INFO: setting size of function __do_global_dtors_aux/1(*2) to 64 (was 0)
+BOLT-INFO: setting size of function frame_dummy/1(*2) to 16 (was 0)
+BOLT-INFO: setting size of function _HUF_decompress4X1_usingDTable_internal_fast_asm_loop(*2) to 1149 (was 0)
+BOLT-INFO: setting size of function HUF_decompress4X2_usingDTable_internal_fast_asm_loop(*2) to 1283 (was 0)
+BOLT-INFO: setting size of function _fini(*2) to 13 (was 0)
+BOLT-INFO: marking FSE_readNCount_bmi2.cold/1 as a fragment of FSE_readNCount_bmi2
+BOLT-INFO: marking FSE_readNCount_body_bmi2.cold/1 as a fragment of FSE_readNCount_body_bmi2/1(*2)
+BOLT-INFO: marking HUF_readStats_wksp.cold/1 as a fragment of HUF_readStats_wksp
+BOLT-INFO: marking HUF_readStats_body_bmi2.cold/1 as a fragment of HUF_readStats_body_bmi2/1(*2)
+BOLT-INFO: marking FSE_buildDTable_internal.cold/1 as a fragment of FSE_buildDTable_internal/1(*2)
+BOLT-INFO: marking FSE_decompress_wksp_bmi2.cold/1 as a fragment of FSE_decompress_wksp_bmi2
+BOLT-INFO: marking FSE_decompress_wksp_body_bmi2.cold/1 as a fragment of FSE_decompress_wksp_body_bmi2/1(*2)
+BOLT-INFO: marking FSE_initDState.cold/1 as a fragment of FSE_initDState/1(*2)
+BOLT-INFO: marking POOL_create_advanced.cold/1 as a fragment of POOL_create_advanced
+BOLT-INFO: marking POOL_free.cold/1 as a fragment of POOL_free
+BOLT-INFO: marking POOL_thread.cold/1 as a fragment of POOL_thread/1(*2)
+BOLT-INFO: marking POOL_joinJobs.cold/1 as a fragment of POOL_joinJobs
+BOLT-INFO: marking POOL_add.cold/1 as a fragment of POOL_add
+BOLT-INFO: marking POOL_tryAdd.cold/1 as a fragment of POOL_tryAdd
+BOLT-INFO: marking ZSTD_XXH64_update.cold/1 as a fragment of ZSTD_XXH64_update
+BOLT-INFO: marking FSE_buildCTable_wksp.cold/1 as a fragment of FSE_buildCTable_wksp
+BOLT-INFO: marking FSE_writeNCount.cold/1 as a fragment of FSE_writeNCount
+BOLT-INFO: marking FSE_writeNCount_generic.cold/1 as a fragment of FSE_writeNCount_generic/1(*2)
+BOLT-INFO: marking FSE_optimalTableLog_internal.cold/1 as a fragment of FSE_optimalTableLog_internal
+BOLT-INFO: marking FSE_optimalTableLog.cold/1 as a fragment of FSE_optimalTableLog
+BOLT-INFO: marking FSE_normalizeCount.cold/1 as a fragment of FSE_normalizeCount
+BOLT-INFO: marking FSE_compress_usingCTable_generic.cold/1 as a fragment of FSE_compress_usingCTable_generic/1(*2)
+BOLT-INFO: marking HIST_add.cold/1 as a fragment of HIST_add
+BOLT-INFO: marking HIST_count_simple.cold/1 as a fragment of HIST_count_simple
+BOLT-INFO: marking HIST_countFast_wksp.cold/1 as a fragment of HIST_countFast_wksp
+BOLT-INFO: marking HIST_count_parallel_wksp.cold/1 as a fragment of HIST_count_parallel_wksp/1(*2)
+BOLT-INFO: marking HIST_count_wksp.cold/1 as a fragment of HIST_count_wksp
+BOLT-INFO: marking HUF_writeCTable_wksp.cold/1 as a fragment of HUF_writeCTable_wksp
+BOLT-INFO: marking HUF_buildCTable_wksp.cold/1 as a fragment of HUF_buildCTable_wksp
+BOLT-INFO: marking HUF_estimateCompressedSize.cold/1 as a fragment of HUF_estimateCompressedSize
+BOLT-INFO: marking HUF_validateCTable.cold/1 as a fragment of HUF_validateCTable
+BOLT-INFO: marking HUF_compress4X_usingCTable_internal.cold/1 as a fragment of HUF_compress4X_usingCTable_internal/1(*2)
+BOLT-INFO: marking HUF_optimalTableLog.cold/1 as a fragment of HUF_optimalTableLog
+BOLT-INFO: marking HUF_compress_internal.cold/1 as a fragment of HUF_compress_internal/1(*2)
+BOLT-INFO: marking HUF_simpleQuickSort.cold/1 as a fragment of HUF_simpleQuickSort/1(*2)
+BOLT-INFO: marking HUF_compress1X_usingCTable_internal_bmi2.cold/1 as a fragment of HUF_compress1X_usingCTable_internal_bmi2/1(*2)
+BOLT-INFO: marking HUF_closeCStream.cold/1 as a fragment of HUF_closeCStream/1(*2)
+BOLT-INFO: marking HUF_compressCTable_internal.cold/1 as a fragment of HUF_compressCTable_internal/1(*2)
+BOLT-INFO: marking ZSTD_CCtx_setParameter.cold/1 as a fragment of ZSTD_CCtx_setParameter
+BOLT-INFO: marking ZSTD_CCtxParams_setParameter.cold/1 as a fragment of ZSTD_CCtxParams_setParameter
+BOLT-INFO: marking ZSTD_clearAllDicts.cold/1 as a fragment of ZSTD_clearAllDicts/1(*2)
+BOLT-INFO: marking ZSTD_adjustCParams_internal.cold/1 as a fragment of ZSTD_adjustCParams_internal/1(*2)
+BOLT-INFO: marking ZSTD_estimateCCtxSize_usingCCtxParams_internal.cold/1 as a fragment of ZSTD_estimateCCtxSize_usingCCtxParams_internal/1(*2)
+BOLT-INFO: marking ZSTD_toFlushNow.cold/1 as a fragment of ZSTD_toFlushNow
+BOLT-INFO: marking ZSTD_compressContinue_internal.cold/1 as a fragment of ZSTD_compressContinue_internal/1(*2)
+BOLT-INFO: marking ZSTD_compressBegin_advanced_internal.cold/1 as a fragment of ZSTD_compressBegin_advanced_internal
+BOLT-INFO: marking ZSTD_compressBegin_internal.cold/1 as a fragment of ZSTD_compressBegin_internal/1(*2)
+BOLT-INFO: marking ZSTD_freeCDict.cold/1 as a fragment of ZSTD_freeCDict
+BOLT-INFO: marking ZSTD_compressStream2.cold/1 as a fragment of ZSTD_compressStream2
+BOLT-INFO: marking ZSTD_writeFrameHeader.cold/1 as a fragment of ZSTD_writeFrameHeader/1(*2)
+BOLT-INFO: marking ZSTD_resetCCtx_internal.cold/1 as a fragment of ZSTD_resetCCtx_internal/1(*2)
+BOLT-INFO: marking ZSTD_reset_matchState.cold/1 as a fragment of ZSTD_reset_matchState/1(*2)
+BOLT-INFO: marking ZSTD_cwksp_reserve_aligned64.cold/1 as a fragment of ZSTD_cwksp_reserve_aligned64/1(*2)
+BOLT-INFO: marking ZSTD_cwksp_reserve_buffer.cold/1 as a fragment of ZSTD_cwksp_reserve_buffer/1(*2)
+BOLT-INFO: marking ZSTD_buildSequencesStatistics.cold/1 as a fragment of ZSTD_buildSequencesStatistics/1(*2)
+BOLT-INFO: marking ZSTD_overflowCorrectIfNeeded.cold/1 as a fragment of ZSTD_overflowCorrectIfNeeded/1(*2)
+BOLT-INFO: marking ZSTD_compressBlock_internal.cold/1 as a fragment of ZSTD_compressBlock_internal/1(*2)
+BOLT-INFO: marking ZSTD_buildSeqStore.cold/1 as a fragment of ZSTD_buildSeqStore/1(*2)
+BOLT-INFO: marking ZSTD_isRLE.cold/1 as a fragment of ZSTD_isRLE/1(*2)
+BOLT-INFO: marking ZSTD_entropyCompressSeqStore.cold/1 as a fragment of ZSTD_entropyCompressSeqStore/1(*2)
+BOLT-INFO: marking ZSTD_entropyCompressSeqStore_internal.cold/1 as a fragment of ZSTD_entropyCompressSeqStore_internal/1(*2)
+BOLT-INFO: marking ZSTD_compress_insertDictionary.cold/1 as a fragment of ZSTD_compress_insertDictionary/1(*2)
+BOLT-INFO: marking ZSTD_loadDictionaryContent.cold/1 as a fragment of ZSTD_loadDictionaryContent/1(*2)
+BOLT-INFO: marking ZSTD_compressLiterals.cold/1 as a fragment of ZSTD_compressLiterals
+BOLT-INFO: marking ZSTD_selectEncodingType.cold/1 as a fragment of ZSTD_selectEncodingType
+BOLT-INFO: marking ZSTD_buildCTable.cold/1 as a fragment of ZSTD_buildCTable
+BOLT-INFO: marking ZSTD_encodeSequences.cold/1 as a fragment of ZSTD_encodeSequences
+BOLT-INFO: marking ZSTD_encodeSequences_bmi2.cold/1 as a fragment of ZSTD_encodeSequences_bmi2/1(*2)
+BOLT-INFO: marking ZSTD_fillDoubleHashTableForCCtx.cold/1 as a fragment of ZSTD_fillDoubleHashTableForCCtx/1(*2)
+BOLT-INFO: marking ZSTD_compressBlock_doubleFast.cold/1 as a fragment of ZSTD_compressBlock_doubleFast
+BOLT-INFO: marking ZSTD_compressBlock_doubleFast_noDict_4.cold/1 as a fragment of ZSTD_compressBlock_doubleFast_noDict_4/1(*2)
+BOLT-INFO: marking ZSTD_fillHashTable.cold/1 as a fragment of ZSTD_fillHashTable
+BOLT-INFO: marking ZSTD_compressBlock_fast.cold/1 as a fragment of ZSTD_compressBlock_fast
+BOLT-INFO: marking ZSTD_compressBlock_fast_noDict_5_1.cold/1 as a fragment of ZSTD_compressBlock_fast_noDict_5_1/1(*2)
+BOLT-INFO: marking ZSTD_compressBlock_lazy2_row.cold/1 as a fragment of ZSTD_compressBlock_lazy2_row
+BOLT-INFO: marking ZSTD_compressBlock_btlazy2.cold/1 as a fragment of ZSTD_compressBlock_btlazy2
+BOLT-INFO: marking ZSTD_BtFindBestMatch_noDict_4.cold/1 as a fragment of ZSTD_BtFindBestMatch_noDict_4/1(*2)
+BOLT-INFO: marking ZSTD_RowFindBestMatch_noDict_5_4.cold/1 as a fragment of ZSTD_RowFindBestMatch_noDict_5_4/1(*2)
+BOLT-INFO: marking ZSTD_DUBT_findBestMatch.cold/1 as a fragment of ZSTD_DUBT_findBestMatch/1(*2)
+BOLT-INFO: marking ZSTD_ldm_getMaxNbSeq.cold/1 as a fragment of ZSTD_ldm_getMaxNbSeq
+BOLT-INFO: marking ZSTD_splitBlock.cold/1 as a fragment of ZSTD_splitBlock
+BOLT-INFO: marking ZSTDMT_releaseAllJobResources.cold/1 as a fragment of ZSTDMT_releaseAllJobResources/1(*2)
+BOLT-INFO: marking ZSTDMT_toFlushNow.cold/1 as a fragment of ZSTDMT_toFlushNow
+BOLT-INFO: marking ZSTDMT_compressStream_generic.cold/1 as a fragment of ZSTDMT_compressStream_generic
+BOLT-INFO: marking ZSTDMT_compressionJob.cold/1 as a fragment of ZSTDMT_compressionJob/1(*2)
+BOLT-INFO: marking ZSTDMT_getBuffer.cold/1 as a fragment of ZSTDMT_getBuffer/1(*2)
+BOLT-INFO: marking HUF_readDTableX1_wksp.cold/1 as a fragment of HUF_readDTableX1_wksp
+BOLT-INFO: marking HUF_readDTableX2_wksp.cold/1 as a fragment of HUF_readDTableX2_wksp
+BOLT-INFO: marking HUF_decompress1X1_DCtx_wksp.cold/1 as a fragment of HUF_decompress1X1_DCtx_wksp
+BOLT-INFO: marking HUF_decompress4X_usingDTable.cold/1 as a fragment of HUF_decompress4X_usingDTable
+BOLT-INFO: marking HUF_decompress4X_hufOnly_wksp.cold/1 as a fragment of HUF_decompress4X_hufOnly_wksp
+BOLT-INFO: marking HUF_decompress1X1_usingDTable_internal_bmi2.cold/1 as a fragment of HUF_decompress1X1_usingDTable_internal_bmi2/1(*2)
+BOLT-INFO: marking HUF_decompress4X2_usingDTable_internal_fast.cold/1 as a fragment of HUF_decompress4X2_usingDTable_internal_fast/1(*2)
+BOLT-INFO: marking HUF_DecompressFastArgs_init.cold/1 as a fragment of HUF_DecompressFastArgs_init/1(*2)
+BOLT-INFO: marking HUF_decompress4X1_usingDTable_internal_fast.cold/1 as a fragment of HUF_decompress4X1_usingDTable_internal_fast/1(*2)
+BOLT-INFO: marking ZSTD_freeDDict.cold/1 as a fragment of ZSTD_freeDDict
+BOLT-INFO: marking ZSTD_getFrameHeader_advanced.cold/1 as a fragment of ZSTD_getFrameHeader_advanced
+BOLT-INFO: marking ZSTD_nextInputType.cold/1 as a fragment of ZSTD_nextInputType
+BOLT-INFO: marking ZSTD_decompressContinue.cold/1 as a fragment of ZSTD_decompressContinue
+BOLT-INFO: marking ZSTD_decompressStream.cold/1 as a fragment of ZSTD_decompressStream
+BOLT-INFO: marking ZSTD_getcBlockSize.cold/1 as a fragment of ZSTD_getcBlockSize
+BOLT-INFO: marking ZSTD_decodeLiteralsBlock.cold/1 as a fragment of ZSTD_decodeLiteralsBlock/1(*2)
+BOLT-INFO: marking ZSTD_buildFSETable_body_bmi2.cold/1 as a fragment of ZSTD_buildFSETable_body_bmi2/1(*2)
+BOLT-INFO: marking ZSTD_decodeSeqHeaders.cold/1 as a fragment of ZSTD_decodeSeqHeaders
+BOLT-INFO: marking ZSTD_buildSeqTable.cold/1 as a fragment of ZSTD_buildSeqTable/1(*2)
+BOLT-INFO: marking ZSTD_decompressBlock_internal.cold/1 as a fragment of ZSTD_decompressBlock_internal
+BOLT-INFO: marking ZSTD_checkContinuity.cold/1 as a fragment of ZSTD_checkContinuity
+BOLT-INFO: marking ZSTD_decompressSequencesSplitLitBuffer_bmi2.cold/1 as a fragment of ZSTD_decompressSequencesSplitLitBuffer_bmi2/1(*2)
+BOLT-INFO: marking ZSTD_decompressSequences_bmi2.cold/1 as a fragment of ZSTD_decompressSequences_bmi2/1(*2)
+BOLT-INFO: marking FIO_compressZstdFrame.cold/1 as a fragment of FIO_compressZstdFrame/1(*2)
+BOLT-INFO: marking FIO_decompressZstdFrame.cold/1 as a fragment of FIO_decompressZstdFrame/1(*2)
+BOLT-INFO: marking AIO_IOPool_acquireJob.cold/1 as a fragment of AIO_IOPool_acquireJob/1(*2)
+BOLT-INFO: marking AIO_WritePool_enqueueAndReacquireWriteJob.cold/1 as a fragment of AIO_WritePool_enqueueAndReacquireWriteJob
+BOLT-INFO: marking AIO_WritePool_sparseWriteEnd.cold/1 as a fragment of AIO_WritePool_sparseWriteEnd
+BOLT-INFO: marking AIO_IOPool_setFile.cold/1 as a fragment of AIO_IOPool_setFile/1(*2)
+BOLT-INFO: marking AIO_IOPool_releaseIoJob.cold/1 as a fragment of AIO_IOPool_releaseIoJob/1(*2)
+BOLT-INFO: marking AIO_IOPool_init.cold/1 as a fragment of AIO_IOPool_init/1(*2)
+BOLT-INFO: marking AIO_WritePool_executeWriteJob.cold/1 as a fragment of AIO_WritePool_executeWriteJob/1(*2)
+BOLT-INFO: marking AIO_IOPool_destroy.cold/1 as a fragment of AIO_IOPool_destroy/1(*2)
+BOLT-INFO: marking AIO_IOPool_setThreaded.cold/1 as a fragment of AIO_IOPool_setThreaded/1(*2)
+BOLT-INFO: marking AIO_ReadPool_setFile.cold/1 as a fragment of AIO_ReadPool_setFile
+BOLT-INFO: marking AIO_ReadPool_startReading.cold/1 as a fragment of AIO_ReadPool_startReading/1(*2)
+BOLT-INFO: marking AIO_ReadPool_executeReadJob.cold/1 as a fragment of AIO_ReadPool_executeReadJob/1(*2)
+BOLT-INFO: marking AIO_ReadPool_consumeBytes.cold/1 as a fragment of AIO_ReadPool_consumeBytes
+BOLT-INFO: marking AIO_ReadPool_fillBuffer.cold/1 as a fragment of AIO_ReadPool_fillBuffer
+BOLT-INFO: marking AIO_ReadPool_findNextWaitingOffsetCompletedJob_locked.cold/1 as a fragment of AIO_ReadPool_findNextWaitingOffsetCompletedJob_locked/1(*2)
+BOLT-INFO: marking UTIL_getTime.cold/1 as a fragment of UTIL_getTime
+BOLT-INFO: marking UTIL_fstat.cold/1 as a fragment of UTIL_fstat
+BOLT-INFO: marking UTIL_isRegularFile.cold/1 as a fragment of UTIL_isRegularFile
+BOLT-INFO: marking UTIL_isConsole.cold/1 as a fragment of UTIL_isConsole
+BOLT-INFO: marking UTIL_getFileSizeStat.cold/1 as a fragment of UTIL_getFileSizeStat
+BOLT-INFO: marking UTIL_makeHumanReadableSize.cold/1 as a fragment of UTIL_makeHumanReadableSize
+BOLT-INFO: marking UTIL_freeFileNamesTable.cold/1 as a fragment of UTIL_freeFileNamesTable
+BOLT-INFO: marking UTIL_allocateFileNamesTable.cold/1 as a fragment of UTIL_allocateFileNamesTable
+BOLT-INFO: marking main.cold/1 as a fragment of main
+BOLT-INFO: marking exeNameMatch.cold/1 as a fragment of exeNameMatch/1(*2)
+BOLT-INFO: marking ZSTD_trace_compress_begin.cold/1 as a fragment of ZSTD_trace_compress_begin
+BOLT-INFO: marking BIT_initDStream.cold/1 as a fragment of BIT_initDStream/3(*2)
+BOLT-INFO: marking ZSTD_window_update.cold/1 as a fragment of ZSTD_window_update/2(*2)
+BOLT-INFO: marking ZSTD_count.cold/1 as a fragment of ZSTD_count/4(*2)
+BOLT-INFO: marking ZSTD_count.cold/2 as a fragment of ZSTD_count/5(*2)
+BOLT-INFO: marking ZSTD_safecopyLiterals.cold/1 as a fragment of ZSTD_safecopyLiterals/5(*2)
+BOLT-INFO: pre-processing profile using YAML profile reader
+BOLT-INFO: skipping processing _init(*2) per user request
+BOLT-INFO: skipping processing FSE_versionNumber per user request
+BOLT-INFO: skipping processing FSE_isError per user request
+BOLT-INFO: skipping processing FSE_getErrorName per user request
+BOLT-INFO: skipping processing HUF_isError per user request
+BOLT-INFO: skipping processing HUF_getErrorName per user request
+BOLT-INFO: skipping processing HUF_readStats per user request
+BOLT-INFO: skipping processing HUF_readStats_body_default/1(*2) per user request
+BOLT-INFO: skipping processing ERR_getErrorString per user request
+BOLT-INFO: skipping processing FSE_buildDTable_wksp per user request
+BOLT-INFO: skipping processing FSE_decompress_wksp_body_default/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_createThreadPool per user request
+BOLT-INFO: skipping processing ZSTD_freeThreadPool per user request
+BOLT-INFO: skipping processing POOL_sizeof per user request
+BOLT-INFO: skipping processing POOL_resize per user request
+BOLT-INFO: skipping processing POOL_resize_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_XXH_versionNumber per user request
+BOLT-INFO: skipping processing ZSTD_XXH32 per user request
+BOLT-INFO: skipping processing ZSTD_XXH32_createState per user request
+BOLT-INFO: skipping processing ZSTD_XXH32_freeState per user request
+BOLT-INFO: skipping processing ZSTD_XXH32_copyState per user request
+BOLT-INFO: skipping processing ZSTD_XXH32_reset per user request
+BOLT-INFO: skipping processing ZSTD_XXH32_update per user request
+BOLT-INFO: skipping processing ZSTD_XXH32_digest per user request
+BOLT-INFO: skipping processing XXH32_finalize/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_XXH32_canonicalFromHash per user request
+BOLT-INFO: skipping processing ZSTD_XXH32_hashFromCanonical per user request
+BOLT-INFO: skipping processing ZSTD_XXH64 per user request
+BOLT-INFO: skipping processing ZSTD_XXH64_createState per user request
+BOLT-INFO: skipping processing ZSTD_XXH64_freeState per user request
+BOLT-INFO: skipping processing ZSTD_XXH64_copyState per user request
+BOLT-INFO: skipping processing ZSTD_XXH64_digest per user request
+BOLT-INFO: skipping processing XXH64_finalize/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_XXH64_canonicalFromHash per user request
+BOLT-INFO: skipping processing ZSTD_XXH64_hashFromCanonical per user request
+BOLT-INFO: skipping processing ZSTD_versionNumber per user request
+BOLT-INFO: skipping processing ZSTD_versionString per user request
+BOLT-INFO: skipping processing ZSTD_getErrorName per user request
+BOLT-INFO: skipping processing ZSTD_getErrorCode per user request
+BOLT-INFO: skipping processing ZSTD_getErrorString per user request
+BOLT-INFO: skipping processing FSE_NCountWriteBound per user request
+BOLT-INFO: skipping processing FSE_buildCTable_rle per user request
+BOLT-INFO: skipping processing FSE_compressBound per user request
+BOLT-INFO: skipping processing HIST_isError per user request
+BOLT-INFO: skipping processing HIST_countFast per user request
+BOLT-INFO: skipping processing HIST_count per user request
+BOLT-INFO: skipping processing HUF_readCTableHeader per user request
+BOLT-INFO: skipping processing HUF_readCTable per user request
+BOLT-INFO: skipping processing HUF_getNbBitsFromCTable per user request
+BOLT-INFO: skipping processing HUF_compressBound per user request
+BOLT-INFO: skipping processing HUF_compress1X_usingCTable per user request
+BOLT-INFO: skipping processing HUF_compress4X_usingCTable per user request
+BOLT-INFO: skipping processing HUF_cardinality per user request
+BOLT-INFO: skipping processing HUF_minTableLog per user request
+BOLT-INFO: skipping processing HUF_compress1X_usingCTable_internal_default/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBound per user request
+BOLT-INFO: skipping processing ZSTD_createCCtx per user request
+BOLT-INFO: skipping processing ZSTD_createCCtx_advanced per user request
+BOLT-INFO: skipping processing ZSTD_initCCtx/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_initStaticCCtx per user request
+BOLT-INFO: skipping processing ZSTD_cpuid/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_freeCCtx per user request
+BOLT-INFO: skipping processing ZSTD_freeCCtxContent/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_sizeof_CCtx per user request
+BOLT-INFO: skipping processing ZSTD_sizeof_CStream per user request
+BOLT-INFO: skipping processing ZSTD_getSeqStore per user request
+BOLT-INFO: skipping processing ZSTD_createCCtxParams per user request
+BOLT-INFO: skipping processing ZSTD_createCCtxParams_advanced/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_freeCCtxParams per user request
+BOLT-INFO: skipping processing ZSTD_CCtxParams_reset per user request
+BOLT-INFO: skipping processing ZSTD_CCtxParams_init per user request
+BOLT-INFO: skipping processing ZSTD_CCtxParams_init_advanced per user request
+BOLT-INFO: skipping processing ZSTD_checkCParams per user request
+BOLT-INFO: skipping processing ZSTD_CCtxParams_init_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_cParam_getBounds per user request
+BOLT-INFO: skipping processing ZSTD_maxCLevel per user request
+BOLT-INFO: skipping processing ZSTD_isUpdateAuthorized/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_CCtx_getParameter per user request
+BOLT-INFO: skipping processing ZSTD_CCtxParams_getParameter per user request
+BOLT-INFO: skipping processing ZSTD_CCtx_setParametersUsingCCtxParams per user request
+BOLT-INFO: skipping processing ZSTD_CCtx_setCParams per user request
+BOLT-INFO: skipping processing ZSTD_CCtx_setFParams per user request
+BOLT-INFO: skipping processing ZSTD_CCtx_setParams per user request
+BOLT-INFO: skipping processing ZSTD_CCtx_setPledgedSrcSize per user request
+BOLT-INFO: skipping processing ZSTD_CCtx_loadDictionary_advanced per user request
+BOLT-INFO: skipping processing ZSTD_CCtx_loadDictionary_byReference per user request
+BOLT-INFO: skipping processing ZSTD_CCtx_loadDictionary per user request
+BOLT-INFO: skipping processing ZSTD_CCtx_refCDict per user request
+BOLT-INFO: skipping processing ZSTD_CCtx_refThreadPool per user request
+BOLT-INFO: skipping processing ZSTD_CCtx_refPrefix per user request
+BOLT-INFO: skipping processing ZSTD_CCtx_refPrefix_advanced per user request
+BOLT-INFO: skipping processing ZSTD_CCtx_reset per user request
+BOLT-INFO: skipping processing ZSTD_cycleLog per user request
+BOLT-INFO: skipping processing ZSTD_adjustCParams per user request
+BOLT-INFO: skipping processing ZSTD_clampCParams/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_getCParamsFromCCtxParams per user request
+BOLT-INFO: skipping processing ZSTD_getCParams_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_overrideCParams/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_estimateCCtxSize_usingCCtxParams per user request
+BOLT-INFO: skipping processing ZSTD_estimateCCtxSize_usingCParams per user request
+BOLT-INFO: skipping processing ZSTD_makeCCtxParamsFromCParams/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_estimateCCtxSize per user request
+BOLT-INFO: skipping processing ZSTD_estimateCCtxSize_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_estimateCStreamSize_usingCCtxParams per user request
+BOLT-INFO: skipping processing ZSTD_estimateCStreamSize_usingCParams per user request
+BOLT-INFO: skipping processing ZSTD_estimateCStreamSize per user request
+BOLT-INFO: skipping processing ZSTD_estimateCStreamSize_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_getFrameProgression per user request
+BOLT-INFO: skipping processing ZSTD_copyCCtx per user request
+BOLT-INFO: skipping processing ZSTD_copyCCtx_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_seqToCodes per user request
+BOLT-INFO: skipping processing ZSTD_selectBlockCompressor per user request
+BOLT-INFO: skipping processing ZSTD_resetSeqStore per user request
+BOLT-INFO: skipping processing ZSTD_sequenceBound per user request
+BOLT-INFO: skipping processing ZSTD_generateSequences per user request
+BOLT-INFO: skipping processing ZSTD_compress2 per user request
+BOLT-INFO: skipping processing ZSTD_mergeBlockDelimiters per user request
+BOLT-INFO: skipping processing ZSTD_buildBlockEntropyStats per user request
+BOLT-INFO: skipping processing ZSTD_buildBlockEntropyStats_literals/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_buildBlockEntropyStats_sequences/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_writeSkippableFrame per user request
+BOLT-INFO: skipping processing ZSTD_writeLastEmptyBlock per user request
+BOLT-INFO: skipping processing ZSTD_compressContinue per user request
+BOLT-INFO: skipping processing ZSTD_getBlockSize per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_deprecated per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock per user request
+BOLT-INFO: skipping processing ZSTD_loadCEntropy per user request
+BOLT-INFO: skipping processing ZSTD_compressBegin_advanced per user request
+BOLT-INFO: skipping processing ZSTD_compressBegin_usingDict per user request
+BOLT-INFO: skipping processing ZSTD_compressBegin_usingDict_deprecated/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBegin per user request
+BOLT-INFO: skipping processing ZSTD_CCtx_trace per user request
+BOLT-INFO: skipping processing ZSTD_compressEnd_public per user request
+BOLT-INFO: skipping processing ZSTD_writeEpilogue/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressEnd per user request
+BOLT-INFO: skipping processing ZSTD_compress_advanced per user request
+BOLT-INFO: skipping processing ZSTD_compress_advanced_internal per user request
+BOLT-INFO: skipping processing ZSTD_compress_usingDict per user request
+BOLT-INFO: skipping processing ZSTD_compressCCtx per user request
+BOLT-INFO: skipping processing ZSTD_compress per user request
+BOLT-INFO: skipping processing ZSTD_estimateCDictSize_advanced per user request
+BOLT-INFO: skipping processing ZSTD_sizeof_matchState/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_estimateCDictSize per user request
+BOLT-INFO: skipping processing ZSTD_sizeof_CDict per user request
+BOLT-INFO: skipping processing ZSTD_createCDict_advanced per user request
+BOLT-INFO: skipping processing ZSTD_createCDict_advanced2 per user request
+BOLT-INFO: skipping processing ZSTD_dedicatedDictSearch_getCParams/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_createCDict_advanced_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_initCDict_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_createCDict per user request
+BOLT-INFO: skipping processing ZSTD_createCDict_byReference per user request
+BOLT-INFO: skipping processing ZSTD_initStaticCDict per user request
+BOLT-INFO: skipping processing ZSTD_getCParamsFromCDict per user request
+BOLT-INFO: skipping processing ZSTD_getDictID_fromCDict per user request
+BOLT-INFO: skipping processing ZSTD_compressBegin_usingCDict_advanced per user request
+BOLT-INFO: skipping processing ZSTD_compressBegin_usingCDict_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBegin_usingCDict_deprecated per user request
+BOLT-INFO: skipping processing ZSTD_compressBegin_usingCDict per user request
+BOLT-INFO: skipping processing ZSTD_compress_usingCDict_advanced per user request
+BOLT-INFO: skipping processing ZSTD_compress_usingCDict_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compress_usingCDict per user request
+BOLT-INFO: skipping processing ZSTD_createCStream per user request
+BOLT-INFO: skipping processing ZSTD_createCStream_advanced per user request
+BOLT-INFO: skipping processing ZSTD_initStaticCStream per user request
+BOLT-INFO: skipping processing ZSTD_freeCStream per user request
+BOLT-INFO: skipping processing ZSTD_CStreamOutSize per user request
+BOLT-INFO: skipping processing ZSTD_resetCStream per user request
+BOLT-INFO: skipping processing ZSTD_initCStream_internal per user request
+BOLT-INFO: skipping processing ZSTD_initCStream_usingCDict_advanced per user request
+BOLT-INFO: skipping processing ZSTD_initCStream_usingCDict per user request
+BOLT-INFO: skipping processing ZSTD_initCStream_advanced per user request
+BOLT-INFO: skipping processing ZSTD_initCStream_usingDict per user request
+BOLT-INFO: skipping processing ZSTD_initCStream_srcSize per user request
+BOLT-INFO: skipping processing ZSTD_initCStream per user request
+BOLT-INFO: skipping processing ZSTD_compressStream per user request
+BOLT-INFO: skipping processing ZSTD_nextInputSizeHint_MTorST/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_CCtx_init_compressStream2/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressStream_generic/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressStream2_simpleArgs per user request
+BOLT-INFO: skipping processing ZSTD_compressSequences per user request
+BOLT-INFO: skipping processing ZSTD_compressSequences_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_convertBlockSequences per user request
+BOLT-INFO: skipping processing convertSequences_noRepcodes/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_updateRep/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_get1BlockSummary per user request
+BOLT-INFO: skipping processing ZSTD_compressSequencesAndLiterals per user request
+BOLT-INFO: skipping processing ZSTD_compressSequencesAndLiterals_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_flushStream per user request
+BOLT-INFO: skipping processing ZSTD_endStream per user request
+BOLT-INFO: skipping processing ZSTD_defaultCLevel per user request
+BOLT-INFO: skipping processing ZSTD_getCParams per user request
+BOLT-INFO: skipping processing ZSTD_getParams per user request
+BOLT-INFO: skipping processing ZSTD_registerSequenceProducer per user request
+BOLT-INFO: skipping processing ZSTD_CCtxParams_registerSequenceProducer per user request
+BOLT-INFO: skipping processing ZSTD_cwksp_create/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_cwksp_reserve_aligned_init_once/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_advanceHashSalt/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_cwksp_internal_advance_phase/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_cwksp_reserve_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_window_correctOverflow/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_reduceIndex/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_reduceTable/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_reduceTable_btlazy2/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_targetCBlockSize/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_splitBlock/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_targetCBlockSize_body/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_transferSequences_wBlockDelim/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_safecopyLiterals/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_count/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_splitBlock_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_deriveBlockSplits/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressSeqStore_singleBlock/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_deriveSeqStoreChunk/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_countSeqStoreLiteralsBytes/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_countSeqStoreMatchBytes/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_deriveBlockSplitsHelper/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_buildEntropyStatisticsAndEstimateSubBlockSize/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_estimateBlockSize/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_estimateBlockSize_literal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_estimateBlockSize_sequences/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_estimateBlockSize_symbolType/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_seqStore_resolveOffCodes/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_copyBlockSequences/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_resetCCtx_usingCDict/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_shouldAttachDict/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_resetCCtx_byAttachingCDict/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_resetCCtx_byCopyingCDict/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_loadZstdDictionary/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_initLocalDict/1(*2) per user request
+BOLT-INFO: skipping processing determine_blockSize/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_transferSequences_noDelim/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_noCompressLiterals per user request
+BOLT-INFO: skipping processing ZSTD_compressRleLiteralsBlock per user request
+BOLT-INFO: skipping processing ZSTD_fseBitCost per user request
+BOLT-INFO: skipping processing ZSTD_crossEntropyCost per user request
+BOLT-INFO: skipping processing ZSTD_encodeSequences_default/1(*2) per user request
+BOLT-INFO: skipping processing BIT_closeCStream/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressSuperBlock per user request
+BOLT-INFO: skipping processing ZSTD_compressSubBlock_multi/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_estimateSubBlockSize/1(*2) per user request
+BOLT-INFO: skipping processing sizeBlockSequences/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressSubBlock/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_updateRep/2(*2) per user request
+BOLT-INFO: skipping processing ZSTD_getSequenceLength/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_estimateSubBlockSize_literal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_estimateSubBlockSize_sequences/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_estimateSubBlockSize_symbolType/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressSubBlock_literal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressSubBlock_sequences/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_fillDoubleHashTable per user request
+BOLT-INFO: skipping processing ZSTD_fillDoubleHashTableForCDict/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_doubleFast_noDict_6/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_doubleFast_noDict_7/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_doubleFast_dictMatchState per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_doubleFast_dictMatchState_4/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_doubleFast_dictMatchState_5/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_doubleFast_dictMatchState_6/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_doubleFast_dictMatchState_7/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_doubleFast_extDict per user request
+BOLT-INFO: skipping processing ZSTD_safecopyLiterals/2(*2) per user request
+BOLT-INFO: skipping processing ZSTD_count_2segments/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_doubleFast_extDict_generic/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_fillHashTableForCDict/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_fast_noDict_4_1/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_fast_noDict_6_1/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_fast_noDict_7_1/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_fast_noDict_4_0/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_fast_noDict_5_0/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_fast_noDict_6_0/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_fast_dictMatchState per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_fast_dictMatchState_4_0/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_fast_dictMatchState_5_0/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_fast_dictMatchState_6_0/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_fast_dictMatchState_7_0/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_fast_extDict per user request
+BOLT-INFO: skipping processing ZSTD_count_2segments/2(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_fast_extDict_generic/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_dedicatedDictSearch_lazy_loadDictionary per user request
+BOLT-INFO: skipping processing ZSTD_insertAndFindFirstIndex per user request
+BOLT-INFO: skipping processing ZSTD_row_update per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_greedy per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_greedy_dictMatchState per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_greedy_dedicatedDictSearch per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_greedy_row per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_greedy_dictMatchState_row per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_greedy_dedicatedDictSearch_row per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_lazy per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_lazy_dictMatchState per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_lazy_dedicatedDictSearch per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_lazy_row per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_lazy_dictMatchState_row per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_lazy_dedicatedDictSearch_row per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_lazy2 per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_lazy2_dictMatchState per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_lazy2_dedicatedDictSearch per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_lazy2_dictMatchState_row per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_lazy2_dedicatedDictSearch_row per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_btlazy2_dictMatchState per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_greedy_extDict per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_greedy_extDict_row per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_lazy_extDict per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_lazy_extDict_row per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_lazy2_extDict per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_lazy2_extDict_row per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_btlazy2_extDict per user request
+BOLT-INFO: skipping processing ZSTD_count_2segments/3(*2) per user request
+BOLT-INFO: skipping processing ZSTD_count/2(*2) per user request
+BOLT-INFO: skipping processing ZSTD_HcFindBestMatch_noDict_4/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_HcFindBestMatch_noDict_5/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_HcFindBestMatch_noDict_6/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_BtFindBestMatch_noDict_5/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_BtFindBestMatch_noDict_6/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_noDict_4_4/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_noDict_4_5/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_noDict_4_6/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_noDict_5_5/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_noDict_5_6/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_noDict_6_4/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_noDict_6_5/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_noDict_6_6/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_HcFindBestMatch_extDict_4/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_HcFindBestMatch_extDict_5/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_HcFindBestMatch_extDict_6/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_BtFindBestMatch_extDict_4/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_BtFindBestMatch_extDict_5/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_BtFindBestMatch_extDict_6/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_extDict_4_4/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_extDict_4_5/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_extDict_4_6/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_extDict_5_4/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_extDict_5_5/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_extDict_5_6/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_extDict_6_4/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_extDict_6_5/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_extDict_6_6/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_HcFindBestMatch_dictMatchState_4/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_HcFindBestMatch_dictMatchState_5/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_HcFindBestMatch_dictMatchState_6/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_BtFindBestMatch_dictMatchState_4/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_BtFindBestMatch_dictMatchState_5/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_BtFindBestMatch_dictMatchState_6/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_dictMatchState_4_4/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_dictMatchState_4_5/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_dictMatchState_4_6/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_dictMatchState_5_4/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_dictMatchState_5_5/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_dictMatchState_5_6/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_dictMatchState_6_4/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_dictMatchState_6_5/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_dictMatchState_6_6/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_HcFindBestMatch_dedicatedDictSearch_4/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_HcFindBestMatch_dedicatedDictSearch_5/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_HcFindBestMatch_dedicatedDictSearch_6/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_dedicatedDictSearch_4_4/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_dedicatedDictSearch_4_5/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_dedicatedDictSearch_4_6/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_dedicatedDictSearch_5_4/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_dedicatedDictSearch_5_5/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_dedicatedDictSearch_5_6/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_dedicatedDictSearch_6_4/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_dedicatedDictSearch_6_5/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_RowFindBestMatch_dedicatedDictSearch_6_6/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_updateDUBT/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_DUBT_findBetterDictMatch/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_safecopyLiterals/3(*2) per user request
+BOLT-INFO: skipping processing ZSTD_ldm_adjustParameters per user request
+BOLT-INFO: skipping processing ZSTD_ldm_fillHashTable per user request
+BOLT-INFO: skipping processing ZSTD_ldm_gear_feed/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_ldm_generateSequences per user request
+BOLT-INFO: skipping processing ZSTD_window_correctOverflow/2(*2) per user request
+BOLT-INFO: skipping processing ZSTD_ldm_generateSequences_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_ldm_skipSequences per user request
+BOLT-INFO: skipping processing ZSTD_ldm_skipRawSeqStoreBytes per user request
+BOLT-INFO: skipping processing ZSTD_ldm_blockCompress per user request
+BOLT-INFO: skipping processing maybeSplitSequence/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_ldm_fillFastTables/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_safecopyLiterals/4(*2) per user request
+BOLT-INFO: skipping processing ZSTD_updateTree per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_btopt per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_opt0/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_btultra per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_opt2/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_btultra2 per user request
+BOLT-INFO: skipping processing ZSTD_initStats_ultra/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_btopt_dictMatchState per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_btopt_extDict per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_btultra_dictMatchState per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_btultra_extDict per user request
+BOLT-INFO: skipping processing ZSTD_insertBt1/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_count/3(*2) per user request
+BOLT-INFO: skipping processing ZSTD_count_2segments/4(*2) per user request
+BOLT-INFO: skipping processing ZSTD_opt_getNextMatchAndUpdateSeqStore/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_rescaleFreqs/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_optLdm_processMatchCandidate/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_litLengthPrice/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_rawLiteralsCost/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_setBasePrices/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_btGetAllMatches_noDict_3/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_btGetAllMatches_noDict_4/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_btGetAllMatches_noDict_5/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_btGetAllMatches_noDict_6/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_btGetAllMatches_extDict_3/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_btGetAllMatches_extDict_4/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_btGetAllMatches_extDict_5/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_btGetAllMatches_extDict_6/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_btGetAllMatches_dictMatchState_3/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_btGetAllMatches_dictMatchState_4/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_btGetAllMatches_dictMatchState_5/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_btGetAllMatches_dictMatchState_6/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_insertAndFindFirstIndexHash3/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_optLdm_skipRawSeqStoreBytes/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_scaleStats/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_optLdm_maybeAddMatch/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_updateRep/3(*2) per user request
+BOLT-INFO: skipping processing ZSTD_recordFingerprint_11/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_recordFingerprint_1/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_createCCtx_advanced per user request
+BOLT-INFO: skipping processing ZSTDMT_createCCtx_advanced_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_freeCCtx per user request
+BOLT-INFO: skipping processing ZSTDMT_freeJobsTable/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_freeBufferPool/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_freeCCtxPool/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_serialState_free/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_sizeof_CCtx per user request
+BOLT-INFO: skipping processing ZSTDMT_sizeof_bufferPool/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_sizeof_CCtxPool/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_updateCParams_whileCompressing per user request
+BOLT-INFO: skipping processing ZSTDMT_getFrameProgression per user request
+BOLT-INFO: skipping processing ZSTDMT_initCStream_internal per user request
+BOLT-INFO: skipping processing ZSTDMT_resize/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_waitForAllJobsCompleted/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_computeOverlapSize/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_computeTargetJobLog/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_serialState_reset/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_nextInputSizeHint per user request
+BOLT-INFO: skipping processing ZSTDMT_createJobsTable/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_createBufferPool/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_createCCtxPool/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_createSeqPool/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_serialState_init/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_expandJobsTable/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_expandBufferPool/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_expandCCtxPool/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_window_update/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_waitForLdmComplete/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_doesOverlapWindow/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_writeLastEmptyBlock/1(*2) per user request
+BOLT-INFO: skipping processing HUF_decompress1X2_DCtx_wksp per user request
+BOLT-INFO: skipping processing HUF_decompress1X2_usingDTable_internal/1(*2) per user request
+BOLT-INFO: skipping processing HUF_selectDecoder per user request
+BOLT-INFO: skipping processing HUF_decompress1X_DCtx_wksp per user request
+BOLT-INFO: skipping processing HUF_decompress1X_usingDTable per user request
+BOLT-INFO: skipping processing HUF_decompress1X1_usingDTable_internal/1(*2) per user request
+BOLT-INFO: skipping processing HUF_decompress1X2_usingDTable_internal_bmi2/1(*2) per user request
+BOLT-INFO: skipping processing HUF_decompress1X2_usingDTable_internal_default/1(*2) per user request
+BOLT-INFO: skipping processing BIT_initDStream/1(*2) per user request
+BOLT-INFO: skipping processing HUF_decompress1X1_usingDTable_internal_default/1(*2) per user request
+BOLT-INFO: skipping processing HUF_decompress4X2_usingDTable_internal_default/1(*2) per user request
+BOLT-INFO: skipping processing HUF_decompress4X2_usingDTable_internal_fast_c_loop/1(*2) per user request
+BOLT-INFO: skipping processing HUF_decompress4X2_usingDTable_internal_bmi2/1(*2) per user request
+BOLT-INFO: skipping processing HUF_decompress4X1_usingDTable_internal_default/1(*2) per user request
+BOLT-INFO: skipping processing HUF_decompress4X1_usingDTable_internal_fast_c_loop/1(*2) per user request
+BOLT-INFO: skipping processing HUF_decompress4X1_usingDTable_internal_bmi2/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_DDict_dictContent per user request
+BOLT-INFO: skipping processing ZSTD_DDict_dictSize per user request
+BOLT-INFO: skipping processing ZSTD_copyDDictParameters per user request
+BOLT-INFO: skipping processing ZSTD_createDDict_advanced per user request
+BOLT-INFO: skipping processing ZSTD_initDDict_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_createDDict per user request
+BOLT-INFO: skipping processing ZSTD_createDDict_byReference per user request
+BOLT-INFO: skipping processing ZSTD_initStaticDDict per user request
+BOLT-INFO: skipping processing ZSTD_estimateDDictSize per user request
+BOLT-INFO: skipping processing ZSTD_sizeof_DDict per user request
+BOLT-INFO: skipping processing ZSTD_getDictID_fromDDict per user request
+BOLT-INFO: skipping processing ZSTD_loadEntropy_intoDDict/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_sizeof_DCtx per user request
+BOLT-INFO: skipping processing ZSTD_estimateDCtxSize per user request
+BOLT-INFO: skipping processing ZSTD_initStaticDCtx per user request
+BOLT-INFO: skipping processing ZSTD_initDCtx_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_createDCtx_advanced per user request
+BOLT-INFO: skipping processing ZSTD_createDCtx_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_createDCtx per user request
+BOLT-INFO: skipping processing ZSTD_freeDCtx per user request
+BOLT-INFO: skipping processing ZSTD_freeDDictHashSet/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_copyDCtx per user request
+BOLT-INFO: skipping processing ZSTD_isFrame per user request
+BOLT-INFO: skipping processing ZSTD_isSkippableFrame per user request
+BOLT-INFO: skipping processing ZSTD_frameHeaderSize per user request
+BOLT-INFO: skipping processing ZSTD_frameHeaderSize_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_getFrameHeader per user request
+BOLT-INFO: skipping processing ZSTD_getFrameContentSize per user request
+BOLT-INFO: skipping processing ZSTD_readSkippableFrame per user request
+BOLT-INFO: skipping processing ZSTD_findDecompressedSize per user request
+BOLT-INFO: skipping processing ZSTD_findFrameCompressedSize per user request
+BOLT-INFO: skipping processing ZSTD_getDecompressedSize per user request
+BOLT-INFO: skipping processing ZSTD_decompressBound per user request
+BOLT-INFO: skipping processing ZSTD_findFrameSizeInfo/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_decompressionMargin per user request
+BOLT-INFO: skipping processing ZSTD_insertBlock per user request
+BOLT-INFO: skipping processing ZSTD_decompress_usingDict per user request
+BOLT-INFO: skipping processing ZSTD_decompressMultiFrame/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_decompressDCtx per user request
+BOLT-INFO: skipping processing ZSTD_decompress_usingDDict per user request
+BOLT-INFO: skipping processing ZSTD_getDDict/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_decompress per user request
+BOLT-INFO: skipping processing ZSTD_decodeFrameHeader/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_DCtx_trace_end/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_loadDEntropy per user request
+BOLT-INFO: skipping processing ZSTD_decompressBegin per user request
+BOLT-INFO: skipping processing ZSTD_decompressBegin_usingDict per user request
+BOLT-INFO: skipping processing ZSTD_decompress_insertDictionary/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_decompressBegin_usingDDict per user request
+BOLT-INFO: skipping processing ZSTD_getDictID_fromDict per user request
+BOLT-INFO: skipping processing ZSTD_getDictID_fromFrame per user request
+BOLT-INFO: skipping processing ZSTD_createDStream per user request
+BOLT-INFO: skipping processing ZSTD_initStaticDStream per user request
+BOLT-INFO: skipping processing ZSTD_createDStream_advanced per user request
+BOLT-INFO: skipping processing ZSTD_freeDStream per user request
+BOLT-INFO: skipping processing ZSTD_DStreamOutSize per user request
+BOLT-INFO: skipping processing ZSTD_DCtx_loadDictionary_advanced per user request
+BOLT-INFO: skipping processing ZSTD_DCtx_loadDictionary_byReference per user request
+BOLT-INFO: skipping processing ZSTD_DCtx_loadDictionary per user request
+BOLT-INFO: skipping processing ZSTD_DCtx_refPrefix_advanced per user request
+BOLT-INFO: skipping processing ZSTD_DCtx_refPrefix per user request
+BOLT-INFO: skipping processing ZSTD_initDStream_usingDict per user request
+BOLT-INFO: skipping processing ZSTD_DCtx_reset per user request
+BOLT-INFO: skipping processing ZSTD_initDStream per user request
+BOLT-INFO: skipping processing ZSTD_DCtx_refDDict per user request
+BOLT-INFO: skipping processing ZSTD_initDStream_usingDDict per user request
+BOLT-INFO: skipping processing ZSTD_resetDStream per user request
+BOLT-INFO: skipping processing ZSTD_createDDictHashSet/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_DDictHashSet_addDDict/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_DCtx_setMaxWindowSize per user request
+BOLT-INFO: skipping processing ZSTD_dParam_getBounds per user request
+BOLT-INFO: skipping processing ZSTD_DCtx_setFormat per user request
+BOLT-INFO: skipping processing ZSTD_DCtx_setParameter per user request
+BOLT-INFO: skipping processing ZSTD_DCtx_getParameter per user request
+BOLT-INFO: skipping processing ZSTD_sizeof_DStream per user request
+BOLT-INFO: skipping processing ZSTD_decodingBufferSize_min per user request
+BOLT-INFO: skipping processing ZSTD_estimateDStreamSize per user request
+BOLT-INFO: skipping processing ZSTD_estimateDStreamSize_fromFrame per user request
+BOLT-INFO: skipping processing ZSTD_DCtx_selectFrameDDict/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_decompressStream_simpleArgs per user request
+BOLT-INFO: skipping processing ZSTD_cpuid/2(*2) per user request
+BOLT-INFO: skipping processing ZSTD_decompressFrame/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_DDictHashSet_expand/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_DDictHashSet_emplaceDDict/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_DDictHashSet_getDDict/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_decodeLiteralsBlock_wrapper per user request
+BOLT-INFO: skipping processing ZSTD_buildFSETable per user request
+BOLT-INFO: skipping processing ZSTD_buildFSETable_body_default/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_decompressSequencesLong/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_decompressSequencesSplitLitBuffer/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_decompressBlock_deprecated per user request
+BOLT-INFO: skipping processing ZSTD_decompressBlock per user request
+BOLT-INFO: skipping processing ZSTD_decompressSequencesLong_bmi2/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_decompressSequencesLong_default/1(*2) per user request
+BOLT-INFO: skipping processing BIT_initDStream/2(*2) per user request
+BOLT-INFO: skipping processing ZSTD_initFseState/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_safecopyDstBeforeSrc/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_execSequenceEnd/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_safecopy/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_execSequenceEndSplitLitBuffer/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_decompressSequencesSplitLitBuffer_default/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_decompressSequences_default/1(*2) per user request
+BOLT-INFO: skipping processing COVER_sum per user request
+BOLT-INFO: skipping processing COVER_warnOnSmallCorpus per user request
+BOLT-INFO: skipping processing COVER_computeEpochs per user request
+BOLT-INFO: skipping processing ZDICT_trainFromBuffer_cover per user request
+BOLT-INFO: skipping processing COVER_ctx_init/1(*2) per user request
+BOLT-INFO: skipping processing COVER_ctx_destroy/1(*2) per user request
+BOLT-INFO: skipping processing COVER_buildDictionary/1(*2) per user request
+BOLT-INFO: skipping processing COVER_checkTotalCompressedSize per user request
+BOLT-INFO: skipping processing COVER_best_init per user request
+BOLT-INFO: skipping processing COVER_best_wait per user request
+BOLT-INFO: skipping processing COVER_best_destroy per user request
+BOLT-INFO: skipping processing COVER_best_start per user request
+BOLT-INFO: skipping processing COVER_best_finish per user request
+BOLT-INFO: skipping processing COVER_dictSelectionError per user request
+BOLT-INFO: skipping processing COVER_dictSelectionIsError per user request
+BOLT-INFO: skipping processing COVER_dictSelectionFree per user request
+BOLT-INFO: skipping processing COVER_selectDict per user request
+BOLT-INFO: skipping processing ZDICT_optimizeTrainFromBuffer_cover per user request
+BOLT-INFO: skipping processing COVER_tryParameters/1(*2) per user request
+BOLT-INFO: skipping processing stableSort/1(*2) per user request
+BOLT-INFO: skipping processing COVER_groupBy/1(*2) per user request
+BOLT-INFO: skipping processing COVER_cmp8/1(*2) per user request
+BOLT-INFO: skipping processing COVER_cmp/1(*2) per user request
+BOLT-INFO: skipping processing COVER_group/1(*2) per user request
+BOLT-INFO: skipping processing COVER_strict_cmp8/1(*2) per user request
+BOLT-INFO: skipping processing COVER_strict_cmp/1(*2) per user request
+BOLT-INFO: skipping processing COVER_selectSegment/1(*2) per user request
+BOLT-INFO: skipping processing COVER_map_remove/1(*2) per user request
+BOLT-INFO: skipping processing COVER_map_index/1(*2) per user request
+BOLT-INFO: skipping processing divsufsort per user request
+BOLT-INFO: skipping processing sort_typeBstar/1(*2) per user request
+BOLT-INFO: skipping processing construct_SA/1(*2) per user request
+BOLT-INFO: skipping processing divbwt per user request
+BOLT-INFO: skipping processing construct_BWT/1(*2) per user request
+BOLT-INFO: skipping processing construct_BWT_indexes/1(*2) per user request
+BOLT-INFO: skipping processing trsort/1(*2) per user request
+BOLT-INFO: skipping processing ss_mintrosort/1(*2) per user request
+BOLT-INFO: skipping processing ss_swapmerge/1(*2) per user request
+BOLT-INFO: skipping processing ss_compare/1(*2) per user request
+BOLT-INFO: skipping processing ss_insertionsort/1(*2) per user request
+BOLT-INFO: skipping processing ss_heapsort/1(*2) per user request
+BOLT-INFO: skipping processing ss_partition/1(*2) per user request
+BOLT-INFO: skipping processing ss_pivot/1(*2) per user request
+BOLT-INFO: skipping processing ss_fixdown/1(*2) per user request
+BOLT-INFO: skipping processing ss_median3/1(*2) per user request
+BOLT-INFO: skipping processing ss_median5/1(*2) per user request
+BOLT-INFO: skipping processing ss_mergebackward/1(*2) per user request
+BOLT-INFO: skipping processing ss_mergeforward/1(*2) per user request
+BOLT-INFO: skipping processing tr_ilg/1(*2) per user request
+BOLT-INFO: skipping processing ZDICT_trainFromBuffer_fastCover per user request
+BOLT-INFO: skipping processing FASTCOVER_ctx_init/1(*2) per user request
+BOLT-INFO: skipping processing FASTCOVER_buildDictionary/1(*2) per user request
+BOLT-INFO: skipping processing FASTCOVER_ctx_destroy/1(*2) per user request
+BOLT-INFO: skipping processing ZDICT_optimizeTrainFromBuffer_fastCover per user request
+BOLT-INFO: skipping processing FASTCOVER_tryParameters/1(*2) per user request
+BOLT-INFO: skipping processing FASTCOVER_computeFrequency/1(*2) per user request
+BOLT-INFO: skipping processing FASTCOVER_selectSegment/1(*2) per user request
+BOLT-INFO: skipping processing ZDICT_isError per user request
+BOLT-INFO: skipping processing ZDICT_getErrorName per user request
+BOLT-INFO: skipping processing ZDICT_getDictID per user request
+BOLT-INFO: skipping processing ZDICT_getDictHeaderSize per user request
+BOLT-INFO: skipping processing ZDICT_finalizeDictionary per user request
+BOLT-INFO: skipping processing ZDICT_analyzeEntropy/1(*2) per user request
+BOLT-INFO: skipping processing ZDICT_trainFromBuffer_legacy per user request
+BOLT-INFO: skipping processing ZDICT_fillNoise/1(*2) per user request
+BOLT-INFO: skipping processing ZDICT_trainFromBuffer_unsafe_legacy/1(*2) per user request
+BOLT-INFO: skipping processing ZDICT_trainFromBuffer per user request
+BOLT-INFO: skipping processing ZDICT_addEntropyTablesFromBuffer per user request
+BOLT-INFO: skipping processing ZDICT_addEntropyTablesFromBuffer_advanced/1(*2) per user request
+BOLT-INFO: skipping processing ZDICT_countEStats/1(*2) per user request
+BOLT-INFO: skipping processing ZDICT_trainBuffer_legacy/1(*2) per user request
+BOLT-INFO: skipping processing ZDICT_printHex/1(*2) per user request
+BOLT-INFO: skipping processing ZDICT_analyzePos/1(*2) per user request
+BOLT-INFO: skipping processing ZDICT_insertDictItem/1(*2) per user request
+BOLT-INFO: skipping processing ZDICT_tryMerge/1(*2) per user request
+BOLT-INFO: skipping processing BMK_isSuccessful_runOutcome per user request
+BOLT-INFO: skipping processing BMK_extract_runTime per user request
+BOLT-INFO: skipping processing BMK_extract_errorResult per user request
+BOLT-INFO: skipping processing BMK_benchFunction per user request
+BOLT-INFO: skipping processing BMK_createTimedFnState per user request
+BOLT-INFO: skipping processing BMK_resetTimedFnState per user request
+BOLT-INFO: skipping processing BMK_freeTimedFnState per user request
+BOLT-INFO: skipping processing BMK_initStatic_timedFnState per user request
+BOLT-INFO: skipping processing BMK_isCompleted_TimedFn per user request
+BOLT-INFO: skipping processing BMK_benchTimedFn per user request
+BOLT-INFO: skipping processing BMK_initAdvancedParams per user request
+BOLT-INFO: skipping processing BMK_isSuccessful_benchOutcome per user request
+BOLT-INFO: skipping processing BMK_extract_benchResult per user request
+BOLT-INFO: skipping processing BMK_benchMemAdvanced per user request
+BOLT-INFO: skipping processing BMK_benchMemAdvancedNoAlloc/1(*2) per user request
+BOLT-INFO: skipping processing BMK_benchMem per user request
+BOLT-INFO: skipping processing BMK_syntheticTest per user request
+BOLT-INFO: skipping processing formatString_u/1(*2) per user request
+BOLT-INFO: skipping processing BMK_benchCLevels/1(*2) per user request
+BOLT-INFO: skipping processing BMK_benchFilesAdvanced per user request
+BOLT-INFO: skipping processing BMK_loadFiles/1(*2) per user request
+BOLT-INFO: skipping processing BMK_benchFiles per user request
+BOLT-INFO: skipping processing XXH_INLINE_XXH64/1(*2) per user request
+BOLT-INFO: skipping processing local_defaultCompress/1(*2) per user request
+BOLT-INFO: skipping processing local_initCCtx/1(*2) per user request
+BOLT-INFO: skipping processing local_defaultDecompress/1(*2) per user request
+BOLT-INFO: skipping processing local_initDCtx/1(*2) per user request
+BOLT-INFO: skipping processing XXH64_finalize/2(*2) per user request
+BOLT-INFO: skipping processing BMK_initCCtx/1(*2) per user request
+BOLT-INFO: skipping processing BMK_initDCtx/1(*2) per user request
+BOLT-INFO: skipping processing writeUint_varLen/1(*2) per user request
+BOLT-INFO: skipping processing RDG_genBuffer per user request
+BOLT-INFO: skipping processing RDG_fillLiteralDistrib/1(*2) per user request
+BOLT-INFO: skipping processing RDG_genBlock/1(*2) per user request
+BOLT-INFO: skipping processing RDG_genStdout per user request
+BOLT-INFO: skipping processing DiB_trainFromFiles per user request
+BOLT-INFO: skipping processing DiB_fileStats/1(*2) per user request
+BOLT-INFO: skipping processing DiB_loadFiles/1(*2) per user request
+BOLT-INFO: skipping processing DiB_fillNoise/1(*2) per user request
+BOLT-INFO: skipping processing DiB_saveDict/1(*2) per user request
+BOLT-INFO: skipping processing FIO_zlibVersion per user request
+BOLT-INFO: skipping processing FIO_lz4Version per user request
+BOLT-INFO: skipping processing FIO_lzmaVersion per user request
+BOLT-INFO: skipping processing FIO_addAbortHandler per user request
+BOLT-INFO: skipping processing ABRThandler/1(*2) per user request
+BOLT-INFO: skipping processing FIO_createPreferences per user request
+BOLT-INFO: skipping processing FIO_createContext per user request
+BOLT-INFO: skipping processing FIO_freePreferences per user request
+BOLT-INFO: skipping processing FIO_freeContext per user request
+BOLT-INFO: skipping processing FIO_setNotificationLevel per user request
+BOLT-INFO: skipping processing FIO_setProgressSetting per user request
+BOLT-INFO: skipping processing FIO_setCompressionType per user request
+BOLT-INFO: skipping processing FIO_overwriteMode per user request
+BOLT-INFO: skipping processing FIO_setSparseWrite per user request
+BOLT-INFO: skipping processing FIO_setDictIDFlag per user request
+BOLT-INFO: skipping processing FIO_setChecksumFlag per user request
+BOLT-INFO: skipping processing FIO_setRemoveSrcFile per user request
+BOLT-INFO: skipping processing FIO_setMemLimit per user request
+BOLT-INFO: skipping processing FIO_setNbWorkers per user request
+BOLT-INFO: skipping processing FIO_setExcludeCompressedFile per user request
+BOLT-INFO: skipping processing FIO_setAllowBlockDevices per user request
+BOLT-INFO: skipping processing FIO_setBlockSize per user request
+BOLT-INFO: skipping processing FIO_setOverlapLog per user request
+BOLT-INFO: skipping processing FIO_setAdaptiveMode per user request
+BOLT-INFO: skipping processing FIO_setUseRowMatchFinder per user request
+BOLT-INFO: skipping processing FIO_setRsyncable per user request
+BOLT-INFO: skipping processing FIO_setStreamSrcSize per user request
+BOLT-INFO: skipping processing FIO_setTargetCBlockSize per user request
+BOLT-INFO: skipping processing FIO_setSrcSizeHint per user request
+BOLT-INFO: skipping processing FIO_setTestMode per user request
+BOLT-INFO: skipping processing FIO_setLiteralCompressionMode per user request
+BOLT-INFO: skipping processing FIO_setAdaptMin per user request
+BOLT-INFO: skipping processing FIO_setAdaptMax per user request
+BOLT-INFO: skipping processing FIO_setLdmFlag per user request
+BOLT-INFO: skipping processing FIO_setLdmHashLog per user request
+BOLT-INFO: skipping processing FIO_setLdmMinMatch per user request
+BOLT-INFO: skipping processing FIO_setLdmBucketSizeLog per user request
+BOLT-INFO: skipping processing FIO_setLdmHashRateLog per user request
+BOLT-INFO: skipping processing FIO_setPatchFromMode per user request
+BOLT-INFO: skipping processing FIO_setContentSize per user request
+BOLT-INFO: skipping processing FIO_setAsyncIOFlag per user request
+BOLT-INFO: skipping processing FIO_setPassThroughFlag per user request
+BOLT-INFO: skipping processing FIO_setMMapDict per user request
+BOLT-INFO: skipping processing FIO_setHasStdoutOutput per user request
+BOLT-INFO: skipping processing FIO_setNbFilesTotal per user request
+BOLT-INFO: skipping processing FIO_determineHasStdinInput per user request
+BOLT-INFO: skipping processing FIO_checkFilenameCollisions per user request
+BOLT-INFO: skipping processing FIO_displayCompressionParameters per user request
+BOLT-INFO: skipping processing FIO_compressFilename per user request
+BOLT-INFO: skipping processing FIO_createCResources/1(*2) per user request
+BOLT-INFO: skipping processing FIO_compressFilename_srcFile/1(*2) per user request
+BOLT-INFO: skipping processing FIO_freeCResources/1(*2) per user request
+BOLT-INFO: skipping processing FIO_compressMultipleFilenames per user request
+BOLT-INFO: skipping processing FIO_multiFilesConcatWarning/1(*2) per user request
+BOLT-INFO: skipping processing FIO_openDstFile/1(*2) per user request
+BOLT-INFO: skipping processing FIO_determineCompressedName/1(*2) per user request
+BOLT-INFO: skipping processing FIO_shouldDisplayMultipleFileSummary/1(*2) per user request
+BOLT-INFO: skipping processing FIO_decompressFilename per user request
+BOLT-INFO: skipping processing FIO_createDResources/1(*2) per user request
+BOLT-INFO: skipping processing FIO_decompressSrcFile/1(*2) per user request
+BOLT-INFO: skipping processing FIO_freeDResources/1(*2) per user request
+BOLT-INFO: skipping processing FIO_decompressMultipleFilenames per user request
+BOLT-INFO: skipping processing FIO_determineDstName/1(*2) per user request
+BOLT-INFO: skipping processing FIO_listMultipleFiles per user request
+BOLT-INFO: skipping processing FIO_listFile/1(*2) per user request
+BOLT-INFO: skipping processing FIO_getDictFileStat/1(*2) per user request
+BOLT-INFO: skipping processing FIO_adjustParamsForPatchFromMode/1(*2) per user request
+BOLT-INFO: skipping processing FIO_initDict/1(*2) per user request
+BOLT-INFO: skipping processing FIO_highbit64/1(*2) per user request
+BOLT-INFO: skipping processing FIO_adjustMemLimitForPatchFromMode/1(*2) per user request
+BOLT-INFO: skipping processing FIO_setDictBufferMalloc/1(*2) per user request
+BOLT-INFO: skipping processing FIO_setDictBufferMMap/1(*2) per user request
+BOLT-INFO: skipping processing FIO_openSrcFile/1(*2) per user request
+BOLT-INFO: skipping processing FIO_compressFilename_dstFile/1(*2) per user request
+BOLT-INFO: skipping processing FIO_removeFile/1(*2) per user request
+BOLT-INFO: skipping processing addHandler/1(*2) per user request
+BOLT-INFO: skipping processing FIO_compressFilename_internal/1(*2) per user request
+BOLT-INFO: skipping processing INThandler/1(*2) per user request
+BOLT-INFO: skipping processing FIO_freeDict/1(*2) per user request
+BOLT-INFO: skipping processing FIO_createFilename_fromOutDir/1(*2) per user request
+BOLT-INFO: skipping processing FIO_decompressDstFile/1(*2) per user request
+BOLT-INFO: skipping processing FIO_decompressFrames/1(*2) per user request
+BOLT-INFO: skipping processing FIO_passThrough/1(*2) per user request
+BOLT-INFO: skipping processing FIO_zstdErrorHelp/1(*2) per user request
+BOLT-INFO: skipping processing getFileInfo/1(*2) per user request
+BOLT-INFO: skipping processing displayInfo/1(*2) per user request
+BOLT-INFO: skipping processing getFileInfo_fileConfirmed/1(*2) per user request
+BOLT-INFO: skipping processing FIO_analyzeFrames/1(*2) per user request
+BOLT-INFO: skipping processing AIO_supported per user request
+BOLT-INFO: skipping processing AIO_WritePool_acquireJob per user request
+BOLT-INFO: skipping processing AIO_WritePool_setFile per user request
+BOLT-INFO: skipping processing AIO_WritePool_getFile per user request
+BOLT-INFO: skipping processing AIO_WritePool_releaseIoJob per user request
+BOLT-INFO: skipping processing AIO_WritePool_closeFile per user request
+BOLT-INFO: skipping processing AIO_WritePool_create per user request
+BOLT-INFO: skipping processing AIO_WritePool_free per user request
+BOLT-INFO: skipping processing AIO_WritePool_setAsync per user request
+BOLT-INFO: skipping processing AIO_ReadPool_create per user request
+BOLT-INFO: skipping processing AIO_ReadPool_free per user request
+BOLT-INFO: skipping processing AIO_ReadPool_getFile per user request
+BOLT-INFO: skipping processing AIO_ReadPool_closeFile per user request
+BOLT-INFO: skipping processing AIO_ReadPool_consumeAndRefill per user request
+BOLT-INFO: skipping processing AIO_ReadPool_setAsync per user request
+BOLT-INFO: skipping processing LOREM_genBlock per user request
+BOLT-INFO: skipping processing init_word_distrib/1(*2) per user request
+BOLT-INFO: skipping processing generateFirstSentence/1(*2) per user request
+BOLT-INFO: skipping processing generateParagraph/1(*2) per user request
+BOLT-INFO: skipping processing LOREM_genBuffer per user request
+BOLT-INFO: skipping processing countFreqs/1(*2) per user request
+BOLT-INFO: skipping processing generateWord/1(*2) per user request
+BOLT-INFO: skipping processing writeLastCharacters/1(*2) per user request
+BOLT-INFO: skipping processing generateSentence/1(*2) per user request
+BOLT-INFO: skipping processing UTIL_getSpanTimeNano per user request
+BOLT-INFO: skipping processing UTIL_getSpanTimeMicro per user request
+BOLT-INFO: skipping processing UTIL_clockSpanMicro per user request
+BOLT-INFO: skipping processing UTIL_clockSpanNano per user request
+BOLT-INFO: skipping processing UTIL_waitForNextTick per user request
+BOLT-INFO: skipping processing UTIL_support_MT_measurements per user request
+BOLT-INFO: skipping processing UTIL_requireUserConfirmation per user request
+BOLT-INFO: skipping processing UTIL_traceFileStat per user request
+BOLT-INFO: skipping processing UTIL_chmod per user request
+BOLT-INFO: skipping processing UTIL_fchmod per user request
+BOLT-INFO: skipping processing UTIL_utime per user request
+BOLT-INFO: skipping processing UTIL_setFileStat per user request
+BOLT-INFO: skipping processing UTIL_setFDStat per user request
+BOLT-INFO: skipping processing UTIL_isDirectory per user request
+BOLT-INFO: skipping processing UTIL_isDirectoryStat per user request
+BOLT-INFO: skipping processing UTIL_compareStr per user request
+BOLT-INFO: skipping processing UTIL_isSameFile per user request
+BOLT-INFO: skipping processing UTIL_isSameFileStat per user request
+BOLT-INFO: skipping processing UTIL_isFIFO per user request
+BOLT-INFO: skipping processing UTIL_isFIFOStat per user request
+BOLT-INFO: skipping processing UTIL_isBlockDevStat per user request
+BOLT-INFO: skipping processing UTIL_isLink per user request
+BOLT-INFO: skipping processing UTIL_fakeStdinIsConsole per user request
+BOLT-INFO: skipping processing UTIL_fakeStdoutIsConsole per user request
+BOLT-INFO: skipping processing UTIL_fakeStderrIsConsole per user request
+BOLT-INFO: skipping processing UTIL_getFileSize per user request
+BOLT-INFO: skipping processing UTIL_getTotalFileSize per user request
+BOLT-INFO: skipping processing UTIL_createFileNamesTable_fromFileName per user request
+BOLT-INFO: skipping processing readLinesFromFile/1(*2) per user request
+BOLT-INFO: skipping processing UTIL_assembleFileNamesTable per user request
+BOLT-INFO: skipping processing UTIL_assembleFileNamesTable2/1(*2) per user request
+BOLT-INFO: skipping processing UTIL_searchFileNamesTable per user request
+BOLT-INFO: skipping processing UTIL_refFilename per user request
+BOLT-INFO: skipping processing UTIL_mergeFileNamesTable per user request
+BOLT-INFO: skipping processing getTotalTableSize/1(*2) per user request
+BOLT-INFO: skipping processing UTIL_isCompressedFile per user request
+BOLT-INFO: skipping processing UTIL_getFileExtension per user request
+BOLT-INFO: skipping processing UTIL_createMirroredDestDirName per user request
+BOLT-INFO: skipping processing mallocAndJoin2Dir/1(*2) per user request
+BOLT-INFO: skipping processing trimPath/1(*2) per user request
+BOLT-INFO: skipping processing convertPathnameToDirName/1(*2) per user request
+BOLT-INFO: skipping processing UTIL_mirrorSourceFilesDirectories per user request
+BOLT-INFO: skipping processing makeDir/1(*2) per user request
+BOLT-INFO: skipping processing makeMirroredDestDirs/1(*2) per user request
+BOLT-INFO: skipping processing UTIL_createExpandedFNT per user request
+BOLT-INFO: skipping processing UTIL_realloc/1(*2) per user request
+BOLT-INFO: skipping processing UTIL_prepareFileList/1(*2) per user request
+BOLT-INFO: skipping processing UTIL_expandFNT per user request
+BOLT-INFO: skipping processing UTIL_createFNT_fromROTable per user request
+BOLT-INFO: skipping processing UTIL_countCores per user request
+BOLT-INFO: skipping processing UTIL_countPhysicalCores per user request
+BOLT-INFO: skipping processing UTIL_countLogicalCores per user request
+BOLT-INFO: skipping processing readLineFromFile/1(*2) per user request
+BOLT-INFO: skipping processing pathnameHas2Dots/1(*2) per user request
+BOLT-INFO: skipping processing trimLeadingCurrentDirConst/1(*2) per user request
+BOLT-INFO: skipping processing makeUniqueMirroredDestDirs/1(*2) per user request
+BOLT-INFO: skipping processing compareDir/1(*2) per user request
+BOLT-INFO: skipping processing firstIsParentOrSameDirOfSecond/1(*2) per user request
+BOLT-INFO: skipping processing mirrorSrcDirRecursive/1(*2) per user request
+BOLT-INFO: skipping processing mirrorSrcDir/1(*2) per user request
+BOLT-INFO: skipping processing getDirMode/1(*2) per user request
+BOLT-INFO: skipping processing init_cLevel/1(*2) per user request
+BOLT-INFO: skipping processing checkLibVersion/1(*2) per user request
+BOLT-INFO: skipping processing lastNameFromPath/1(*2) per user request
+BOLT-INFO: skipping processing printVersion/1(*2) per user request
+BOLT-INFO: skipping processing usageAdvanced/1(*2) per user request
+BOLT-INFO: skipping processing longCommandWArg/1(*2) per user request
+BOLT-INFO: skipping processing parseAdaptParameters/1(*2) per user request
+BOLT-INFO: skipping processing badUsage/1(*2) per user request
+BOLT-INFO: skipping processing parseCoverParameters/1(*2) per user request
+BOLT-INFO: skipping processing parseFastCoverParameters/1(*2) per user request
+BOLT-INFO: skipping processing parseLegacyParameters/1(*2) per user request
+BOLT-INFO: skipping processing readU32FromChar/1(*2) per user request
+BOLT-INFO: skipping processing errorOut/1(*2) per user request
+BOLT-INFO: skipping processing readSizeTFromChar/1(*2) per user request
+BOLT-INFO: skipping processing parseCompressionParameters/1(*2) per user request
+BOLT-INFO: skipping processing usage/1(*2) per user request
+BOLT-INFO: skipping processing default_nbThreads/1(*2) per user request
+BOLT-INFO: skipping processing printDefaultCParams/1(*2) per user request
+BOLT-INFO: skipping processing printActualCParams/1(*2) per user request
+BOLT-INFO: skipping processing waitEnter/1(*2) per user request
+BOLT-INFO: skipping processing readU32FromCharChecked/1(*2) per user request
+BOLT-INFO: skipping processing readIntFromChar/1(*2) per user request
+BOLT-INFO: skipping processing readSizeTFromCharChecked/1(*2) per user request
+BOLT-INFO: skipping processing TRACE_enable per user request
+BOLT-INFO: skipping processing TRACE_finish per user request
+BOLT-INFO: skipping processing ZSTD_trace_compress_end per user request
+BOLT-INFO: skipping processing TRACE_log/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_trace_decompress_begin per user request
+BOLT-INFO: skipping processing ZSTD_trace_decompress_end per user request
+BOLT-INFO: skipping processing ZSTD_XXH64_update per user request
+BOLT-INFO: skipping processing HIST_count_parallel_wksp/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_doubleFast per user request
+BOLT-INFO: skipping processing ZSTD_count/4(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_fast per user request
+BOLT-INFO: skipping processing ZSTD_count/5(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_lazy2_row per user request
+BOLT-INFO: skipping processing ZSTD_recordFingerprint_43/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_recordFingerprint_5/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_buildFSETable_body_bmi2/1(*2) per user request
+BOLT-INFO: skipping processing _start per user request
+BOLT-INFO: skipping processing deregister_tm_clones/1(*2) per user request
+BOLT-INFO: skipping processing register_tm_clones/1(*2) per user request
+BOLT-INFO: skipping processing __do_global_dtors_aux/1(*2) per user request
+BOLT-INFO: skipping processing frame_dummy/1(*2) per user request
+BOLT-INFO: skipping processing FSE_readNCount_body_bmi2/1(*2) per user request
+BOLT-INFO: skipping processing FSE_readNCount per user request
+BOLT-INFO: skipping processing HUF_readStats_wksp per user request
+BOLT-INFO: skipping processing HUF_readStats_body_bmi2/1(*2) per user request
+BOLT-INFO: skipping processing FSE_decompress_wksp_bmi2 per user request
+BOLT-INFO: skipping processing FSE_decompress_wksp_body_bmi2/1(*2) per user request
+BOLT-INFO: skipping processing BIT_initDStream/3(*2) per user request
+BOLT-INFO: skipping processing FSE_initDState/1(*2) per user request
+BOLT-INFO: skipping processing POOL_create per user request
+BOLT-INFO: skipping processing POOL_create_advanced per user request
+BOLT-INFO: skipping processing POOL_thread/1(*2) per user request
+BOLT-INFO: skipping processing POOL_add per user request
+BOLT-INFO: skipping processing ZSTD_XXH64_reset per user request
+BOLT-INFO: skipping processing ZSTD_isError per user request
+BOLT-INFO: skipping processing FSE_writeNCount per user request
+BOLT-INFO: skipping processing FSE_writeNCount_generic/1(*2) per user request
+BOLT-INFO: skipping processing FSE_optimalTableLog_internal per user request
+BOLT-INFO: skipping processing FSE_optimalTableLog per user request
+BOLT-INFO: skipping processing FSE_normalizeCount per user request
+BOLT-INFO: skipping processing FSE_compress_usingCTable per user request
+BOLT-INFO: skipping processing FSE_compress_usingCTable_generic/1(*2) per user request
+BOLT-INFO: skipping processing HIST_add per user request
+BOLT-INFO: skipping processing HIST_count_simple per user request
+BOLT-INFO: skipping processing HIST_countFast_wksp per user request
+BOLT-INFO: skipping processing HIST_count_wksp per user request
+BOLT-INFO: skipping processing HUF_writeCTable_wksp per user request
+BOLT-INFO: skipping processing HUF_buildCTable_wksp per user request
+BOLT-INFO: skipping processing HUF_estimateCompressedSize per user request
+BOLT-INFO: skipping processing HUF_validateCTable per user request
+BOLT-INFO: skipping processing HUF_compress1X_usingCTable_internal/1(*2) per user request
+BOLT-INFO: skipping processing HUF_compress4X_usingCTable_internal/1(*2) per user request
+BOLT-INFO: skipping processing HUF_optimalTableLog per user request
+BOLT-INFO: skipping processing HUF_compress1X_repeat per user request
+BOLT-INFO: skipping processing HUF_compress_internal/1(*2) per user request
+BOLT-INFO: skipping processing HUF_compress4X_repeat per user request
+BOLT-INFO: skipping processing HUF_closeCStream/1(*2) per user request
+BOLT-INFO: skipping processing HUF_compressCTable_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_minCLevel per user request
+BOLT-INFO: skipping processing ZSTD_CCtx_setParameter per user request
+BOLT-INFO: skipping processing ZSTD_CCtxParams_setParameter per user request
+BOLT-INFO: skipping processing ZSTD_clearAllDicts/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_reset_compressedBlockState per user request
+BOLT-INFO: skipping processing ZSTD_invalidateRepCodes per user request
+BOLT-INFO: skipping processing ZSTD_referenceExternalSequences per user request
+BOLT-INFO: skipping processing ZSTD_compressContinue_public per user request
+BOLT-INFO: skipping processing ZSTD_compressContinue_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBegin_advanced_internal per user request
+BOLT-INFO: skipping processing ZSTD_compressBegin_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_CStreamInSize per user request
+BOLT-INFO: skipping processing ZSTD_compressStream2 per user request
+BOLT-INFO: skipping processing ZSTD_writeFrameHeader/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_resetCCtx_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_cwksp_reserve_aligned64/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_window_update/2(*2) per user request
+BOLT-INFO: skipping processing ZSTD_overflowCorrectIfNeeded/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_internal/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_buildSeqStore/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_isRLE/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_entropyCompressSeqStore/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressLiterals per user request
+BOLT-INFO: skipping processing ZSTD_selectEncodingType per user request
+BOLT-INFO: skipping processing ZSTD_fillDoubleHashTableForCCtx/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_doubleFast_noDict_4/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_fillHashTable per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_fast_noDict_5_1/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_safecopyLiterals/5(*2) per user request
+BOLT-INFO: skipping processing ZSTD_compressBlock_btlazy2 per user request
+BOLT-INFO: skipping processing ZSTD_BtFindBestMatch_noDict_4/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_DUBT_findBestMatch/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_ldm_getTableSize per user request
+BOLT-INFO: skipping processing ZSTD_ldm_getMaxNbSeq per user request
+BOLT-INFO: skipping processing ZSTDMT_releaseAllJobResources/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_toFlushNow per user request
+BOLT-INFO: skipping processing ZSTDMT_compressStream_generic per user request
+BOLT-INFO: skipping processing ZSTDMT_compressionJob/1(*2) per user request
+BOLT-INFO: skipping processing ZSTDMT_getBuffer/1(*2) per user request
+BOLT-INFO: skipping processing HUF_readDTableX1_wksp per user request
+BOLT-INFO: skipping processing HUF_readDTableX2_wksp per user request
+BOLT-INFO: skipping processing HUF_decompress1X1_DCtx_wksp per user request
+BOLT-INFO: skipping processing HUF_decompress4X_hufOnly_wksp per user request
+BOLT-INFO: skipping processing HUF_decompress1X1_usingDTable_internal_bmi2/1(*2) per user request
+BOLT-INFO: skipping processing _HUF_decompress4X1_usingDTable_internal_fast_asm_loop(*2) per user request
+BOLT-INFO: skipping processing HUF_decompress4X2_usingDTable_internal_fast_asm_loop(*2) per user request
+BOLT-INFO: skipping processing ZSTD_nextSrcSizeToDecompress per user request
+BOLT-INFO: skipping processing ZSTD_nextInputType per user request
+BOLT-INFO: skipping processing ZSTD_DStreamInSize per user request
+BOLT-INFO: skipping processing ZSTD_decompressStream per user request
+BOLT-INFO: skipping processing ZSTD_decodeLiteralsBlock/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_decodeSeqHeaders per user request
+BOLT-INFO: skipping processing ZSTD_buildSeqTable/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_decompressBlock_internal per user request
+BOLT-INFO: skipping processing ZSTD_checkContinuity per user request
+BOLT-INFO: skipping processing ZSTD_decompressSequencesSplitLitBuffer_bmi2/1(*2) per user request
+BOLT-INFO: skipping processing ZSTD_decompressSequences_bmi2/1(*2) per user request
+BOLT-INFO: skipping processing FIO_compressZstdFrame/1(*2) per user request
+BOLT-INFO: skipping processing AIO_WritePool_enqueueAndReacquireWriteJob per user request
+BOLT-INFO: skipping processing AIO_WritePool_sparseWriteEnd per user request
+BOLT-INFO: skipping processing AIO_IOPool_releaseIoJob/1(*2) per user request
+BOLT-INFO: skipping processing AIO_IOPool_init/1(*2) per user request
+BOLT-INFO: skipping processing AIO_IOPool_destroy/1(*2) per user request
+BOLT-INFO: skipping processing AIO_IOPool_setThreaded/1(*2) per user request
+BOLT-INFO: skipping processing AIO_ReadPool_setFile per user request
+BOLT-INFO: skipping processing AIO_ReadPool_startReading/1(*2) per user request
+BOLT-INFO: skipping processing AIO_ReadPool_executeReadJob/1(*2) per user request
+BOLT-INFO: skipping processing AIO_ReadPool_fillBuffer per user request
+BOLT-INFO: skipping processing AIO_ReadPool_findNextWaitingOffsetCompletedJob_locked/1(*2) per user request
+BOLT-INFO: skipping processing UTIL_getTime per user request
+BOLT-INFO: skipping processing UTIL_stat per user request
+BOLT-INFO: skipping processing UTIL_isRegularFileStat per user request
+BOLT-INFO: skipping processing UTIL_getFileSizeStat per user request
+BOLT-INFO: skipping processing UTIL_allocateFileNamesTable per user request
+BOLT-INFO: skipping processing main per user request
+BOLT-INFO: skipping processing exeNameMatch/1(*2) per user request
+BOLT-INFO: skipping processing _fini(*2) per user request
+BOLT-INFO: processing FSE_readNCount_bmi2.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing FSE_readNCount_body_bmi2.cold/1 together with parent function
+BOLT-INFO: skipping processing HUF_readStats_wksp.cold/1 together with parent function
+BOLT-INFO: skipping processing HUF_readStats_body_bmi2.cold/1 together with parent function
+BOLT-INFO: processing FSE_buildDTable_internal.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing FSE_decompress_wksp_bmi2.cold/1 together with parent function
+BOLT-INFO: skipping processing FSE_decompress_wksp_body_bmi2.cold/1 together with parent function
+BOLT-INFO: skipping processing BIT_initDStream.cold/1 together with parent function
+BOLT-INFO: skipping processing FSE_initDState.cold/1 together with parent function
+BOLT-INFO: skipping processing POOL_create_advanced.cold/1 together with parent function
+BOLT-INFO: processing POOL_free.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing POOL_thread.cold/1 together with parent function
+BOLT-INFO: processing POOL_joinJobs.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing POOL_add.cold/1 together with parent function
+BOLT-INFO: processing POOL_tryAdd.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing ZSTD_XXH64_update.cold/1 together with parent function
+BOLT-INFO: processing FSE_buildCTable_wksp.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing FSE_writeNCount.cold/1 together with parent function
+BOLT-INFO: skipping processing FSE_writeNCount_generic.cold/1 together with parent function
+BOLT-INFO: skipping processing FSE_optimalTableLog_internal.cold/1 together with parent function
+BOLT-INFO: skipping processing FSE_optimalTableLog.cold/1 together with parent function
+BOLT-INFO: skipping processing FSE_normalizeCount.cold/1 together with parent function
+BOLT-INFO: skipping processing FSE_compress_usingCTable_generic.cold/1 together with parent function
+BOLT-INFO: skipping processing HIST_add.cold/1 together with parent function
+BOLT-INFO: skipping processing HIST_count_simple.cold/1 together with parent function
+BOLT-INFO: skipping processing HIST_countFast_wksp.cold/1 together with parent function
+BOLT-INFO: skipping processing HIST_count_parallel_wksp.cold/1 together with parent function
+BOLT-INFO: skipping processing HIST_count_wksp.cold/1 together with parent function
+BOLT-INFO: skipping processing HUF_writeCTable_wksp.cold/1 together with parent function
+BOLT-INFO: skipping processing HUF_buildCTable_wksp.cold/1 together with parent function
+BOLT-INFO: skipping processing HUF_estimateCompressedSize.cold/1 together with parent function
+BOLT-INFO: skipping processing HUF_validateCTable.cold/1 together with parent function
+BOLT-INFO: skipping processing HUF_compress4X_usingCTable_internal.cold/1 together with parent function
+BOLT-INFO: skipping processing HUF_optimalTableLog.cold/1 together with parent function
+BOLT-INFO: skipping processing HUF_compress_internal.cold/1 together with parent function
+BOLT-INFO: processing HUF_simpleQuickSort.cold/1 as a sibling of non-ignored function
+BOLT-INFO: processing HUF_compress1X_usingCTable_internal_bmi2.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing HUF_closeCStream.cold/1 together with parent function
+BOLT-INFO: skipping processing HUF_compressCTable_internal.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_CCtx_setParameter.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_CCtxParams_setParameter.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_clearAllDicts.cold/1 together with parent function
+BOLT-INFO: processing ZSTD_adjustCParams_internal.cold/1 as a sibling of non-ignored function
+BOLT-INFO: processing ZSTD_estimateCCtxSize_usingCCtxParams_internal.cold/1 as a sibling of non-ignored function
+BOLT-INFO: processing ZSTD_toFlushNow.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing ZSTD_compressContinue_internal.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_compressBegin_advanced_internal.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_compressBegin_internal.cold/1 together with parent function
+BOLT-INFO: processing ZSTD_freeCDict.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing ZSTD_compressStream2.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_writeFrameHeader.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_resetCCtx_internal.cold/1 together with parent function
+BOLT-INFO: processing ZSTD_reset_matchState.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing ZSTD_cwksp_reserve_aligned64.cold/1 together with parent function
+BOLT-INFO: processing ZSTD_cwksp_reserve_buffer.cold/1 as a sibling of non-ignored function
+BOLT-INFO: processing ZSTD_buildSequencesStatistics.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing ZSTD_window_update.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_overflowCorrectIfNeeded.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_compressBlock_internal.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_buildSeqStore.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_isRLE.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_entropyCompressSeqStore.cold/1 together with parent function
+BOLT-INFO: processing ZSTD_entropyCompressSeqStore_internal.cold/1 as a sibling of non-ignored function
+BOLT-INFO: processing ZSTD_compress_insertDictionary.cold/1 as a sibling of non-ignored function
+BOLT-INFO: processing ZSTD_loadDictionaryContent.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing ZSTD_compressLiterals.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_selectEncodingType.cold/1 together with parent function
+BOLT-INFO: processing ZSTD_buildCTable.cold/1 as a sibling of non-ignored function
+BOLT-INFO: processing ZSTD_encodeSequences.cold/1 as a sibling of non-ignored function
+BOLT-INFO: processing ZSTD_encodeSequences_bmi2.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing ZSTD_fillDoubleHashTableForCCtx.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_compressBlock_doubleFast.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_compressBlock_doubleFast_noDict_4.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_count.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_fillHashTable.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_compressBlock_fast.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_compressBlock_fast_noDict_5_1.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_count.cold/2 together with parent function
+BOLT-INFO: skipping processing ZSTD_safecopyLiterals.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_compressBlock_lazy2_row.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_compressBlock_btlazy2.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_BtFindBestMatch_noDict_4.cold/1 together with parent function
+BOLT-INFO: processing ZSTD_RowFindBestMatch_noDict_5_4.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing ZSTD_DUBT_findBestMatch.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_ldm_getMaxNbSeq.cold/1 together with parent function
+BOLT-INFO: processing ZSTD_splitBlock.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing ZSTDMT_releaseAllJobResources.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTDMT_toFlushNow.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTDMT_compressStream_generic.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTDMT_compressionJob.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTDMT_getBuffer.cold/1 together with parent function
+BOLT-INFO: skipping processing HUF_readDTableX1_wksp.cold/1 together with parent function
+BOLT-INFO: skipping processing HUF_readDTableX2_wksp.cold/1 together with parent function
+BOLT-INFO: skipping processing HUF_decompress1X1_DCtx_wksp.cold/1 together with parent function
+BOLT-INFO: processing HUF_decompress4X_usingDTable.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing HUF_decompress4X_hufOnly_wksp.cold/1 together with parent function
+BOLT-INFO: skipping processing HUF_decompress1X1_usingDTable_internal_bmi2.cold/1 together with parent function
+BOLT-INFO: processing HUF_decompress4X2_usingDTable_internal_fast.cold/1 as a sibling of non-ignored function
+BOLT-INFO: processing HUF_DecompressFastArgs_init.cold/1 as a sibling of non-ignored function
+BOLT-INFO: processing HUF_decompress4X1_usingDTable_internal_fast.cold/1 as a sibling of non-ignored function
+BOLT-INFO: processing ZSTD_freeDDict.cold/1 as a sibling of non-ignored function
+BOLT-INFO: processing ZSTD_getFrameHeader_advanced.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing ZSTD_nextInputType.cold/1 together with parent function
+BOLT-INFO: processing ZSTD_decompressContinue.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing ZSTD_decompressStream.cold/1 together with parent function
+BOLT-INFO: processing ZSTD_getcBlockSize.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing ZSTD_decodeLiteralsBlock.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_buildFSETable_body_bmi2.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_decodeSeqHeaders.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_buildSeqTable.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_decompressBlock_internal.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_checkContinuity.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_decompressSequencesSplitLitBuffer_bmi2.cold/1 together with parent function
+BOLT-INFO: skipping processing ZSTD_decompressSequences_bmi2.cold/1 together with parent function
+BOLT-INFO: skipping processing FIO_compressZstdFrame.cold/1 together with parent function
+BOLT-INFO: processing FIO_decompressZstdFrame.cold/1 as a sibling of non-ignored function
+BOLT-INFO: processing AIO_IOPool_acquireJob.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing AIO_WritePool_enqueueAndReacquireWriteJob.cold/1 together with parent function
+BOLT-INFO: skipping processing AIO_WritePool_sparseWriteEnd.cold/1 together with parent function
+BOLT-INFO: processing AIO_IOPool_setFile.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing AIO_IOPool_releaseIoJob.cold/1 together with parent function
+BOLT-INFO: skipping processing AIO_IOPool_init.cold/1 together with parent function
+BOLT-INFO: processing AIO_WritePool_executeWriteJob.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing AIO_IOPool_destroy.cold/1 together with parent function
+BOLT-INFO: skipping processing AIO_IOPool_setThreaded.cold/1 together with parent function
+BOLT-INFO: skipping processing AIO_ReadPool_setFile.cold/1 together with parent function
+BOLT-INFO: skipping processing AIO_ReadPool_startReading.cold/1 together with parent function
+BOLT-INFO: skipping processing AIO_ReadPool_executeReadJob.cold/1 together with parent function
+BOLT-INFO: processing AIO_ReadPool_consumeBytes.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing AIO_ReadPool_fillBuffer.cold/1 together with parent function
+BOLT-INFO: skipping processing AIO_ReadPool_findNextWaitingOffsetCompletedJob_locked.cold/1 together with parent function
+BOLT-INFO: skipping processing UTIL_getTime.cold/1 together with parent function
+BOLT-INFO: processing UTIL_fstat.cold/1 as a sibling of non-ignored function
+BOLT-INFO: processing UTIL_isRegularFile.cold/1 as a sibling of non-ignored function
+BOLT-INFO: processing UTIL_isConsole.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing UTIL_getFileSizeStat.cold/1 together with parent function
+BOLT-INFO: processing UTIL_makeHumanReadableSize.cold/1 as a sibling of non-ignored function
+BOLT-INFO: processing UTIL_freeFileNamesTable.cold/1 as a sibling of non-ignored function
+BOLT-INFO: skipping processing UTIL_allocateFileNamesTable.cold/1 together with parent function
+BOLT-INFO: skipping processing main.cold/1 together with parent function
+BOLT-INFO: skipping processing exeNameMatch.cold/1 together with parent function
+BOLT-INFO: processing ZSTD_trace_compress_begin.cold/1 as a sibling of non-ignored function
+BOLT-INFO: 17 out of 42 CUs will be updated
+BOLT-INFO: forcing -jump-tables=move as PIC jump table was detected in function HUF_compress1X_usingCTable_internal_bmi2/1(*2)
+BOLT-INFO: YAML profile with hash: xxh3
+BOLT-INFO: matched 92 functions with identical names
+BOLT-INFO: matched 0 functions with hash
+BOLT-INFO: matched 0 functions with matching LTO common names
+BOLT-INFO: matched 0 functions with call graph
+BOLT-INFO: matched 0 functions with similar names
+BOLT-INFO: matched 145 functions with identical names (stale profile)
+BOLT-WARNING: Ignoring ZSTD_decompressContinue
+BOLT-WARNING: Ignoring HUF_compress1X_usingCTable_internal_bmi2/1(*2)
+BOLT-WARNING: Ignoring ZSTD_decompressContinue.cold/1
+BOLT-WARNING: Ignoring HUF_compress1X_usingCTable_internal_bmi2.cold/1
+BOLT-WARNING: skipped 4 functions due to cold fragments
+BOLT-INFO: Starting pass: estimate-edge-counts
+BOLT-INFO: Finished pass: estimate-edge-counts
+BOLT-INFO: Starting pass: set dyno-stats before optimizations
+BOLT-INFO: Finished pass: set dyno-stats before optimizations
+BOLT-INFO: Starting pass: print-stats
+BOLT-INFO: 65 out of 1196 functions in the binary (5.4%) have non-empty execution profile
+BOLT-INFO: 149 functions with profile could not be optimized
+BOLT-INFO: top called functions are:
+  ZSTD_RowFindBestMatch_noDict_5_4/1(*2) : 1132
+  AIO_WritePool_executeWriteJob/1(*2) : 123
+  ZSTD_toFlushNow : 94
+  AIO_IOPool_acquireJob/1(*2) : 13
+  AIO_ReadPool_consumeBytes : 11
+  ZSTD_cwksp_reserve_buffer.cold/1 : 6
+  ZSTD_freeCDict.cold/1 : 6
+  HUF_DecompressFastArgs_init/1(*2) : 5
+  ZSTD_cwksp_reserve_buffer/1(*2) : 5
+  UTIL_fstat.cold/1 : 4
+  UTIL_fstat : 4
+  ZSTD_freeCDict : 4
+  ZSTD_getFrameHeader_advanced : 4
+  HUF_decompress4X1_usingDTable_internal_fast/1(*2) : 4
+  ZSTD_getcBlockSize : 4
+  ZSTD_reset_matchState/1(*2) : 3
+  ZSTD_adjustCParams_internal.cold/1 : 3
+  ZSTD_adjustCParams_internal/1(*2) : 3
+  FSE_buildCTable_wksp : 3
+  POOL_tryAdd : 3
+  UTIL_isRegularFile : 2
+  HUF_simpleQuickSort/1(*2) : 2
+  UTIL_isRegularFile.cold/1 : 2
+  ZSTD_buildCTable : 2
+  UTIL_makeHumanReadableSize : 2
+  ZSTD_splitBlock : 2
+  HUF_decompress4X2_usingDTable_internal_fast.cold/1 : 1
+  ZSTD_freeDDict.cold/1 : 1
+  ZSTD_freeDDict : 1
+  ZSTD_trace_compress_begin.cold/1 : 1
+  FIO_decompressZstdFrame.cold/1 : 1
+  AIO_IOPool_setFile.cold/1 : 1
+  UTIL_isConsole : 1
+  UTIL_isConsole.cold/1 : 1
+  UTIL_freeFileNamesTable : 1
+  UTIL_freeFileNamesTable.cold/1 : 1
+  ZSTD_trace_compress_begin : 1
+  ZSTD_buildSequencesStatistics/1(*2) : 1
+  ZSTD_entropyCompressSeqStore_internal.cold/1 : 1
+  ZSTD_encodeSequences_bmi2/1(*2) : 1
+  FSE_readNCount_bmi2 : 1
+  FSE_buildDTable_internal/1(*2) : 1
+  POOL_free : 1
+  POOL_free.cold/1 : 1
+  POOL_joinJobs : 1
+  POOL_joinJobs.cold/1 : 1
+  ZSTD_estimateCCtxSize_usingCCtxParams_internal/1(*2) : 1
+  ZSTD_toFlushNow.cold/1 : 1
+  ZSTD_entropyCompressSeqStore_internal/1(*2) : 1
+  ZSTD_compress_insertDictionary/1(*2) : 1
+  ZSTD_compress_insertDictionary.cold/1 : 1
+  ZSTD_loadDictionaryContent/1(*2) : 1
+  ZSTD_loadDictionaryContent.cold/1 : 1
+  ZSTD_encodeSequences : 1
+  HUF_decompress4X_usingDTable : 1
+  HUF_decompress4X_usingDTable.cold/1 : 1
+  AIO_IOPool_setFile/1(*2) : 0
+  HUF_decompress4X2_usingDTable_internal_fast/1(*2) : 0
+  ZSTD_reset_matchState.cold/1 : 0
+  FIO_decompressZstdFrame/1(*2) : 0
+  ZSTD_estimateCCtxSize_usingCCtxParams_internal.cold/1 : 0
+  POOL_tryAdd.cold/1 : 0
+  ZSTD_getFrameHeader_advanced.cold/1 : 0
+  ZSTD_RowFindBestMatch_noDict_5_4.cold/1 : 0
+  ZSTD_splitBlock.cold/1 : 0
+BOLT-INFO: Finished pass: print-stats
+BOLT-INFO: Starting pass: profile-quality-stats
+BOLT-INFO: profile quality metrics for the hottest 65 functions (reporting top 5% values): function CFG discontinuity 37.36%; 
+abbreviations: EC = execution count, POS BBs = positive EC BBs
+distribution of NUM(unreachable POS BBs) per function
+  Length     : 65
+  MAX        : 12
+  TOP 1%     : 12
+  TOP 5%     : 4
+  TOP 10%    : 2
+  TOP 20%    : 0
+  TOP 50%    : 0
+  TOP 80%    : 0
+  MIN        : 0
+distribution of SUM_EC(unreachable POS BBs) per function
+  Length     : 65
+  MAX        : 265
+  TOP 1%     : 265
+  TOP 5%     : 6
+  TOP 10%    : 2
+  TOP 20%    : 0
+  TOP 50%    : 0
+  TOP 80%    : 0
+  MIN        : 0
+distribution of [(SUM_EC(unreachable POS BBs) / SUM_EC(all POS BBs))] per function
+  Length     : 65
+  MAX        : 100.00%
+  TOP 1%     : 100.00%
+  TOP 5%     : 37.36%
+  TOP 10%    : 15.38%
+  TOP 20%    : 0.00%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+call graph flow conservation gap 100.00%; 
+distribution of function entry flow conservation gaps
+  Length     : 65
+  MAX        : 100.00%
+  TOP 1%     : 100.00%
+  TOP 5%     : 100.00%
+  TOP 10%    : 100.00%
+  TOP 20%    : 100.00%
+  TOP 50%    : 50.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+CFG flow conservation gap 51.01% (weighted) 0.00% (worst); distribution of weighted CFG flow conservation gaps
+  Length     : 65
+  MAX        : 100.00%
+  TOP 1%     : 100.00%
+  TOP 5%     : 51.01%
+  TOP 10%    : 21.62%
+  TOP 20%    : 9.45%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+Consider only blocks with execution counts > 500:
+distribution of worst block flow conservation gap per function 
+  Length     : 65
+  MAX        : 11.70%
+  TOP 1%     : 11.70%
+  TOP 5%     : 0.00%
+  TOP 10%    : 0.00%
+  TOP 20%    : 0.00%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+distribution of worst block flow conservation gap (absolute value) per function
+  Length     : 65
+  MAX        : 315
+  TOP 1%     : 315
+  TOP 5%     : 0
+  TOP 10%    : 0
+  TOP 20%    : 0
+  TOP 50%    : 0
+  TOP 80%    : 0
+  MIN        : 0
+exception handling usage 0.00% (of total BBEC) 0.00% (of total InvokeEC)
+distribution of exception handling usage as a fraction of total BBEC of each function
+  Length     : 65
+  MAX        : 0.00%
+  TOP 1%     : 0.00%
+  TOP 5%     : 0.00%
+  TOP 10%    : 0.00%
+  TOP 20%    : 0.00%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+distribution of exception handling usage as a fraction of total InvokeEC of each function
+  Length     : 65
+  MAX        : 0.00%
+  TOP 1%     : 0.00%
+  TOP 5%     : 0.00%
+  TOP 10%    : 0.00%
+  TOP 20%    : 0.00%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+Detailed stats for 5 buckets, each with  13 functions:
+----------------
+|   Bucket 1:  |
+----------------
+execution counts of the 13 functions in the bucket: 4-1132
+function CFG discontinuity 4.76%; 
+abbreviations: EC = execution count, POS BBs = positive EC BBs
+distribution of NUM(unreachable POS BBs) per function
+  Length     : 13
+  MAX        : 1
+  TOP 1%     : 1
+  TOP 5%     : 1
+  TOP 10%    : 0
+  TOP 20%    : 0
+  TOP 50%    : 0
+  TOP 80%    : 0
+  MIN        : 0
+distribution of SUM_EC(unreachable POS BBs) per function
+  Length     : 13
+  MAX        : 1
+  TOP 1%     : 1
+  TOP 5%     : 1
+  TOP 10%    : 0
+  TOP 20%    : 0
+  TOP 50%    : 0
+  TOP 80%    : 0
+  MIN        : 0
+distribution of [(SUM_EC(unreachable POS BBs) / SUM_EC(all POS BBs))] per function
+  Length     : 13
+  MAX        : 4.76%
+  TOP 1%     : 4.76%
+  TOP 5%     : 4.76%
+  TOP 10%    : 0.00%
+  TOP 20%    : 0.00%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+call graph flow conservation gap 100.00%; 
+distribution of function entry flow conservation gaps
+  Length     : 13
+  MAX        : 100.00%
+  TOP 1%     : 100.00%
+  TOP 5%     : 100.00%
+  TOP 10%    : 100.00%
+  TOP 20%    : 100.00%
+  TOP 50%    : 100.00%
+  TOP 80%    : 18.18%
+  MIN        : 0.00%
+CFG flow conservation gap 12.50% (weighted) 11.70% (worst); distribution of weighted CFG flow conservation gaps
+  Length     : 13
+  MAX        : 12.50%
+  TOP 1%     : 12.50%
+  TOP 5%     : 12.50%
+  TOP 10%    : 11.84%
+  TOP 20%    : 9.20%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+Consider only blocks with execution counts > 500:
+distribution of worst block flow conservation gap per function 
+  Length     : 13
+  MAX        : 11.70%
+  TOP 1%     : 11.70%
+  TOP 5%     : 11.70%
+  TOP 10%    : 0.00%
+  TOP 20%    : 0.00%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+distribution of worst block flow conservation gap (absolute value) per function
+  Length     : 13
+  MAX        : 315
+  TOP 1%     : 315
+  TOP 5%     : 315
+  TOP 10%    : 0
+  TOP 20%    : 0
+  TOP 50%    : 0
+  TOP 80%    : 0
+  MIN        : 0
+exception handling usage 0.00% (of total BBEC) 0.00% (of total InvokeEC)
+distribution of exception handling usage as a fraction of total BBEC of each function
+  Length     : 13
+  MAX        : 0.00%
+  TOP 1%     : 0.00%
+  TOP 5%     : 0.00%
+  TOP 10%    : 0.00%
+  TOP 20%    : 0.00%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+distribution of exception handling usage as a fraction of total InvokeEC of each function
+  Length     : 13
+  MAX        : 0.00%
+  TOP 1%     : 0.00%
+  TOP 5%     : 0.00%
+  TOP 10%    : 0.00%
+  TOP 20%    : 0.00%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+----------------
+|   Bucket 2:  |
+----------------
+execution counts of the 13 functions in the bucket: 2-4
+function CFG discontinuity 96.72%; 
+abbreviations: EC = execution count, POS BBs = positive EC BBs
+distribution of NUM(unreachable POS BBs) per function
+  Length     : 13
+  MAX        : 12
+  TOP 1%     : 12
+  TOP 5%     : 12
+  TOP 10%    : 5
+  TOP 20%    : 4
+  TOP 50%    : 0
+  TOP 80%    : 0
+  MIN        : 0
+distribution of SUM_EC(unreachable POS BBs) per function
+  Length     : 13
+  MAX        : 265
+  TOP 1%     : 265
+  TOP 5%     : 265
+  TOP 10%    : 164
+  TOP 20%    : 4
+  TOP 50%    : 0
+  TOP 80%    : 0
+  MIN        : 0
+distribution of [(SUM_EC(unreachable POS BBs) / SUM_EC(all POS BBs))] per function
+  Length     : 13
+  MAX        : 96.72%
+  TOP 1%     : 96.72%
+  TOP 5%     : 96.72%
+  TOP 10%    : 37.36%
+  TOP 20%    : 30.77%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+call graph flow conservation gap 100.00%; 
+distribution of function entry flow conservation gaps
+  Length     : 13
+  MAX        : 100.00%
+  TOP 1%     : 100.00%
+  TOP 5%     : 100.00%
+  TOP 10%    : 100.00%
+  TOP 20%    : 100.00%
+  TOP 50%    : 66.67%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+CFG flow conservation gap 100.00% (weighted) 0.00% (worst); distribution of weighted CFG flow conservation gaps
+  Length     : 13
+  MAX        : 100.00%
+  TOP 1%     : 100.00%
+  TOP 5%     : 100.00%
+  TOP 10%    : 35.35%
+  TOP 20%    : 21.62%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+Consider only blocks with execution counts > 500:
+distribution of worst block flow conservation gap per function 
+  Length     : 13
+  MAX        : 0.00%
+  TOP 1%     : 0.00%
+  TOP 5%     : 0.00%
+  TOP 10%    : 0.00%
+  TOP 20%    : 0.00%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+distribution of worst block flow conservation gap (absolute value) per function
+  Length     : 13
+  MAX        : 0
+  TOP 1%     : 0
+  TOP 5%     : 0
+  TOP 10%    : 0
+  TOP 20%    : 0
+  TOP 50%    : 0
+  TOP 80%    : 0
+  MIN        : 0
+exception handling usage 0.00% (of total BBEC) 0.00% (of total InvokeEC)
+distribution of exception handling usage as a fraction of total BBEC of each function
+  Length     : 13
+  MAX        : 0.00%
+  TOP 1%     : 0.00%
+  TOP 5%     : 0.00%
+  TOP 10%    : 0.00%
+  TOP 20%    : 0.00%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+distribution of exception handling usage as a fraction of total InvokeEC of each function
+  Length     : 13
+  MAX        : 0.00%
+  TOP 1%     : 0.00%
+  TOP 5%     : 0.00%
+  TOP 10%    : 0.00%
+  TOP 20%    : 0.00%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+----------------
+|   Bucket 3:  |
+----------------
+execution counts of the 13 functions in the bucket: 1-1
+function CFG discontinuity 0.21%; 
+abbreviations: EC = execution count, POS BBs = positive EC BBs
+distribution of NUM(unreachable POS BBs) per function
+  Length     : 13
+  MAX        : 6
+  TOP 1%     : 6
+  TOP 5%     : 6
+  TOP 10%    : 0
+  TOP 20%    : 0
+  TOP 50%    : 0
+  TOP 80%    : 0
+  MIN        : 0
+distribution of SUM_EC(unreachable POS BBs) per function
+  Length     : 13
+  MAX        : 6
+  TOP 1%     : 6
+  TOP 5%     : 6
+  TOP 10%    : 0
+  TOP 20%    : 0
+  TOP 50%    : 0
+  TOP 80%    : 0
+  MIN        : 0
+distribution of [(SUM_EC(unreachable POS BBs) / SUM_EC(all POS BBs))] per function
+  Length     : 13
+  MAX        : 0.21%
+  TOP 1%     : 0.21%
+  TOP 5%     : 0.21%
+  TOP 10%    : 0.00%
+  TOP 20%    : 0.00%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+call graph flow conservation gap 100.00%; 
+distribution of function entry flow conservation gaps
+  Length     : 13
+  MAX        : 100.00%
+  TOP 1%     : 100.00%
+  TOP 5%     : 100.00%
+  TOP 10%    : 100.00%
+  TOP 20%    : 100.00%
+  TOP 50%    : 50.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+CFG flow conservation gap 8.50% (weighted) 3.14% (worst); distribution of weighted CFG flow conservation gaps
+  Length     : 13
+  MAX        : 8.50%
+  TOP 1%     : 8.50%
+  TOP 5%     : 8.50%
+  TOP 10%    : 0.00%
+  TOP 20%    : 0.00%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+Consider only blocks with execution counts > 500:
+distribution of worst block flow conservation gap per function 
+  Length     : 13
+  MAX        : 3.14%
+  TOP 1%     : 3.14%
+  TOP 5%     : 3.14%
+  TOP 10%    : 0.00%
+  TOP 20%    : 0.00%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+distribution of worst block flow conservation gap (absolute value) per function
+  Length     : 13
+  MAX        : 18
+  TOP 1%     : 18
+  TOP 5%     : 18
+  TOP 10%    : 0
+  TOP 20%    : 0
+  TOP 50%    : 0
+  TOP 80%    : 0
+  MIN        : 0
+exception handling usage 0.00% (of total BBEC) 0.00% (of total InvokeEC)
+distribution of exception handling usage as a fraction of total BBEC of each function
+  Length     : 13
+  MAX        : 0.00%
+  TOP 1%     : 0.00%
+  TOP 5%     : 0.00%
+  TOP 10%    : 0.00%
+  TOP 20%    : 0.00%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+distribution of exception handling usage as a fraction of total InvokeEC of each function
+  Length     : 13
+  MAX        : 0.00%
+  TOP 1%     : 0.00%
+  TOP 5%     : 0.00%
+  TOP 10%    : 0.00%
+  TOP 20%    : 0.00%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+----------------
+|   Bucket 4:  |
+----------------
+execution counts of the 13 functions in the bucket: 1-1
+function CFG discontinuity 66.67%; 
+abbreviations: EC = execution count, POS BBs = positive EC BBs
+distribution of NUM(unreachable POS BBs) per function
+  Length     : 13
+  MAX        : 2
+  TOP 1%     : 2
+  TOP 5%     : 2
+  TOP 10%    : 1
+  TOP 20%    : 0
+  TOP 50%    : 0
+  TOP 80%    : 0
+  MIN        : 0
+distribution of SUM_EC(unreachable POS BBs) per function
+  Length     : 13
+  MAX        : 2
+  TOP 1%     : 2
+  TOP 5%     : 2
+  TOP 10%    : 1
+  TOP 20%    : 0
+  TOP 50%    : 0
+  TOP 80%    : 0
+  MIN        : 0
+distribution of [(SUM_EC(unreachable POS BBs) / SUM_EC(all POS BBs))] per function
+  Length     : 13
+  MAX        : 66.67%
+  TOP 1%     : 66.67%
+  TOP 5%     : 66.67%
+  TOP 10%    : 4.00%
+  TOP 20%    : 0.00%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+call graph flow conservation gap 100.00%; 
+distribution of function entry flow conservation gaps
+  Length     : 13
+  MAX        : 100.00%
+  TOP 1%     : 100.00%
+  TOP 5%     : 100.00%
+  TOP 10%    : 100.00%
+  TOP 20%    : 100.00%
+  TOP 50%    : 100.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+CFG flow conservation gap 100.00% (weighted) 3.10% (worst); distribution of weighted CFG flow conservation gaps
+  Length     : 13
+  MAX        : 100.00%
+  TOP 1%     : 100.00%
+  TOP 5%     : 100.00%
+  TOP 10%    : 51.01%
+  TOP 20%    : 13.13%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+Consider only blocks with execution counts > 500:
+distribution of worst block flow conservation gap per function 
+  Length     : 13
+  MAX        : 3.10%
+  TOP 1%     : 3.10%
+  TOP 5%     : 3.10%
+  TOP 10%    : 0.00%
+  TOP 20%    : 0.00%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+distribution of worst block flow conservation gap (absolute value) per function
+  Length     : 13
+  MAX        : 88
+  TOP 1%     : 88
+  TOP 5%     : 88
+  TOP 10%    : 0
+  TOP 20%    : 0
+  TOP 50%    : 0
+  TOP 80%    : 0
+  MIN        : 0
+exception handling usage 0.00% (of total BBEC) 0.00% (of total InvokeEC)
+distribution of exception handling usage as a fraction of total BBEC of each function
+  Length     : 13
+  MAX        : 0.00%
+  TOP 1%     : 0.00%
+  TOP 5%     : 0.00%
+  TOP 10%    : 0.00%
+  TOP 20%    : 0.00%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+distribution of exception handling usage as a fraction of total InvokeEC of each function
+  Length     : 13
+  MAX        : 0.00%
+  TOP 1%     : 0.00%
+  TOP 5%     : 0.00%
+  TOP 10%    : 0.00%
+  TOP 20%    : 0.00%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+----------------
+|   Bucket 5:  |
+----------------
+execution counts of the 13 functions in the bucket: 0-1
+function CFG discontinuity 100.00%; 
+abbreviations: EC = execution count, POS BBs = positive EC BBs
+distribution of NUM(unreachable POS BBs) per function
+  Length     : 13
+  MAX        : 2
+  TOP 1%     : 2
+  TOP 5%     : 2
+  TOP 10%    : 1
+  TOP 20%    : 0
+  TOP 50%    : 0
+  TOP 80%    : 0
+  MIN        : 0
+distribution of SUM_EC(unreachable POS BBs) per function
+  Length     : 13
+  MAX        : 18
+  TOP 1%     : 18
+  TOP 5%     : 18
+  TOP 10%    : 1
+  TOP 20%    : 0
+  TOP 50%    : 0
+  TOP 80%    : 0
+  MIN        : 0
+distribution of [(SUM_EC(unreachable POS BBs) / SUM_EC(all POS BBs))] per function
+  Length     : 13
+  MAX        : 100.00%
+  TOP 1%     : 100.00%
+  TOP 5%     : 100.00%
+  TOP 10%    : 27.27%
+  TOP 20%    : 0.00%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+call graph flow conservation gap 100.00%; 
+distribution of function entry flow conservation gaps
+  Length     : 13
+  MAX        : 100.00%
+  TOP 1%     : 100.00%
+  TOP 5%     : 100.00%
+  TOP 10%    : 100.00%
+  TOP 20%    : 99.58%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+CFG flow conservation gap 60.00% (weighted) 0.00% (worst); distribution of weighted CFG flow conservation gaps
+  Length     : 13
+  MAX        : 60.00%
+  TOP 1%     : 60.00%
+  TOP 5%     : 60.00%
+  TOP 10%    : 41.53%
+  TOP 20%    : 14.08%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+Consider only blocks with execution counts > 500:
+distribution of worst block flow conservation gap per function 
+  Length     : 13
+  MAX        : 0.00%
+  TOP 1%     : 0.00%
+  TOP 5%     : 0.00%
+  TOP 10%    : 0.00%
+  TOP 20%    : 0.00%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+distribution of worst block flow conservation gap (absolute value) per function
+  Length     : 13
+  MAX        : 0
+  TOP 1%     : 0
+  TOP 5%     : 0
+  TOP 10%    : 0
+  TOP 20%    : 0
+  TOP 50%    : 0
+  TOP 80%    : 0
+  MIN        : 0
+exception handling usage 0.00% (of total BBEC) 0.00% (of total InvokeEC)
+distribution of exception handling usage as a fraction of total BBEC of each function
+  Length     : 13
+  MAX        : 0.00%
+  TOP 1%     : 0.00%
+  TOP 5%     : 0.00%
+  TOP 10%    : 0.00%
+  TOP 20%    : 0.00%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+distribution of exception handling usage as a fraction of total InvokeEC of each function
+  Length     : 13
+  MAX        : 0.00%
+  TOP 1%     : 0.00%
+  TOP 5%     : 0.00%
+  TOP 10%    : 0.00%
+  TOP 20%    : 0.00%
+  TOP 50%    : 0.00%
+  TOP 80%    : 0.00%
+  MIN        : 0.00%
+BOLT-INFO: Finished pass: profile-quality-stats
+BOLT-INFO: Starting pass: validate-internal-calls
+BOLT-INFO: Finished pass: validate-internal-calls
+BOLT-INFO: Starting pass: validate-mem-refs
+BOLT-INFO: Finished pass: validate-mem-refs
+BOLT-INFO: Starting pass: shorten-instructions
+BOLT-INFO: 421 instructions were shortened
+BOLT-INFO: Finished pass: shorten-instructions
+BOLT-INFO: Starting pass: remove-nops
+BOLT-INFO: Finished pass: remove-nops
+BOLT-INFO: Starting pass: normalize CFG
+BOLT-INFO: removed 18 empty blocks
+BOLT-INFO: Finished pass: normalize CFG
+BOLT-INFO: Starting pass: strip-rep-ret
+BOLT-INFO: Finished pass: strip-rep-ret
+BOLT-INFO: Starting pass: indirect-call-promotion
+BOLT-INFO: Finished pass: indirect-call-promotion
+BOLT-INFO: Starting pass: inlining
+BOLT-INFO: Finished pass: inlining
+BOLT-INFO: Starting pass: plt-call-optimization
+BOLT-INFO: Finished pass: plt-call-optimization
+BOLT-INFO: Starting pass: reorder-blocks
+BOLT-INFO: Finished pass: reorder-blocks
+BOLT-INFO: Starting pass: eliminate-unreachable
+BOLT-INFO: Finished pass: eliminate-unreachable
+BOLT-INFO: Starting pass: split-functions
+BOLT-INFO: Finished pass: split-functions
+BOLT-INFO: Starting pass: loop-inversion-opt
+BOLT-INFO: Finished pass: loop-inversion-opt
+BOLT-INFO: Starting pass: tail-duplication
+BOLT-INFO: Finished pass: tail-duplication
+BOLT-INFO: Starting pass: fix-branches
+BOLT-INFO: Finished pass: fix-branches
+BOLT-INFO: Starting pass: reorder-functions
+BOLT-INFO: Finished pass: reorder-functions
+BOLT-INFO: Starting pass: populate-output-functions
+BOLT-INFO: Finished pass: populate-output-functions
+BOLT-INFO: Starting pass: split-functions
+BOLT-INFO: Finished pass: split-functions
+BOLT-INFO: Starting pass: simplify-conditional-tail-calls
+BOLT-INFO: SCTC: patched 151 tail calls (151 forward) tail calls (0 backward) from a total of 151 while removing 3 double jumps and removing 154 basic blocks totalling 764 bytes of code. CTCs total execution count is 18192 and the number of times CTCs are taken is 503
+BOLT-INFO: Finished pass: simplify-conditional-tail-calls
+BOLT-INFO: Starting pass: peepholes
+BOLT-INFO: Finished pass: peepholes
+BOLT-INFO: Starting pass: assign-sections
+BOLT-INFO: Finished pass: assign-sections
+BOLT-INFO: Starting pass: aligner
+BOLT-INFO: Finished pass: aligner
+BOLT-INFO: Starting pass: reorder-data
+BOLT-INFO: Finished pass: reorder-data
+BOLT-INFO: Starting pass: patch-entries
+BOLT-INFO: Finished pass: patch-entries
+BOLT-INFO: Starting pass: finalize-functions
+BOLT-INFO: Finished pass: finalize-functions
+BOLT-INFO: Starting pass: frame-optimizer
+BOLT-INFO: Finished pass: frame-optimizer
+BOLT-INFO: Starting pass: alloc-combiner
+BOLT-INFO: Finished pass: alloc-combiner
+BOLT-INFO: Starting pass: retpoline-insertion
+BOLT-INFO: Finished pass: retpoline-insertion
+BOLT-INFO: Starting pass: inst-lowering
+BOLT-INFO: Finished pass: inst-lowering
+BOLT-INFO: Starting pass: lower-annotations
+BOLT-INFO: Finished pass: lower-annotations
+BOLT-INFO: Starting pass: clean-mc-state
+BOLT-INFO: Finished pass: clean-mc-state
+BOLT-INFO: patched build-id (flipped last bit)
+BOLT-INFO: fragment-aware DWARF recovery disabled
+BOLT-WARNING: cannot update ranges for DIE in Unit offset 0x0
+BOLT-WARNING: cannot update ranges for DIE in Unit offset 0x410b
+BOLT: writing new section .text
+ data at 0x73fa34600000
+ of size 25743
+ at offset 4194304 with content size 25743
+BOLT: writing new section .text.cold
+ data at 0x5f733b303480
+ of size 4396
+ at offset 4220096 with content size 4396
+BOLT: writing new section .bolt.new.eh_frame
+ data at 0x5f733b2c5f80
+ of size 4144
+ at offset 4224496 with content size 4144
+BOLT: writing new section .relocated.eh_frame
+ data at 0x5f733b3254b0
+ of size 58720
+ at offset 4228640 with content size 58720
+BOLT: writing new section .bolt.new.rodata
+ data at 0x5f733ab994d0
+ of size 88
+ at offset 4287360 with content size 88
+BOLT-INFO: writing section header for .text
+BOLT-INFO: writing section header for .text.cold
+BOLT-INFO: writing section header for .eh_frame
+BOLT-INFO: writing section header for .rodata
+BOLT-INFO: writing section header for .eh_frame_hdr
+BOLT-INFO: setting _end to 0x4193ac
+BOLT-INFO: Wrote 84 BAT maps
+BOLT-INFO: Wrote 84 function and 1173 basic block hashes
+BOLT-INFO: BAT section size (bytes): 15196
+BOLT-INFO: writing section header for .text
+BOLT-INFO: writing section header for .text.cold
+BOLT-INFO: writing section header for .eh_frame
+BOLT-INFO: writing section header for .rodata
+BOLT-INFO: writing section header for .eh_frame_hdr
+BOLT-INFO: writing section header for .note.bolt_info
+BOLT-INFO: writing section header for .note.bolt_bat

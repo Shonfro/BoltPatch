@@ -1,0 +1,11 @@
+
+Program stopped.
+0x000075addd40e540 in _start () from /lib64/ld-linux-x86-64.so.2
+Temporary breakpoint 1 at 0x588b0d00cf1a
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+[New Thread 0x75addcfff6c0 (LWP 3242794)]
+[New Thread 0x75addc7fe6c0 (LWP 3242795)]
+
+Thread 1 "stock-zstd" hit Temporary breakpoint 1, 0x0000588b0d00cf1a in ZSTD_adjustCParams_internal.cold ()
+RESULT {"value": null, "register": 9282866, "display": "No symbol \"srcSize\" in current context."}

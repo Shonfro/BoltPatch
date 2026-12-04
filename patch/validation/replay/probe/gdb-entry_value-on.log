@@ -1,0 +1,10 @@
+
+Program stopped.
+0x00007b0375718540 in _start () from /lib64/ld-linux-x86-64.so.2
+Temporary breakpoint 1 at 0x59d114c0014c: file probe.c, line 14.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+Temporary breakpoint 1, foo (value=<optimized out>) at probe.c:14
+14	    error_code ^= result;
+RESULT {"value": null, "register": 0, "display": "<optimized out>"}

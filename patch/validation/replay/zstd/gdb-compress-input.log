@@ -1,0 +1,12 @@
+
+Program stopped.
+0x0000767d0512e540 in _start () from /lib64/ld-linux-x86-64.so.2
+Temporary breakpoint 1 at 0x564d95f0b01e: file /home/yyliu/project/pass-design/zstd-mfs-audit/zstd-1.5.7/lib/compress/zstd_compress.c, line 1525.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+[New Thread 0x767d04dff6c0 (LWP 3034243)]
+[New Thread 0x767d0457a6c0 (LWP 3034244)]
+
+Thread 1 "input.elf" hit Temporary breakpoint 1, 0x0000564d95f0b01e in ZSTD_adjustCParams_internal (cPar=..., srcSize=9282866, dictSize=0, mode=ZSTD_cpm_unknown, useRowMatchFinder=useRowMatchFinder@entry=ZSTD_ps_auto) at /home/yyliu/project/pass-design/zstd-mfs-audit/zstd-1.5.7/lib/compress/zstd_compress.c:1525
+1525	    switch (mode) {
+RESULT {"value": 9282866, "register": 9282866, "display": "9282866"}

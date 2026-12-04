@@ -1,0 +1,9 @@
+
+Program stopped.
+0x00007a1cf0ae1540 in _start () from /lib64/ld-linux-x86-64.so.2
+Temporary breakpoint 1 at 0x60d76da00147
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+Temporary breakpoint 1, 0x000060d76da00147 in foo[cold] ()
+RESULT {"value": null, "register": 0, "display": "No symbol \"value\" in current context."}

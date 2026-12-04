@@ -1,0 +1,6 @@
+zstd rewrite and smoke passed
+sqlite rewrite and smoke passed
+probe rewrite and smoke passed
+zstd {'compile_unit': 17, 'subprogram': 40, 'off_missing': 1388, 'on_missing': 558, 'mapped': 12600, 'unmapped': 16}
+sqlite {'compile_unit': 2, 'subprogram': 68, 'off_missing': 2722, 'on_missing': 948, 'mapped': 64822}
+probe {'compile_unit': 1, 'subprogram': 2, 'off_missing': 2, 'on_missing': 0, 'mapped': 3}

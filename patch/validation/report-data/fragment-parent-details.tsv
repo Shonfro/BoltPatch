@@ -1,0 +1,849 @@
+program	fragment	input_cold	parent	input_hot	registered	stock_simple	sqlite_full_diagnostic_simple	combined_simple
+zstd	FSE_readNCount_bmi2.cold	0x7de32	FSE_readNCount_bmi2	0x7dc10	yes	1		1
+zstd	FSE_readNCount_body_bmi2.cold	0x7e13a	FSE_readNCount_body_bmi2	0x7df30	yes	1		1
+zstd	HUF_readStats_wksp.cold	0x7e262	HUF_readStats_wksp	0x7e250	yes	1		1
+zstd	HUF_readStats_body_bmi2.cold	0x7e3e6	HUF_readStats_body_bmi2	0x7e280	yes	1		1
+zstd	FSE_buildDTable_internal.cold	0x7e70d	FSE_buildDTable_internal	0x7e460	yes	1		1
+zstd	FSE_decompress_wksp_bmi2.cold	0x7e862	FSE_decompress_wksp_bmi2	0x7e850	yes	1		1
+zstd	FSE_decompress_wksp_body_bmi2.cold	0x7ecbd	FSE_decompress_wksp_body_bmi2	0x7e880	yes	1		1
+zstd	BIT_initDStream.cold	0x7f51f	BIT_initDStream	0x7f4d0	yes	1		1
+zstd	FSE_initDState.cold	0x7f665	FSE_initDState	0x7f5f0	yes	1		1
+zstd	POOL_create_advanced.cold	0x7f6e9	POOL_create_advanced	0x7f6d0	yes	1		1
+zstd	POOL_free.cold	0x7f8b7	POOL_free	0x7f8a0	yes	1		1
+zstd	POOL_thread.cold	0x7fab0	POOL_thread	0x7f9d0	yes	1		1
+zstd	POOL_joinJobs.cold	0x7fb20	POOL_joinJobs	0x7fb00	yes	1		1
+zstd	POOL_add.cold	0x7fc25	POOL_add	0x7fb50	yes	1		1
+zstd	POOL_tryAdd.cold	0x7fc90	POOL_tryAdd	0x7fc60	yes	1		1
+zstd	ZSTD_XXH64_update.cold	0x7fda8	ZSTD_XXH64_update	0x7a110	yes	1		1
+zstd	FSE_buildCTable_wksp.cold	0x80268	FSE_buildCTable_wksp	0x7fea0	yes	1		1
+zstd	FSE_writeNCount.cold	0x8030d	FSE_writeNCount	0x802d0	yes	1		1
+zstd	FSE_writeNCount_generic.cold	0x8055a	FSE_writeNCount_generic	0x80330	yes	1		1
+zstd	FSE_optimalTableLog_internal.cold	0x806a6	FSE_optimalTableLog_internal	0x80660	yes	1		1
+zstd	FSE_optimalTableLog.cold	0x8070a	FSE_optimalTableLog	0x806c0	yes	1		1
+zstd	FSE_normalizeCount.cold	0x8092a	FSE_normalizeCount	0x80720	yes	1		1
+zstd	FSE_compress_usingCTable_generic.cold	0x80f05	FSE_compress_usingCTable_generic	0x80be0	yes	1		1
+zstd	HIST_add.cold	0x810a5	HIST_add	0x81050	yes	1		1
+zstd	HIST_count_simple.cold	0x81269	HIST_count_simple	0x810c0	yes	1		1
+zstd	HIST_countFast_wksp.cold	0x8147e	HIST_countFast_wksp	0x812a0	yes	1		1
+zstd	HIST_count_parallel_wksp.cold	0x814ce	HIST_count_parallel_wksp	0x7a210	yes	1		1
+zstd	HIST_count_wksp.cold	0x816d6	HIST_count_wksp	0x81520	yes	1		1
+zstd	HUF_writeCTable_wksp.cold	0x822ed	HUF_writeCTable_wksp	0x81770	yes	1		1
+zstd	HUF_buildCTable_wksp.cold	0x82efc	HUF_buildCTable_wksp	0x824e0	yes	1		1
+zstd	HUF_estimateCompressedSize.cold	0x831a9	HUF_estimateCompressedSize	0x83100	yes	1		1
+zstd	HUF_validateCTable.cold	0x83316	HUF_validateCTable	0x83200	yes	1		1
+zstd	HUF_compress4X_usingCTable_internal.cold	0x834ca	HUF_compress4X_usingCTable_internal	0x83340	yes	1		1
+zstd	HUF_optimalTableLog.cold	0x83574	HUF_optimalTableLog	0x83540	yes	1		1
+zstd	HUF_compress_internal.cold	0x83c32	HUF_compress_internal	0x83880	yes	1		1
+zstd	HUF_simpleQuickSort.cold	0x841ab	HUF_simpleQuickSort	0x84050	yes	1		1
+zstd	HUF_compress1X_usingCTable_internal_bmi2.cold	0x84d1b	HUF_compress1X_usingCTable_internal_bmi2	0x841d0	yes	0		0
+zstd	HUF_closeCStream.cold	0x85914	HUF_closeCStream	0x858b0	yes	1		1
+zstd	HUF_compressCTable_internal.cold	0x85981	HUF_compressCTable_internal	0x85920	yes	1		1
+zstd	ZSTD_CCtx_setParameter.cold	0x859d8	ZSTD_CCtx_setParameter	0x859c0	yes	1		1
+zstd	ZSTD_CCtxParams_setParameter.cold	0x85a98	ZSTD_CCtxParams_setParameter	0x85a80	yes	1		1
+zstd	ZSTD_clearAllDicts.cold	0x85efd	ZSTD_clearAllDicts	0x85ee0	yes	1		1
+zstd	ZSTD_adjustCParams_internal.cold	0x8601e	ZSTD_adjustCParams_internal	0x86010	yes	1		1
+zstd	ZSTD_estimateCCtxSize_usingCCtxParams_internal.cold	0x86239	ZSTD_estimateCCtxSize_usingCCtxParams_internal	0x861f0	yes	1		1
+zstd	ZSTD_toFlushNow.cold	0x86499	ZSTD_toFlushNow	0x86480	yes	1		1
+zstd	ZSTD_compressContinue_internal.cold	0x86764	ZSTD_compressContinue_internal	0x86540	yes	1		1
+zstd	ZSTD_compressBegin_advanced_internal.cold	0x86c46	ZSTD_compressBegin_advanced_internal	0x86c10	yes	1		1
+zstd	ZSTD_compressBegin_internal.cold	0x86cc9	ZSTD_compressBegin_internal	0x86c90	yes	1		1
+zstd	ZSTD_freeCDict.cold	0x86e7e	ZSTD_freeCDict	0x86e70	yes	1		1
+zstd	ZSTD_compressStream2.cold	0x870ca	ZSTD_compressStream2	0x86f30	yes	1		1
+zstd	ZSTD_writeFrameHeader.cold	0x874ae	ZSTD_writeFrameHeader	0x87450	yes	1		1
+zstd	ZSTD_resetCCtx_internal.cold	0x87625	ZSTD_resetCCtx_internal	0x875d0	yes	1		1
+zstd	ZSTD_reset_matchState.cold	0x87d91	ZSTD_reset_matchState	0x87d60	yes	1		1
+zstd	ZSTD_cwksp_reserve_aligned64.cold	0x881c1	ZSTD_cwksp_reserve_aligned64	0x881b0	yes	1		1
+zstd	ZSTD_cwksp_reserve_buffer.cold	0x88251	ZSTD_cwksp_reserve_buffer	0x88240	yes	1		1
+zstd	ZSTD_buildSequencesStatistics.cold	0x882c1	ZSTD_buildSequencesStatistics	0x7a530	yes	1		1
+zstd	ZSTD_window_update.cold	0x8830e	ZSTD_window_update	0x88300	yes	1		1
+zstd	ZSTD_overflowCorrectIfNeeded.cold	0x883a6	ZSTD_overflowCorrectIfNeeded	0x88390	yes	1		1
+zstd	ZSTD_compressBlock_internal.cold	0x885b9	ZSTD_compressBlock_internal	0x88440	yes	1		1
+zstd	ZSTD_buildSeqStore.cold	0x88878	ZSTD_buildSeqStore	0x886b0	yes	1		1
+zstd	ZSTD_isRLE.cold	0x88ba9	ZSTD_isRLE	0x88b60	yes	1		1
+zstd	ZSTD_entropyCompressSeqStore.cold	0x88cd0	ZSTD_entropyCompressSeqStore	0x88c30	yes	1		1
+zstd	ZSTD_entropyCompressSeqStore_internal.cold	0x88ed8	ZSTD_entropyCompressSeqStore_internal	0x88cf0	yes	1		1
+zstd	ZSTD_compress_insertDictionary.cold	0x89016	ZSTD_compress_insertDictionary	0x89000	yes	1		1
+zstd	ZSTD_loadDictionaryContent.cold	0x89178	ZSTD_loadDictionaryContent	0x890f0	yes	1		1
+zstd	ZSTD_compressLiterals.cold	0x89638	ZSTD_compressLiterals	0x89410	yes	1		1
+zstd	ZSTD_selectEncodingType.cold	0x89adc	ZSTD_selectEncodingType	0x897d0	yes	1		1
+zstd	ZSTD_buildCTable.cold	0x89c78	ZSTD_buildCTable	0x89b40	yes	1		1
+zstd	ZSTD_encodeSequences.cold	0x89ce2	ZSTD_encodeSequences	0x89cd0	yes	1		1
+zstd	ZSTD_encodeSequences_bmi2.cold	0x89d06	ZSTD_encodeSequences_bmi2	0x7a990	yes	1		1
+zstd	ZSTD_fillDoubleHashTableForCCtx.cold	0x89ffd	ZSTD_fillDoubleHashTableForCCtx	0x89ee0	yes	0		0
+zstd	ZSTD_compressBlock_doubleFast.cold	0x8a100	ZSTD_compressBlock_doubleFast	0x7ae50	yes	1		1
+zstd	ZSTD_compressBlock_doubleFast_noDict_4.cold	0x8abc2	ZSTD_compressBlock_doubleFast_noDict_4	0x8a730	yes	1		1
+zstd	ZSTD_count.cold	0x8b27a	ZSTD_count	0x7ba10	yes	1		1
+zstd	ZSTD_count.cold	0x8c4aa	ZSTD_count	0x7c220	yes	1		1
+zstd	ZSTD_fillHashTable.cold	0x8b356	ZSTD_fillHashTable	0x8b2e0	yes	1		1
+zstd	ZSTD_compressBlock_fast.cold	0x8b709	ZSTD_compressBlock_fast	0x7ba60	yes	1		1
+zstd	ZSTD_compressBlock_fast_noDict_5_1.cold	0x8c05b	ZSTD_compressBlock_fast_noDict_5_1	0x8bce0	yes	1		1
+zstd	ZSTD_safecopyLiterals.cold	0x8c51e	ZSTD_safecopyLiterals	0x8c510	yes	1		1
+zstd	ZSTD_compressBlock_lazy2_row.cold	0x8c5a8	ZSTD_compressBlock_lazy2_row	0x7c280	yes	1		1
+zstd	ZSTD_compressBlock_btlazy2.cold	0x8d280	ZSTD_compressBlock_btlazy2	0x8ceb0	yes	1		1
+zstd	ZSTD_BtFindBestMatch_noDict_4.cold	0x8db2f	ZSTD_BtFindBestMatch_noDict_4	0x8da80	yes	1		1
+zstd	ZSTD_RowFindBestMatch_noDict_5_4.cold	0x8db74	ZSTD_RowFindBestMatch_noDict_5_4	0x7cd00	yes	1		1
+zstd	ZSTD_DUBT_findBestMatch.cold	0x8deb0	ZSTD_DUBT_findBestMatch	0x8dd10	yes	1		1
+zstd	ZSTD_ldm_getMaxNbSeq.cold	0x8e940	ZSTD_ldm_getMaxNbSeq	0x8e930	yes	1		1
+zstd	ZSTD_splitBlock.cold	0x8e954	ZSTD_splitBlock	0x7d340	yes	1		1
+zstd	ZSTDMT_releaseAllJobResources.cold	0x8ead9	ZSTDMT_releaseAllJobResources	0x8eac0	yes	1		1
+zstd	ZSTDMT_toFlushNow.cold	0x8ecc2	ZSTDMT_toFlushNow	0x8ec40	yes	1		1
+zstd	ZSTDMT_compressStream_generic.cold	0x8ef7f	ZSTDMT_compressStream_generic	0x8ece0	yes	1		1
+zstd	ZSTDMT_compressionJob.cold	0x8fcd0	ZSTDMT_compressionJob	0x8fc80	yes	1		1
+zstd	ZSTDMT_getBuffer.cold	0x90435	ZSTDMT_getBuffer	0x90410	yes	1		1
+zstd	HUF_readDTableX1_wksp.cold	0x90d05	HUF_readDTableX1_wksp	0x904e0	yes	1		1
+zstd	HUF_readDTableX2_wksp.cold	0x91950	HUF_readDTableX2_wksp	0x91060	yes	0		0
+zstd	HUF_decompress1X1_DCtx_wksp.cold	0x92193	HUF_decompress1X1_DCtx_wksp	0x92150	yes	1		1
+zstd	HUF_decompress4X_usingDTable.cold	0x92218	HUF_decompress4X_usingDTable	0x921f0	yes	1		1
+zstd	HUF_decompress4X_hufOnly_wksp.cold	0x92431	HUF_decompress4X_hufOnly_wksp	0x92320	yes	1		1
+zstd	HUF_decompress1X1_usingDTable_internal_bmi2.cold	0x92588	HUF_decompress1X1_usingDTable_internal_bmi2	0x92570	yes	1		1
+zstd	HUF_decompress4X2_usingDTable_internal_fast.cold	0x92b85	HUF_decompress4X2_usingDTable_internal_fast	0x928a0	yes	1		1
+zstd	HUF_DecompressFastArgs_init.cold	0x92e8b	HUF_DecompressFastArgs_init	0x92cc0	yes	1		1
+zstd	HUF_decompress4X1_usingDTable_internal_fast.cold	0x93155	HUF_decompress4X1_usingDTable_internal_fast	0x92ec0	yes	1		1
+zstd	ZSTD_freeDDict.cold	0x93b4e	ZSTD_freeDDict	0x93b40	yes	1		1
+zstd	ZSTD_getFrameHeader_advanced.cold	0x93bce	ZSTD_getFrameHeader_advanced	0x93bb0	yes	1		1
+zstd	ZSTD_nextInputType.cold	0x93ef5	ZSTD_nextInputType	0x93ee0	yes	1		1
+zstd	ZSTD_decompressContinue.cold	0x940cb	ZSTD_decompressContinue	0x93f10	yes	0		0
+zstd	ZSTD_decompressStream.cold	0x94747	ZSTD_decompressStream	0x94430	yes	0		0
+zstd	ZSTD_getcBlockSize.cold	0x9505c	ZSTD_getcBlockSize	0x95020	yes	1		1
+zstd	ZSTD_decodeLiteralsBlock.cold	0x95294	ZSTD_decodeLiteralsBlock	0x95070	yes	1		1
+zstd	ZSTD_buildFSETable_body_bmi2.cold	0x95816	ZSTD_buildFSETable_body_bmi2	0x7d830	yes	1		1
+zstd	ZSTD_decodeSeqHeaders.cold	0x95a61	ZSTD_decodeSeqHeaders	0x958c0	yes	1		1
+zstd	ZSTD_buildSeqTable.cold	0x95c03	ZSTD_buildSeqTable	0x95b40	yes	1		1
+zstd	ZSTD_decompressBlock_internal.cold	0x95e31	ZSTD_decompressBlock_internal	0x95d00	yes	1		1
+zstd	ZSTD_checkContinuity.cold	0x95f56	ZSTD_checkContinuity	0x95f40	yes	1		1
+zstd	ZSTD_decompressSequencesSplitLitBuffer_bmi2.cold	0x96000	ZSTD_decompressSequencesSplitLitBuffer_bmi2	0x95f90	yes	1		1
+zstd	ZSTD_decompressSequences_bmi2.cold	0x97a73	ZSTD_decompressSequences_bmi2	0x97480	yes	1		1
+zstd	FIO_compressZstdFrame.cold	0x98265	FIO_compressZstdFrame	0x98000	yes	1		1
+zstd	FIO_decompressZstdFrame.cold	0x9935b	FIO_decompressZstdFrame	0x99240	yes	1		1
+zstd	AIO_IOPool_acquireJob.cold	0x996aa	AIO_IOPool_acquireJob	0x99630	yes	1		1
+zstd	AIO_WritePool_enqueueAndReacquireWriteJob.cold	0x99739	AIO_WritePool_enqueueAndReacquireWriteJob	0x99700	yes	1		1
+zstd	AIO_WritePool_sparseWriteEnd.cold	0x99767	AIO_WritePool_sparseWriteEnd	0x99750	yes	1		1
+zstd	AIO_IOPool_setFile.cold	0x999d2	AIO_IOPool_setFile	0x999c0	yes	1		1
+zstd	AIO_IOPool_releaseIoJob.cold	0x99a69	AIO_IOPool_releaseIoJob	0x99a50	yes	1		1
+zstd	AIO_IOPool_init.cold	0x99b20	AIO_IOPool_init	0x99ae0	yes	1		1
+zstd	AIO_WritePool_executeWriteJob.cold	0x99ecb	AIO_WritePool_executeWriteJob	0x99e10	yes	1		1
+zstd	AIO_IOPool_destroy.cold	0x9a510	AIO_IOPool_destroy	0x9a4f0	yes	1		1
+zstd	AIO_IOPool_setThreaded.cold	0x9a5d1	AIO_IOPool_setThreaded	0x9a5c0	yes	1		1
+zstd	AIO_ReadPool_setFile.cold	0x9a667	AIO_ReadPool_setFile	0x9a650	yes	1		1
+zstd	AIO_ReadPool_startReading.cold	0x9a820	AIO_ReadPool_startReading	0x9a800	yes	1		1
+zstd	AIO_ReadPool_executeReadJob.cold	0x9a93b	AIO_ReadPool_executeReadJob	0x9a880	yes	1		1
+zstd	AIO_ReadPool_consumeBytes.cold	0x9ab0f	AIO_ReadPool_consumeBytes	0x9aaf0	yes	1		1
+zstd	AIO_ReadPool_fillBuffer.cold	0x9acd6	AIO_ReadPool_fillBuffer	0x9ab30	yes	1		1
+zstd	AIO_ReadPool_findNextWaitingOffsetCompletedJob_locked.cold	0x9ae53	AIO_ReadPool_findNextWaitingOffsetCompletedJob_locked	0x9ae40	yes	1		1
+zstd	UTIL_getTime.cold	0x9aec5	UTIL_getTime	0x9aea0	yes	1		1
+zstd	UTIL_fstat.cold	0x9af0a	UTIL_fstat	0x9aef0	yes	1		1
+zstd	UTIL_isRegularFile.cold	0x9b01f	UTIL_isRegularFile	0x9b000	yes	1		1
+zstd	UTIL_isConsole.cold	0x9b127	UTIL_isConsole	0x9b110	yes	1		1
+zstd	UTIL_getFileSizeStat.cold	0x9b248	UTIL_getFileSizeStat	0x9b230	yes	1		1
+zstd	UTIL_makeHumanReadableSize.cold	0x9b34b	UTIL_makeHumanReadableSize	0x9b260	yes	1		1
+zstd	UTIL_freeFileNamesTable.cold	0x9b48e	UTIL_freeFileNamesTable	0x9b480	yes	1		1
+zstd	UTIL_allocateFileNamesTable.cold	0x9b4d2	UTIL_allocateFileNamesTable	0x9b4b0	yes	1		1
+zstd	main.cold	0x9b6a0	main	0x9b540	yes	1		1
+zstd	exeNameMatch.cold	0x9e885	exeNameMatch	0x9e850	yes	1		1
+zstd	ZSTD_trace_compress_begin.cold	0x9e8c3	ZSTD_trace_compress_begin	0x9e8b0	yes	1		1
+sqlite	sqlite3_mutex_enter.cold	0xa0eda	sqlite3_mutex_enter	0xa0ed0	yes	unknown	1	1
+sqlite	sqlite3_mutex_leave.cold	0xa0eea	sqlite3_mutex_leave	0xa0ee0	yes	unknown	1	1
+sqlite	sqlite3DeleteTable.cold	0xa0efe	sqlite3DeleteTable	0xa0ef0	yes	unknown	1	1
+sqlite	sqlite3VdbeDelete.cold	0xa111f	sqlite3VdbeDelete	0xa0f20	yes	unknown	1	1
+sqlite	sqlite3_vfs_find.cold	0xa14bc	sqlite3_vfs_find	0xa14a0	yes	unknown	1	1
+sqlite	sqlite3_vfs_register.cold	0xa157b	sqlite3_vfs_register	0xa1560	yes	unknown	1	1
+sqlite	sqlite3_mutex_alloc.cold	0xa1681	sqlite3_mutex_alloc	0xa1670	yes	unknown	1	1
+sqlite	sqlite3_malloc.cold	0xa16b5	sqlite3_malloc	0xa16a0	yes	unknown	1	1
+sqlite	sqlite3_realloc64.cold	0xa16f9	sqlite3_realloc64	0xa16d0	yes	unknown	1	1
+sqlite	sqlite3_str_vappendf.cold	0xa1703	sqlite3_str_vappendf	0x8eb30	yes	0	0	0
+sqlite	sqlite3_str_append.cold	0xa345a	sqlite3_str_append	0xa3430	yes	unknown	1	1
+sqlite	getIntArg.cold	0xa348a	getIntArg	0xa3460	yes	unknown	1	1
+sqlite	sqlite3RecordErrorByteOffset.cold	0xa34ee	sqlite3RecordErrorByteOffset	0xa34e0	yes	unknown	1	1
+sqlite	sqlite3DbFree.cold	0xa357c	sqlite3DbFree	0xa3540	yes	unknown	1	1
+sqlite	enlargeAndAppend.cold	0xa3616	enlargeAndAppend	0x90070	yes	1	1	1
+sqlite	sqlite3StrAccumFinish.cold	0xa36c2	sqlite3StrAccumFinish	0xa36b0	yes	unknown	1	1
+sqlite	sqlite3_vmprintf.cold	0xa36ff	sqlite3_vmprintf	0xa36e0	yes	unknown	1	1
+sqlite	sqlite3_mprintf.cold	0xa3899	sqlite3_mprintf	0xa3780	yes	unknown	1	1
+sqlite	sqlite3_snprintf.cold	0xa38d7	sqlite3_snprintf	0xa38b0	yes	1	1	1
+sqlite	sqlite3_randomness.cold	0xa3ba3	sqlite3_randomness	0xa3990	yes	unknown	1	1
+sqlite	unixOpen.cold	0xa3eee	unixOpen	0xa3eb0	yes	unknown	1	1
+sqlite	unixDelete.cold	0xa46af	unixDelete	0xa4690	yes	unknown	1	1
+sqlite	unixAccess.cold	0xa478b	unixAccess	0xa4770	yes	unknown	1	1
+sqlite	sqlite3FindDbName.cold	0xa47f3	sqlite3FindDbName	0xa47e0	yes	unknown	1	1
+sqlite	sqlite3_step.cold	0xa48b7	sqlite3_step	0x902d0	yes	1	1	1
+sqlite	sqlite3_column_int64.cold	0xa4d09	sqlite3_column_int64	0xa4c60	yes	unknown	1	1
+sqlite	sqlite3_reset.cold	0xa4dab	sqlite3_reset	0x905c0	yes	1	1	1
+sqlite	sqlite3_exec.cold	0xa53ae	sqlite3_exec	0xa5050	yes	unknown	1	1
+sqlite	sqlite3_column_int.cold	0xa5a72	sqlite3_column_int	0xa59c0	yes	unknown	1	1
+sqlite	sqlite3PagerUnref.cold	0xa5b1e	sqlite3PagerUnref	0xa5b10	yes	unknown	1	1
+sqlite	sqlite3_finalize.cold	0xa5ba4	sqlite3_finalize	0xa5b30	yes	unknown	1	1
+sqlite	sqlite3ErrorWithMsg.cold	0xa5c57	sqlite3ErrorWithMsg	0xa5c30	yes	unknown	1	1
+sqlite	sqlite3BtreeEnter.cold	0xa5def	sqlite3BtreeEnter	0xa5de0	yes	unknown	1	1
+sqlite	sqlite3BtreeBeginTrans.cold	0xa5dfd	sqlite3BtreeBeginTrans	0x90720	yes	unknown	1	1
+sqlite	sqlite3BtreeUpdateMeta.cold	0xa5e6b	sqlite3BtreeUpdateMeta	0xa5e10	yes	unknown	1	1
+sqlite	sqlite3PagerWrite.cold	0xa5ea8	sqlite3PagerWrite	0x90780	yes	1	1	1
+sqlite	sqlite3PagerCommitPhaseOne.cold	0xa6085	sqlite3PagerCommitPhaseOne	0xa5fc0	yes	unknown	1	1
+sqlite	sqlite3BtreeCommitPhaseTwo.cold	0xa633e	sqlite3BtreeCommitPhaseTwo	0xa6280	yes	unknown	1	1
+sqlite	sqlite3BtreeCommitPhaseOne.cold	0xa6460	sqlite3BtreeCommitPhaseOne	0xa6410	yes	unknown	1	1
+sqlite	sqlite3BtreeRollback.cold	0xa6537	sqlite3BtreeRollback	0xa64d0	yes	unknown	1	1
+sqlite	sqlite3LeaveMutexAndCloseZombie.cold	0xa66a6	sqlite3LeaveMutexAndCloseZombie	0xa6610	yes	unknown	1	1
+sqlite	sqlite3VdbeReset.cold	0xa6b45	sqlite3VdbeReset	0xa6ab0	yes	unknown	1	1
+sqlite	sqlite3_value_text.cold	0xa6e25	sqlite3_value_text	0xa6df0	yes	unknown	1	1
+sqlite	sqlite3_value_bytes.cold	0xa6e5c	sqlite3_value_bytes	0xa6e30	yes	unknown	1	1
+sqlite	sqlite3VdbeIntValue.cold	0xa6e90	sqlite3VdbeIntValue	0xa6e80	yes	unknown	1	1
+sqlite	sqlite3_value_int64.cold	0xa6ef1	sqlite3_value_int64	0xa6ee0	yes	unknown	1	1
+sqlite	sqlite3VdbeMemMakeWriteable.cold	0xa6f53	sqlite3VdbeMemMakeWriteable	0x909b0	yes	unknown	1	1
+sqlite	sqlite3ValueFree.cold	0xa6f8e	sqlite3ValueFree	0xa6f80	yes	unknown	1	1
+sqlite	setResultStrOrError.cold	0xa70c8	setResultStrOrError	0xa6fc0	yes	unknown	1	1
+sqlite	sqlite3VdbeMemSetStr.cold	0xa74ec	sqlite3VdbeMemSetStr	0xa73c0	yes	unknown	1	1
+sqlite	sqlite3_result_int64.cold	0xa7702	sqlite3_result_int64	0xa76f0	yes	unknown	1	1
+sqlite	sqlite3_result_text.cold	0xa772c	sqlite3_result_text	0xa7710	yes	unknown	1	1
+sqlite	sqlite3_result_text64.cold	0xa7ad2	sqlite3_result_text64	0xa7a50	yes	unknown	1	1
+sqlite	sqlite3DbStrDup.cold	0xa7b90	sqlite3DbStrDup	0xa7b40	yes	unknown	1	1
+sqlite	createAggContext.cold	0xa7c12	createAggContext	0xa7bb0	yes	unknown	1	1
+sqlite	sqlite3_column_blob.cold	0xa7cf0	sqlite3_column_blob	0xa7c40	yes	unknown	1	1
+sqlite	sqlite3_column_bytes.cold	0xa7e39	sqlite3_column_bytes	0xa7da0	yes	unknown	1	1
+sqlite	sqlite3_column_text.cold	0xa7f9e	sqlite3_column_text	0xa7ee0	yes	unknown	1	1
+sqlite	sqlite3_column_value.cold	0xa80b3	sqlite3_column_value	0xa8000	yes	unknown	1	1
+sqlite	sqlite3_column_type.cold	0xa81ae	sqlite3_column_type	0xa8110	yes	unknown	1	1
+sqlite	columnName.cold	0xa82b1	columnName	0xa8200	yes	unknown	1	1
+sqlite	sqlite3_bind_blob.cold	0xa85dd	sqlite3_bind_blob	0xa83a0	yes	unknown	1	1
+sqlite	bindText.cold	0xa894f	bindText	0xa8930	yes	unknown	1	1
+sqlite	sqlite3_bind_int64.cold	0xa914e	sqlite3_bind_int64	0xa9040	yes	unknown	1	1
+sqlite	sqlite3_bind_null.cold	0xa939a	sqlite3_bind_null	0xa92d0	yes	unknown	1	1
+sqlite	sqlite3_bind_parameter_count.cold	0xa951e	sqlite3_bind_parameter_count	0xa9510	yes	1	1	1
+sqlite	sqlite3_stmt_isexplain.cold	0xa9546	sqlite3_stmt_isexplain	0xa9530	yes	unknown	1	1
+sqlite	sqlite3_sql.cold	0xa9561	sqlite3_sql	0xa9550	yes	unknown	1	1
+sqlite	sqlite3_blob_open.cold	0xa96d0	sqlite3_blob_open	0xa9570	yes	unknown	1	1
+sqlite	sqlite3LocateTable.cold	0xaa115	sqlite3LocateTable	0xaa0c0	yes	unknown	1	1
+sqlite	sqlite3MPrintf.cold	0xaa4b1	sqlite3MPrintf	0xaa3b0	yes	1	1	1
+sqlite	sqlite3VdbeCreate.cold	0xaa5c6	sqlite3VdbeCreate	0xaa4e0	yes	unknown	1	1
+sqlite	sqlite3VdbeAddOpList.cold	0xaa6a1	sqlite3VdbeAddOpList	0xaa680	yes	unknown	1	1
+sqlite	sqlite3VdbeUsesBtree.cold	0xaa96d	sqlite3VdbeUsesBtree	0xaa950	yes	unknown	1	1
+sqlite	sqlite3VdbeMakeReady.cold	0xaad7e	sqlite3VdbeMakeReady	0xaa990	yes	unknown	1	1
+sqlite	blobSeekToRow.cold	0xaaef9	blobSeekToRow	0xaae30	yes	1	1	1
+sqlite	sqlite3ParseObjectReset.cold	0xab0c8	sqlite3ParseObjectReset	0xaaff0	yes	unknown	1	1
+sqlite	sqlite3_blob_close.cold	0xab17e	sqlite3_blob_close	0xab170	yes	unknown	1	1
+sqlite	blobReadWrite.cold	0xab3e3	blobReadWrite	0xab2d0	yes	1	1	1
+sqlite	sqlite3_blob_reopen.cold	0xab534	sqlite3_blob_reopen	0xab4b0	yes	1	1	1
+sqlite	patternCompare.cold	0xab650	patternCompare	0xab5b0	yes	unknown	1	1
+sqlite	sqlite3DbMallocRaw.cold	0xabbe4	sqlite3DbMallocRaw	0xabb80	yes	unknown	1	1
+sqlite	sqlite3LockAndPrepare.cold	0xabd2d	sqlite3LockAndPrepare	0xabc60	yes	unknown	1	1
+sqlite	sqlite3_create_module.cold	0xabead	sqlite3_create_module	0xabe90	yes	unknown	1	1
+sqlite	sqlite3_create_module_v2.cold	0xabf36	sqlite3_create_module_v2	0xabf10	yes	unknown	1	1
+sqlite	sqlite3GetToken.cold	0xac325	sqlite3GetToken	0xabfb0	yes	0	0	0
+sqlite	sqlite3RunParser.cold	0xacaf8	sqlite3RunParser	0xac710	yes	0	0	0
+sqlite	sqlite3ExprCompareCollSeq.cold	0xace5f	sqlite3ExprCompareCollSeq	0xace10	yes	unknown	1	1
+sqlite	sqlite3_complete.cold	0xad070	sqlite3_complete	0xace90	yes	unknown	0	0
+sqlite	sqlite3_config.cold	0xad9ae	sqlite3_config	0xad980	yes	unknown	1	1
+sqlite	sqlite3_db_config.cold	0xae230	sqlite3_db_config	0xae0e0	yes	unknown	0	0
+sqlite	setupLookaside.cold	0xae480	setupLookaside	0xae450	yes	unknown	1	1
+sqlite	sqlite3_create_function.cold	0xae8cc	sqlite3_create_function	0xae850	yes	unknown	1	1
+sqlite	createFunctionApi.cold	0xae9ae	createFunctionApi	0xae920	yes	unknown	1	1
+sqlite	sqlite3CreateFunc.cold	0xaec59	sqlite3CreateFunc	0xaead0	yes	unknown	1	1
+sqlite	sqlite3FindFunction.cold	0xaf0f3	sqlite3FindFunction	0xaedc0	yes	unknown	1	1
+sqlite	sqlite3WalDefaultHook.cold	0xaf2bb	sqlite3WalDefaultHook	0xaf2b0	yes	unknown	1	1
+sqlite	sqlite3_wal_checkpoint_v2.cold	0xaf34a	sqlite3_wal_checkpoint_v2	0xaf310	yes	unknown	1	1
+sqlite	sqlite3Checkpoint.cold	0xaf530	sqlite3Checkpoint	0xaf520	yes	unknown	1	1
+sqlite	sqlite3SafetyCheckSickOrOk.cold	0xafb84	sqlite3SafetyCheckSickOrOk	0xafb70	yes	unknown	1	1
+sqlite	sqlite3_errcode.cold	0xafbd3	sqlite3_errcode	0xafbc0	yes	unknown	1	1
+sqlite	sqlite3_create_collation.cold	0xafc6d	sqlite3_create_collation	0xafc50	yes	unknown	1	1
+sqlite	createCollation.cold	0xafd10	createCollation	0xafce0	yes	unknown	1	1
+sqlite	sqlite3Init.cold	0xaff09	sqlite3Init	0xafee0	yes	unknown	1	1
+sqlite	sqlite3FindTable.cold	0xb03da	sqlite3FindTable	0xaffa0	yes	unknown	1	1
+sqlite	sqlite3_file_control.cold	0xb0904	sqlite3_file_control	0xb08c0	yes	unknown	1	1
+sqlite	sqlite3BtreeSetPageSize.cold	0xb0b73	sqlite3BtreeSetPageSize	0xb0b50	yes	unknown	1	1
+sqlite	sqlite3LogEst.cold	0xb0c9f	sqlite3LogEst	0xb0c90	yes	unknown	1	1
+sqlite	sqlite3_uri_boolean.cold	0xb0d67	sqlite3_uri_boolean	0xb0d50	yes	unknown	1	1
+sqlite	sqlite3DecOrHexToI64.cold	0xb0e70	sqlite3DecOrHexToI64	0xb0e10	yes	unknown	1	1
+sqlite	pthreadMutexAlloc.cold	0xb0f52	pthreadMutexAlloc	0xb0f20	yes	unknown	1	1
+sqlite	pthreadMutexFree.cold	0xb1007	pthreadMutexFree	0xb0ff0	yes	unknown	1	1
+sqlite	sqlite3DbFreeNN.cold	0xb10c7	sqlite3DbFreeNN	0xb1090	yes	unknown	1	1
+sqlite	sqlite3DbRealloc.cold	0xb11da	sqlite3DbRealloc	0xb1170	yes	unknown	1	1
+sqlite	sqlite3DbMallocRawNN.cold	0xb12eb	sqlite3DbMallocRawNN	0xb1290	yes	unknown	1	1
+sqlite	dbReallocFinish.cold	0xb143a	dbReallocFinish	0xb1360	yes	unknown	1	1
+sqlite	dbMallocRawFinish.cold	0xb15b7	dbMallocRawFinish	0xb15a0	yes	1	1	1
+sqlite	strAccumFinishRealloc.cold	0xb161e	strAccumFinishRealloc	0xb15d0	yes	unknown	1	1
+sqlite	unixRead.cold	0xb16be	unixRead	0xb1650	yes	1	1	1
+sqlite	unixWrite.cold	0xb184a	unixWrite	0xb17f0	yes	1	1	1
+sqlite	unixTruncate.cold	0xb18ca	unixTruncate	0xb18b0	yes	unknown	1	1
+sqlite	unixSync.cold	0xb196a	unixSync	0xb1940	yes	unknown	1	1
+sqlite	unixFileSize.cold	0xb1a38	unixFileSize	0xb19f0	yes	unknown	1	1
+sqlite	unixLock.cold	0xb1a61	unixLock	0xb1a50	yes	unknown	1	1
+sqlite	unixUnlock.cold	0xb1ec1	unixUnlock	0xb1ea0	yes	unknown	1	1
+sqlite	unixFileControl.cold	0xb21b0	unixFileControl	0xb2130	yes	unknown	0	0
+sqlite	unixDeviceCharacteristics.cold	0xb24cf	unixDeviceCharacteristics	0xb24c0	yes	unknown	1	1
+sqlite	unixShmMap.cold	0xb253d	unixShmMap	0xb24f0	yes	unknown	1	1
+sqlite	unixShmLock.cold	0xb2aec	unixShmLock	0xb2850	yes	unknown	1	1
+sqlite	unixShmBarrier.cold	0xb2b76	unixShmBarrier	0xb2b60	yes	unknown	1	1
+sqlite	verifyDbFile.cold	0xb2baf	verifyDbFile	0xb2ba0	yes	unknown	1	1
+sqlite	closeUnixFile.cold	0xb2c49	closeUnixFile	0xb2c30	yes	unknown	1	1
+sqlite	openDirectory.cold	0xb2da9	openDirectory	0xb2d50	yes	1	1	1
+sqlite	robust_open.cold	0xb2ef0	robust_open	0xb2ea0	yes	unknown	1	1
+sqlite	closePendingFds.cold	0xb304e	closePendingFds	0xb3030	yes	unknown	1	1
+sqlite	robust_close.cold	0xb30ae	robust_close	0xb3090	yes	unknown	1	1
+sqlite	unixFileLock.cold	0xb30f6	unixFileLock	0xb30e0	yes	unknown	1	1
+sqlite	unixGetTempname.cold	0xb318b	unixGetTempname	0xb3160	yes	unknown	1	1
+sqlite	findReusableFd.cold	0xb347e	findReusableFd	0xb3460	yes	unknown	1	1
+sqlite	appendAllPathElements.cold	0xb35d0	appendAllPathElements	0xb3590	yes	unknown	1	1
+sqlite	sqlite3PcacheRelease.cold	0xb382f	sqlite3PcacheRelease	0x909f0	yes	0	0	0
+sqlite	sqlite3ErrorFinish.cold	0xb388d	sqlite3ErrorFinish	0xb3850	yes	1	1	1
+sqlite	btreeBeginTrans.cold	0xb3dd0	btreeBeginTrans	0xb38d0	yes	unknown	1	1
+sqlite	querySharedCacheTableLock.cold	0xb41ed	querySharedCacheTableLock	0xb41e0	yes	unknown	1	1
+sqlite	newDatabase.cold	0xb424d	newDatabase	0xb4240	yes	unknown	1	1
+sqlite	sqlite3PagerSharedLock.cold	0xb4527	sqlite3PagerSharedLock	0xb43f0	yes	unknown	1	1
+sqlite	sqlite3PagerOpenWal.cold	0xb4b2f	sqlite3PagerOpenWal	0xb4b20	yes	unknown	1	1
+sqlite	sqlite3PagerSetPagesize.cold	0xb4c30	sqlite3PagerSetPagesize	0xb4bb0	yes	unknown	1	1
+sqlite	pagerPagecount.cold	0xb4e79	pagerPagecount	0xb4e60	yes	unknown	1	1
+sqlite	pager_unlock.cold	0xb4fcd	pager_unlock	0xb4ef0	yes	unknown	1	1
+sqlite	pager_end_transaction.cold	0xb5300	pager_end_transaction	0xb5130	yes	unknown	1	1
+sqlite	setSectorSize.cold	0xb5608	setSectorSize	0xb55f0	yes	unknown	1	1
+sqlite	sqlite3BitvecSet.cold	0xb5874	sqlite3BitvecSet	0xb5670	yes	1	1	1
+sqlite	sqlite3PcacheFetchFinish.cold	0xb5913	sqlite3PcacheFetchFinish	0xb5900	yes	unknown	1	1
+sqlite	releaseAllSavepoints.cold	0xb59d8	releaseAllSavepoints	0xb5970	yes	unknown	1	1
+sqlite	sqlite3BitvecDestroy.cold	0xb5b12	sqlite3BitvecDestroy	0xb5ab0	yes	unknown	1	1
+sqlite	sqlite3PcacheCleanAll.cold	0xb5e97	sqlite3PcacheCleanAll	0xb5e10	yes	unknown	1	1
+sqlite	sqlite3PcacheTruncate.cold	0xb5f8d	sqlite3PcacheTruncate	0xb5ed0	yes	unknown	1	1
+sqlite	memjrnlWrite.cold	0xb61c4	memjrnlWrite	0xb6090	yes	unknown	1	1
+sqlite	memjrnlTruncate.cold	0xb64ae	memjrnlTruncate	0xb6480	yes	unknown	1	1
+sqlite	memjrnlFreeChunks.cold	0xb662e	memjrnlFreeChunks	0xb6620	yes	unknown	1	1
+sqlite	getPageNormal.cold	0xb673b	getPageNormal	0x90ab0	yes	1	1	1
+sqlite	walFindFrame.cold	0xb6997	walFindFrame	0xb6830	yes	1	1	1
+sqlite	walIndexPageRealloc.cold	0xb6a44	walIndexPageRealloc	0xb6a20	yes	unknown	1	1
+sqlite	readDbPage.cold	0xb6c37	readDbPage	0xb6b80	yes	1	1	1
+sqlite	pagerUnlockAndRollback.cold	0xb6cb9	pagerUnlockAndRollback	0xb6c80	yes	unknown	1	1
+sqlite	sqlite3PagerRollback.cold	0xb6d69	sqlite3PagerRollback	0xb6d50	yes	unknown	1	1
+sqlite	sqlite3PagerSavepoint.cold	0xb6e5b	sqlite3PagerSavepoint	0xb6e40	yes	unknown	1	1
+sqlite	sqlite3PcacheDirtyList.cold	0xb7171	sqlite3PcacheDirtyList	0xb6fb0	yes	unknown	1	1
+sqlite	walTryBeginRead.cold	0xb73fb	walTryBeginRead	0xb7200	yes	unknown	1	1
+sqlite	walIndexReadHdr.cold	0xb776c	walIndexReadHdr	0xb7700	yes	unknown	1	1
+sqlite	walIndexTryHdr.cold	0xb7a53	walIndexTryHdr	0xb7960	yes	unknown	1	1
+sqlite	walIndexClose.cold	0xb7ade	walIndexClose	0xb7a90	yes	unknown	1	1
+sqlite	walChecksumBytes.cold	0xb7bb5	walChecksumBytes	0x90cc0	yes	1	1	1
+sqlite	walIndexAppend.cold	0xb7cbe	walIndexAppend	0xb7be0	yes	1	1	1
+sqlite	walIndexWriteHdr.cold	0xb7dff	walIndexWriteHdr	0xb7d80	yes	unknown	1	1
+sqlite	pagerFixMaplimit.cold	0xb7e48	pagerFixMaplimit	0xb7e30	yes	unknown	1	1
+sqlite	pcache1Free.cold	0xb7f6d	pcache1Free	0xb7ea0	yes	1	1	1
+sqlite	pcache1Alloc.cold	0xb8073	pcache1Alloc	0xb7fe0	yes	1	1	1
+sqlite	decodeFlags.cold	0xb81fa	decodeFlags	0xb8140	yes	1	1	1
+sqlite	cellSizePtrTableLeaf.cold	0xb8324	cellSizePtrTableLeaf	0xb8290	yes	1	1	1
+sqlite	btreeParseCellPtr.cold	0xb8453	btreeParseCellPtr	0x90db0	yes	1	1	1
+sqlite	cellSizePtrIdxLeaf.cold	0xb85dd	cellSizePtrIdxLeaf	0xb85b0	yes	1	1	1
+sqlite	btreeParseCellPtrIndex.cold	0xb86f2	btreeParseCellPtrIndex	0x90ed0	yes	1	1	1
+sqlite	cellSizePtr.cold	0xb883a	cellSizePtr	0xb8810	yes	1	1	1
+sqlite	pagerOpenSavepoint.cold	0xb8a0a	pagerOpenSavepoint	0xb89d0	yes	unknown	1	1
+sqlite	subjournalPageIfRequired.cold	0xb8cad	subjournalPageIfRequired	0xb8b30	yes	1	1	1
+sqlite	pager_write.cold	0xb8eed	pager_write	0xb8e10	yes	1	1	1
+sqlite	writeJournalHdr.cold	0xb91e9	writeJournalHdr	0xb91b0	yes	unknown	1	1
+sqlite	pagerWalFrames.cold	0xb97a5	pagerWalFrames	0xb9330	yes	1	1	1
+sqlite	writeSuperJournal.cold	0xb9c30	writeSuperJournal	0xb9c20	yes	unknown	1	1
+sqlite	pager_write_changecounter.cold	0xb9dce	pager_write_changecounter	0xb9dc0	yes	unknown	1	1
+sqlite	walWriteOneFrame.cold	0xb9f1f	walWriteOneFrame	0xb9e00	yes	1	1	1
+sqlite	walRestartHdr.cold	0xba0b0	walRestartHdr	0xba010	yes	unknown	1	1
+sqlite	btreeEndTransaction.cold	0xba1a9	btreeEndTransaction	0xba110	yes	unknown	1	1
+sqlite	saveCursorsOnList.cold	0xba2f2	saveCursorsOnList	0xba250	yes	1	1	1
+sqlite	saveCursorPosition.cold	0xba466	saveCursorPosition	0xba3d0	yes	1	1	1
+sqlite	btreeReleaseAllCursorPages.cold	0xba589	btreeReleaseAllCursorPages	0xba530	yes	unknown	1	1
+sqlite	accessPayload.cold	0xba6c4	accessPayload	0xba5e0	yes	1	1	1
+sqlite	allocateBtreePage.cold	0xbafb4	allocateBtreePage	0xbaac0	yes	1	1	1
+sqlite	btreeGetUnusedPage.cold	0xbb6bb	btreeGetUnusedPage	0xbb690	yes	unknown	1	1
+sqlite	btreeInitPage.cold	0xbb805	btreeInitPage	0xbb750	yes	1	1	1
+sqlite	sqlite3DbNNFreeNN.cold	0xbb890	sqlite3DbNNFreeNN	0xbb870	yes	unknown	1	1
+sqlite	releaseMemArray.cold	0xbba00	releaseMemArray	0xbb940	yes	unknown	1	1
+sqlite	vdbeFreeOpArray.cold	0xbbb5d	vdbeFreeOpArray	0xbbad0	yes	unknown	1	1
+sqlite	freeP4.cold	0xbbc83	freeP4	0xbbbe0	yes	unknown	0	0
+sqlite	freeP4FuncCtx.cold	0xbbe21	freeP4FuncCtx	0xbbdc0	yes	unknown	1	1
+sqlite	sqlite3KeyInfoUnref.cold	0xbbf27	sqlite3KeyInfoUnref	0xbbed0	yes	unknown	1	1
+sqlite	sqlite3VtabUnlock.cold	0xbbfc9	sqlite3VtabUnlock	0xbbfb0	yes	unknown	1	1
+sqlite	sqlite3VtabModuleUnref.cold	0xbc10e	sqlite3VtabModuleUnref	0xbc100	yes	unknown	1	1
+sqlite	sqlite3VdbeHalt.cold	0xbc141	sqlite3VdbeHalt	0x90f70	yes	1	1	1
+sqlite	sqlite3CloseSavepoints.cold	0xbce55	sqlite3CloseSavepoints	0xbce40	yes	unknown	1	1
+sqlite	sqlite3VdbeCheckFk.cold	0xbce9d	sqlite3VdbeCheckFk	0xbce90	yes	unknown	1	1
+sqlite	sqlite3VdbeFreeCursorNN.cold	0xbcef6	sqlite3VdbeFreeCursorNN	0x91500	yes	1	1	1
+sqlite	sqlite3VdbeSorterReset.cold	0xbd1b0	sqlite3VdbeSorterReset	0xbd160	yes	unknown	1	1
+sqlite	sqlite3BtreeClose.cold	0xbd45b	sqlite3BtreeClose	0xbd440	yes	unknown	1	1
+sqlite	sqlite3PagerClose.cold	0xbd6b7	sqlite3PagerClose	0xbd690	yes	unknown	1	1
+sqlite	sqlite3WalClose.cold	0xbd960	sqlite3WalClose	0xbd950	yes	unknown	1	1
+sqlite	sqlite3WalCheckpoint.cold	0xbdf80	sqlite3WalCheckpoint	0xbdbb0	yes	1	1	1
+sqlite	walBusyLock.cold	0xbee6e	walBusyLock	0xbee50	yes	unknown	1	1
+sqlite	callFinaliser.cold	0xbef03	callFinaliser	0xbeee0	yes	unknown	1	1
+sqlite	sqlite3VtabImportErrmsg.cold	0xbf074	sqlite3VtabImportErrmsg	0x91750	yes	unknown	1	1
+sqlite	vdbeCloseStatement.cold	0xbf107	vdbeCloseStatement	0xbf0d0	yes	unknown	1	1
+sqlite	sqlite3BtreeSavepoint.cold	0xbf366	sqlite3BtreeSavepoint	0xbf340	yes	unknown	1	1
+sqlite	sqlite3VtabSavepoint.cold	0xbf435	sqlite3VtabSavepoint	0xbf420	yes	unknown	1	1
+sqlite	vdbeMemClear.cold	0xbf527	vdbeMemClear	0x91760	yes	1	1	1
+sqlite	vdbeMemClearExternAndSetNull.cold	0xbf596	vdbeMemClearExternAndSetNull	0xbf580	yes	unknown	1	1
+sqlite	sqlite3VdbeMemFinalize.cold	0xbf6a4	sqlite3VdbeMemFinalize	0xbf5c0	yes	unknown	1	1
+sqlite	sqlite3VdbeMemGrow.cold	0xbf73d	sqlite3VdbeMemGrow	0x91850	yes	1	1	1
+sqlite	sqlite3DbReallocOrFree.cold	0xbf838	sqlite3DbReallocOrFree	0xbf820	yes	unknown	1	1
+sqlite	valueToText.cold	0xbfa9d	valueToText	0xbf8b0	yes	unknown	1	1
+sqlite	sqlite3VdbeMemStringify.cold	0xbfbe3	sqlite3VdbeMemStringify	0xbfbc0	yes	unknown	1	1
+sqlite	vdbeMemAddTerminator.cold	0xbfe5d	vdbeMemAddTerminator	0x91af0	yes	1	1	1
+sqlite	sqlite3Atoi64.cold	0xbff70	sqlite3Atoi64	0xbfe70	yes	unknown	1	1
+sqlite	sqlite3VdbeExec.cold	0xc00de	sqlite3VdbeExec	0x91b60	yes	0	0	0
+sqlite	sqlite3VdbeMemIntegerify.cold	0xc96f6	sqlite3VdbeMemIntegerify	0x961f0	yes	unknown	1	1
+sqlite	applyAffinity.cold	0xc975e	applyAffinity	0x96220	yes	unknown	1	1
+sqlite	sqlite3MemCompare.cold	0xc979e	sqlite3MemCompare	0x96260	yes	unknown	1	1
+sqlite	sqlite3VdbeBooleanValue.cold	0xc9832	sqlite3VdbeBooleanValue	0x962d0	yes	unknown	1	1
+sqlite	sqlite3VdbeFinishMoveto.cold	0xc9855	sqlite3VdbeFinishMoveto	0x962f0	yes	1	1	1
+sqlite	sqlite3VdbeHandleMovedCursor.cold	0xc98d1	sqlite3VdbeHandleMovedCursor	0xc9890	yes	unknown	1	1
+sqlite	sqlite3GetVarint32.cold	0xc990c	sqlite3GetVarint32	0xc98f0	yes	unknown	1	1
+sqlite	sqlite3VdbeMemFromBtreeZeroOffset.cold	0xc995e	sqlite3VdbeMemFromBtreeZeroOffset	0x96330	yes	unknown	1	1
+sqlite	sqlite3BtreeGetMeta.cold	0xc9a06	sqlite3BtreeGetMeta	0xc99c0	yes	unknown	1	1
+sqlite	allocateCursor.cold	0xc9a56	allocateCursor	0x96370	yes	1	1	1
+sqlite	sqlite3BtreeClearTable.cold	0xc9b1e	sqlite3BtreeClearTable	0xc9ab0	yes	unknown	1	1
+sqlite	sqlite3BtreeOpen.cold	0xc9be0	sqlite3BtreeOpen	0xc9ba0	yes	unknown	1	1
+sqlite	sqlite3BtreeCreateTable.cold	0xcae7a	sqlite3BtreeCreateTable	0xcacd0	yes	unknown	1	1
+sqlite	sqlite3BtreeTableMoveto.cold	0xcb128	sqlite3BtreeTableMoveto	0x96570	yes	1	1	1
+sqlite	sqlite3BtreeIndexMoveto.cold	0xcb4cf	sqlite3BtreeIndexMoveto	0x96be0	yes	1	1	1
+sqlite	sqlite3BtreeNext.cold	0xcb918	sqlite3BtreeNext	0x971c0	yes	unknown	1	1
+sqlite	sqlite3BtreePrevious.cold	0xcb938	sqlite3BtreePrevious	0xcb920	yes	unknown	1	1
+sqlite	sqlite3VdbeRecordUnpack.cold	0xcbaaa	sqlite3VdbeRecordUnpack	0xcb960	yes	unknown	0	0
+sqlite	sqlite3BtreeInsert.cold	0xcbc98	sqlite3BtreeInsert	0x97250	yes	1	1	1
+sqlite	sqlite3BtreeDelete.cold	0xcc48c	sqlite3BtreeDelete	0x97da0	yes	1	1	1
+sqlite	sqlite3BtreeFirst.cold	0xcc752	sqlite3BtreeFirst	0x983c0	yes	unknown	1	1
+sqlite	sqlite3VdbeRecordCompareWithSkip.cold	0xcc769	sqlite3VdbeRecordCompareWithSkip	0x98430	yes	unknown	0	0
+sqlite	sqlite3SchemaClear.cold	0xccd64	sqlite3SchemaClear	0xcccf0	yes	unknown	1	1
+sqlite	sqlite3InitOne.cold	0xcd001	sqlite3InitOne	0xccf40	yes	unknown	1	1
+sqlite	sqlite3InitCallback.cold	0xcd80b	sqlite3InitCallback	0xcd690	yes	unknown	1	1
+sqlite	sqlite3AnalysisLoad.cold	0xcd9b6	sqlite3AnalysisLoad	0xcd990	yes	unknown	1	1
+sqlite	sqlite3PagerSetJournalMode.cold	0xcdac7	sqlite3PagerSetJournalMode	0xcdab0	yes	unknown	1	1
+sqlite	out2PrereleaseWithClear.cold	0xcdc12	out2PrereleaseWithClear	0xcdc00	yes	unknown	1	1
+sqlite	vdbeCompareMemString.cold	0xcdc5d	vdbeCompareMemString	0xcdc30	yes	unknown	0	0
+sqlite	btreeRestoreCursorPosition.cold	0xcde1e	btreeRestoreCursorPosition	0xcdd50	yes	unknown	1	1
+sqlite	btreeMoveto.cold	0xcde86	btreeMoveto	0xcde70	yes	1	1	1
+sqlite	putVarint64.cold	0xce028	putVarint64	0x986f0	yes	1	1	1
+sqlite	moveToRoot.cold	0xce08f	moveToRoot	0x98800	yes	1	1	1
+sqlite	sqlite3ExprDeleteNN.cold	0xce2dc	sqlite3ExprDeleteNN	0xce1a0	yes	unknown	1	1
+sqlite	clearSelect.cold	0xce592	clearSelect	0xce450	yes	unknown	1	1
+sqlite	sqlite3SrcListDelete.cold	0xce81b	sqlite3SrcListDelete	0xce660	yes	unknown	1	1
+sqlite	sqlite3WithDelete.cold	0xcec66	sqlite3WithDelete	0xcec50	yes	unknown	1	1
+sqlite	sqlite3IdListDelete.cold	0xcedf3	sqlite3IdListDelete	0xcede0	yes	unknown	1	1
+sqlite	allocateTempSpace.cold	0xcef31	allocateTempSpace	0xcef10	yes	unknown	1	1
+sqlite	clearDatabasePage.cold	0xcefb6	clearDatabasePage	0xcef70	yes	unknown	1	1
+sqlite	freePage2.cold	0xcf45b	freePage2	0xcf260	yes	unknown	1	1
+sqlite	sqlite3PagerSetMmapLimit.cold	0xcf6bf	sqlite3PagerSetMmapLimit	0xcf6a0	yes	unknown	1	1
+sqlite	sqlite3BtreeSchema.cold	0xcf72b	sqlite3BtreeSchema	0xcf710	yes	unknown	1	1
+sqlite	sqlite3BtreeSetCacheSize.cold	0xcf7ce	sqlite3BtreeSetCacheSize	0xcf7b0	yes	unknown	1	1
+sqlite	pagerStress.cold	0xcf92d	pagerStress	0xcf860	yes	1	1	1
+sqlite	btreeLast.cold	0xcf9c7	btreeLast	0x989e0	yes	1	1	1
+sqlite	vdbeRecordCompareInt.cold	0xcf9d0	vdbeRecordCompareInt	0x98a60	yes	0	0	0
+sqlite	vdbeRecordCompareString.cold	0xcff8b	vdbeRecordCompareString	0xcff60	yes	unknown	1	1
+sqlite	btreeNext.cold	0xd035a	btreeNext	0xd0070	yes	1	1	1
+sqlite	btreePrevious.cold	0xd04ab	btreePrevious	0xd0400	yes	unknown	1	1
+sqlite	btreeOverwriteCell.cold	0xd05f5	btreeOverwriteCell	0xd05d0	yes	unknown	1	1
+sqlite	btreeComputeFreeSpace.cold	0xd0722	btreeComputeFreeSpace	0xd0650	yes	1	1	1
+sqlite	balance.cold	0xd07d6	balance	0x98de0	yes	1	1	1
+sqlite	btreeOverwriteContent.cold	0xd1281	btreeOverwriteContent	0xd1200	yes	1	1	1
+sqlite	freeSpace.cold	0xd130f	freeSpace	0x9b210	yes	1	1	1
+sqlite	pageFindSlot.cold	0xd153c	pageFindSlot	0xd1490	yes	1	1	1
+sqlite	defragmentPage.cold	0xd18d7	defragmentPage	0xd15c0	yes	1	1	1
+sqlite	rebuildPage.cold	0xd1cad	rebuildPage	0xd1ad0	yes	1	1	1
+sqlite	insertCell.cold	0xd1f64	insertCell	0xd1d40	yes	1	1	1
+sqlite	pageFreeArray.cold	0xd21fb	pageFreeArray	0xd2060	yes	1	1	1
+sqlite	pageInsertArray.cold	0xd239b	pageInsertArray	0xd2210	yes	1	1	1
+sqlite	vdbeSorterSort.cold	0xd23c6	vdbeSorterSort	0x9b3f0	yes	1	1	1
+sqlite	vdbeSorterCompareInt.cold	0xd24c2	vdbeSorterCompareInt	0x9b5e0	yes	0	0	0
+sqlite	sqlite3HashClear.cold	0xd2cda	sqlite3HashClear	0xd2b80	yes	unknown	1	1
+sqlite	sqlite3HashFind.cold	0xd3050	sqlite3HashFind	0xd2fd0	yes	unknown	1	1
+sqlite	sqlite3HashInsert.cold	0xd3312	sqlite3HashInsert	0xd30e0	yes	unknown	1	1
+sqlite	sqlite3GetUInt32.cold	0xd3476	sqlite3GetUInt32	0xd3460	yes	unknown	1	1
+sqlite	sqlite3Prepare.cold	0xd37f4	sqlite3Prepare	0xd34e0	yes	unknown	1	1
+sqlite	sqlite3FindIndex.cold	0xd3c37	sqlite3FindIndex	0xd3aa0	yes	unknown	1	1
+sqlite	analysisLoader.cold	0xd3c7e	analysisLoader	0xd3c70	yes	unknown	1	1
+sqlite	sqlite3DefaultRowEst.cold	0xd3e3b	sqlite3DefaultRowEst	0xd3dc0	yes	unknown	1	1
+sqlite	decodeIntArray.cold	0xd3f10	decodeIntArray	0xd3e90	yes	unknown	1	1
+sqlite	sqlite3GetInt32.cold	0xd4269	sqlite3GetInt32	0xd41b0	yes	unknown	1	1
+sqlite	sqlite3FreeIndex.cold	0xd457c	sqlite3FreeIndex	0xd4560	yes	unknown	1	1
+sqlite	checkList.cold	0xd46c0	checkList	0xd4690	yes	unknown	1	1
+sqlite	checkTreePage.cold	0xd49ea	checkTreePage	0x9bb70	yes	1	1	1
+sqlite	checkRef.cold	0xd4d45	checkRef	0xd4d00	yes	unknown	1	1
+sqlite	sqlite3BtreeSetPagerFlags.cold	0xd4d87	sqlite3BtreeSetPagerFlags	0xd4d70	yes	unknown	1	1
+sqlite	growVTrans.cold	0xd4e8a	growVTrans	0xd4e60	yes	unknown	1	1
+sqlite	sqlite3VListNameToNum.cold	0xd4ef0	sqlite3VListNameToNum	0xd4ee0	yes	unknown	1	1
+sqlite	growOp3.cold	0xd50ed	growOp3	0xd4fd0	yes	unknown	1	1
+sqlite	addOp4IntSlow.cold	0xd513a	addOp4IntSlow	0xd5120	yes	unknown	1	1
+sqlite	vdbeChangeP4Full.cold	0xd52d2	vdbeChangeP4Full	0xd51c0	yes	1	1	1
+sqlite	resolveP2Values.cold	0xd5470	resolveP2Values	0xd5340	yes	unknown	0	0
+sqlite	sqlite3ReadSchema.cold	0xd557c	sqlite3ReadSchema	0xd5550	yes	unknown	1	1
+sqlite	pragmaLocate.cold	0xd5675	pragmaLocate	0xd5640	yes	unknown	1	1
+sqlite	sqlite3VtabCreateModule.cold	0xd57ff	sqlite3VtabCreateModule	0xd5730	yes	unknown	1	1
+sqlite	sqlite3VtabEponymousTableClear.cold	0xd5862	sqlite3VtabEponymousTableClear	0xd5850	yes	unknown	1	1
+sqlite	deleteTable.cold	0xd5b50	deleteTable	0xd58a0	yes	unknown	1	1
+sqlite	sqlite3Utf8Read.cold	0xd5ff0	sqlite3Utf8Read	0xd5fd0	yes	unknown	1	1
+sqlite	exprListDeleteNN.cold	0xd622e	exprListDeleteNN	0xd6060	yes	unknown	1	1
+sqlite	sqlite3ExprCollSeq.cold	0xd6527	sqlite3ExprCollSeq	0xd6490	yes	unknown	0	0
+sqlite	sqlite3AffinityType.cold	0xd68a0	sqlite3AffinityType	0xd6800	yes	unknown	1	1
+sqlite	keywordCode.cold	0xd6ae1	keywordCode	0xd69d0	yes	unknown	1	1
+sqlite	yy_reduce.cold	0xd8139	yy_reduce	0xd6b40	yes	0	0	0
+sqlite	sqlite3StartTable.cold	0xdd558	sqlite3StartTable	0xdcfe0	yes	unknown	1	1
+sqlite	sqlite3EndTable.cold	0xde0d0	sqlite3EndTable	0xddd80	yes	unknown	1	1
+sqlite	sqlite3PExpr.cold	0xdf4a6	sqlite3PExpr	0xdf3f0	yes	unknown	1	1
+sqlite	tokenExpr.cold	0xdf62f	tokenExpr	0xdf500	yes	unknown	1	1
+sqlite	sqlite3AddPrimaryKey.cold	0xdf740	sqlite3AddPrimaryKey	0xdf650	yes	unknown	1	1
+sqlite	sqlite3CreateIndex.cold	0xdfe10	sqlite3CreateIndex	0xdfb40	yes	1	1	1
+sqlite	sqlite3Select.cold	0xe2498	sqlite3Select	0xe1d00	yes	unknown	1	1
+sqlite	parserDoubleLinkSelect.cold	0xe8e55	parserDoubleLinkSelect	0xe8e40	yes	unknown	1	1
+sqlite	sqlite3SrcListAppendFromTerm.cold	0xe900d	sqlite3SrcListAppendFromTerm	0xe8f20	yes	1	1	1
+sqlite	sqlite3SelectNew.cold	0xe92f2	sqlite3SelectNew	0xe91b0	yes	unknown	1	1
+sqlite	sqlite3ExprListAppend.cold	0xe9446	sqlite3ExprListAppend	0xe9410	yes	unknown	1	1
+sqlite	sqlite3ExprListSetName.cold	0xe954c	sqlite3ExprListSetName	0xe9450	yes	unknown	1	1
+sqlite	sqlite3Expr.cold	0xe9631	sqlite3Expr	0xe9590	yes	unknown	1	1
+sqlite	sqlite3SrcListShiftJoinType.cold	0xe96ce	sqlite3SrcListShiftJoinType	0xe96c0	yes	unknown	1	1
+sqlite	sqlite3SrcListAppend.cold	0xe99ed	sqlite3SrcListAppend	0xe9760	yes	unknown	1	1
+sqlite	sqlite3NameFromToken.cold	0xe9b0a	sqlite3NameFromToken	0xe9a80	yes	unknown	1	1
+sqlite	sqlite3DeleteFrom.cold	0xe9b90	sqlite3DeleteFrom	0xe9b50	yes	unknown	1	1
+sqlite	sqlite3Update.cold	0xeb400	sqlite3Update	0xeac10	yes	unknown	1	1
+sqlite	sqlite3Insert.cold	0xedc60	sqlite3Insert	0xed3d0	yes	unknown	1	1
+sqlite	sqlite3IdListAppend.cold	0xf06eb	sqlite3IdListAppend	0xf0610	yes	unknown	1	1
+sqlite	sqlite3ExprFunction.cold	0xf09d8	sqlite3ExprFunction	0xf08b0	yes	unknown	1	1
+sqlite	sqlite3ExprSetHeightAndFlags.cold	0xf0b00	sqlite3ExprSetHeightAndFlags	0xf0a50	yes	unknown	1	1
+sqlite	sqlite3Pragma.cold	0xf0f00	sqlite3Pragma	0xf0bf0	yes	unknown	1	1
+sqlite	sqlite3VtabFinishParse.cold	0xf5f30	sqlite3VtabFinishParse	0xf5f10	yes	unknown	1	1
+sqlite	sqlite3WithAdd.cold	0xf6140	sqlite3WithAdd	0xf6100	yes	unknown	1	1
+sqlite	sqlite3VdbeAddOp0.cold	0xf64ad	sqlite3VdbeAddOp0	0xf6470	yes	unknown	1	1
+sqlite	sqlite3VdbeAddOp1.cold	0xf6504	sqlite3VdbeAddOp1	0xf64c0	yes	unknown	1	1
+sqlite	sqlite3VdbeAddOp4.cold	0xf65e5	sqlite3VdbeAddOp4	0xf6510	yes	1	1	1
+sqlite	sqlite3ExprCode.cold	0xf66dc	sqlite3ExprCode	0xf6630	yes	unknown	1	1
+sqlite	sqlite3VdbeGoto.cold	0xf673a	sqlite3VdbeGoto	0xf6720	yes	unknown	1	1
+sqlite	sqlite3OpenTable.cold	0xf680a	sqlite3OpenTable	0xf6780	yes	1	1	1
+sqlite	sqlite3VdbeLoadString.cold	0xf6951	sqlite3VdbeLoadString	0xf68d0	yes	unknown	1	1
+sqlite	sqlite3TableLock.cold	0xf698e	sqlite3TableLock	0xf6980	yes	unknown	1	1
+sqlite	sqlite3KeyInfoOfIndex.cold	0xf6b3f	sqlite3KeyInfoOfIndex	0xf69b0	yes	unknown	1	1
+sqlite	sqlite3VdbeAppendP4.cold	0xf6bf9	sqlite3VdbeAppendP4	0xf6bd0	yes	unknown	1	1
+sqlite	sqlite3KeyInfoAlloc.cold	0xf6c44	sqlite3KeyInfoAlloc	0xf6c10	yes	unknown	1	1
+sqlite	sqlite3LocateCollSeq.cold	0xf6cd7	sqlite3LocateCollSeq	0xf6ca0	yes	unknown	1	1
+sqlite	sqlite3ExprCodeTarget.cold	0xf70cf	sqlite3ExprCodeTarget	0xf6d20	yes	unknown	0	0
+sqlite	codeInteger.cold	0xf8937	codeInteger	0xf88d0	yes	unknown	1	1
+sqlite	sqlite3ExprCodeTemp.cold	0xf8b63	sqlite3ExprCodeTemp	0xf8a90	yes	unknown	1	1
+sqlite	codeCompare.cold	0xf8cc5	codeCompare	0xf8bd0	yes	unknown	1	1
+sqlite	sqlite3ExprCodeRunJustOnce.cold	0xf8e3f	sqlite3ExprCodeRunJustOnce	0xf8d20	yes	unknown	1	1
+sqlite	sqlite3GetTempRange.cold	0xf8f4e	sqlite3GetTempRange	0xf8f40	yes	unknown	1	1
+sqlite	sqlite3ExprCodeExprList.cold	0xf9120	sqlite3ExprCodeExprList	0xf8f90	yes	unknown	1	1
+sqlite	sqlite3VdbeAddFunctionCall.cold	0xf923c	sqlite3VdbeAddFunctionCall	0xf91f0	yes	unknown	1	1
+sqlite	sqlite3ExprCodeIN.cold	0xf9340	sqlite3ExprCodeIN	0xf92f0	yes	unknown	1	1
+sqlite	sqlite3ExprIfFalse.cold	0xf9ebd	sqlite3ExprIfFalse	0xf9da0	yes	unknown	1	1
+sqlite	sqlite3ExprCompare.cold	0xfa363	sqlite3ExprCompare	0xfa140	yes	unknown	1	1
+sqlite	sqlite3ExprAffinity.cold	0xfa5b8	sqlite3ExprAffinity	0xfa540	yes	unknown	0	0
+sqlite	sqlite3ExprListCompare.cold	0xfa653	sqlite3ExprListCompare	0xfa640	yes	unknown	1	1
+sqlite	sqlite3WalkExprNN.cold	0xfa79a	sqlite3WalkExprNN	0xfa6f0	yes	1	1	1
+sqlite	sqlite3WalkSelect.cold	0xfa985	sqlite3WalkSelect	0xfa7e0	yes	unknown	1	1
+sqlite	walkWindowList.cold	0xfaa4b	walkWindowList	0xfaa30	yes	unknown	1	1
+sqlite	sqlite3SelectPopWith.cold	0xfab62	sqlite3SelectPopWith	0xfab50	yes	unknown	1	1
+sqlite	sqlite3ExprCodeGetColumnOfTable.cold	0xfad2c	sqlite3ExprCodeGetColumnOfTable	0xfabb0	yes	1	1	1
+sqlite	sqlite3ColumnDefault.cold	0xfb01f	sqlite3ColumnDefault	0xfafe0	yes	1	1	1
+sqlite	exprNodeIsConstant.cold	0xfb14b	exprNodeIsConstant	0xfb0e0	yes	unknown	0	0
+sqlite	sqlite3ExprIsInteger.cold	0xfb252	sqlite3ExprIsInteger	0xfb200	yes	unknown	1	1
+sqlite	sqlite3VdbeExplain.cold	0xfb39f	sqlite3VdbeExplain	0xfb360	yes	unknown	1	1
+sqlite	sqlite3ParserAddCleanup.cold	0xfb4d4	sqlite3ParserAddCleanup	0xfb460	yes	unknown	1	1
+sqlite	sqlite3FindInIndex.cold	0xfb640	sqlite3FindInIndex	0xfb5f0	yes	unknown	1	1
+sqlite	sqlite3CodeVerifySchemaAtToplevel.cold	0xfbe60	sqlite3CodeVerifySchemaAtToplevel	0xfbe40	yes	1	1	1
+sqlite	findCompatibleInRhsSubrtn.cold	0xfbf10	findCompatibleInRhsSubrtn	0xfbf00	yes	unknown	1	1
+sqlite	sqlite3SelectDup.cold	0xfc005	sqlite3SelectDup	0xfbfe0	yes	unknown	1	1
+sqlite	sqlite3ExprListDup.cold	0xfc2ac	sqlite3ExprListDup	0xfc2a0	yes	unknown	1	1
+sqlite	sqlite3SrcListDup.cold	0xfc5cc	sqlite3SrcListDup	0xfc5b0	yes	unknown	1	1
+sqlite	sqlite3WithDup.cold	0xfc8f0	sqlite3WithDup	0xfc8d0	yes	unknown	1	1
+sqlite	resizeResolveLabel.cold	0xfca7e	resizeResolveLabel	0xfca00	yes	unknown	1	1
+sqlite	sqlite3ProgressCheck.cold	0xfcb56	sqlite3ProgressCheck	0xfcb40	yes	unknown	1	1
+sqlite	exprDup.cold	0xfcdb8	exprDup	0xfcbc0	yes	unknown	1	1
+sqlite	sqlite3AuthCheck.cold	0xfcf3f	sqlite3AuthCheck	0xfcf20	yes	unknown	1	1
+sqlite	sqlite3TwoPartName.cold	0xfcfd6	sqlite3TwoPartName	0xfcfc0	yes	unknown	1	1
+sqlite	sqlite3CheckObjectName.cold	0xfd196	sqlite3CheckObjectName	0xfd040	yes	unknown	1	1
+sqlite	sqlite3BeginWriteOperation.cold	0xfd4ab	sqlite3BeginWriteOperation	0xfd470	yes	unknown	1	1
+sqlite	sqlite3FindDb.cold	0xfd53b	sqlite3FindDb	0xfd4c0	yes	unknown	1	1
+sqlite	sqlite3ShadowTableName.cold	0xfd676	sqlite3ShadowTableName	0xfd650	yes	unknown	1	1
+sqlite	sqlite3IsShadowTableOf.cold	0xfd770	sqlite3IsShadowTableOf	0xfd6c0	yes	unknown	1	1
+sqlite	sqlite3ResolveSelfReference.cold	0xfda4f	sqlite3ResolveSelfReference	0xfd8d0	yes	1	1	1
+sqlite	sqlite3VdbeEndCoroutine.cold	0xfda9b	sqlite3VdbeEndCoroutine	0xfda80	yes	unknown	1	1
+sqlite	sqlite3TableAffinity.cold	0xfdbd9	sqlite3TableAffinity	0xfdaf0	yes	unknown	1	1
+sqlite	sqlite3NestedParse.cold	0xfdf34	sqlite3NestedParse	0xfdd40	yes	1	1	1
+sqlite	sqlite3ChangeCookie.cold	0xfe04a	sqlite3ChangeCookie	0xfe020	yes	unknown	1	1
+sqlite	sqlite3VdbeAddParseSchemaOp.cold	0xfe0d6	sqlite3VdbeAddParseSchemaOp	0xfe0a0	yes	unknown	1	1
+sqlite	resizeIndexObject.cold	0xfe1ec	resizeIndexObject	0xfe1d0	yes	unknown	1	1
+sqlite	sqlite3ResolveExprNames.cold	0xfe39c	sqlite3ResolveExprNames	0xfe2d0	yes	unknown	1	1
+sqlite	sqlite3ResolveExprListNames.cold	0xfe4d4	sqlite3ResolveExprListNames	0xfe3c0	yes	unknown	1	1
+sqlite	resolveExprStep.cold	0xff1a7	resolveExprStep	0xfe4f0	yes	0	0	0
+sqlite	resolveSelectStep.cold	0x100ed1	resolveSelectStep	0x100ab0	yes	unknown	1	1
+sqlite	resolveAlias.cold	0x1016f1	resolveAlias	0x1015e0	yes	unknown	1	1
+sqlite	sqlite3ExprColUsed.cold	0x1017c1	sqlite3ExprColUsed	0x1017a0	yes	unknown	1	1
+sqlite	exprRefToSrcList.cold	0x101830	exprRefToSrcList	0x101810	yes	unknown	1	1
+sqlite	sqlite3SelectPrep.cold	0x101993	sqlite3SelectPrep	0x1018a0	yes	unknown	1	1
+sqlite	resolveOrderGroupBy.cold	0x101c53	resolveOrderGroupBy	0x1019c0	yes	unknown	1	1
+sqlite	selectExpander.cold	0x10259f	selectExpander	0x101f20	yes	unknown	1	1
+sqlite	sqlite3SrcListAssignCursors.cold	0x103bb3	sqlite3SrcListAssignCursors	0x103b70	yes	unknown	1	1
+sqlite	sqlite3LocateTableItem.cold	0x103c57	sqlite3LocateTableItem	0x103c40	yes	unknown	1	1
+sqlite	sqlite3SrcItemAttachSubquery.cold	0x103ced	sqlite3SrcItemAttachSubquery	0x103cc0	yes	unknown	1	1
+sqlite	sqlite3ColumnsFromExprList.cold	0x103e10	sqlite3ColumnsFromExprList	0x103da0	yes	unknown	1	1
+sqlite	sqlite3IsTrueOrFalse.cold	0x104427	sqlite3IsTrueOrFalse	0x1043e0	yes	unknown	1	1
+sqlite	viewGetColumnNames.cold	0x104490	viewGetColumnNames	0x104470	yes	unknown	1	1
+sqlite	sqlite3SubqueryColumnTypes.cold	0x104860	sqlite3SubqueryColumnTypes	0x1047a0	yes	unknown	1	1
+sqlite	sqlite3ExprDataType.cold	0x104d60	sqlite3ExprDataType	0x104d40	yes	unknown	1	1
+sqlite	columnTypeImpl.cold	0x104f07	columnTypeImpl	0x104e40	yes	unknown	1	1
+sqlite	sqlite3ColumnSetColl.cold	0x104fe5	sqlite3ColumnSetColl	0x104fc0	yes	unknown	1	1
+sqlite	sqlite3SetJoinExpr.cold	0x105090	sqlite3SetJoinExpr	0x105080	yes	unknown	1	1
+sqlite	selectAddSubqueryTypeInfo.cold	0x105176	selectAddSubqueryTypeInfo	0x105130	yes	unknown	1	1
+sqlite	sqlite3Dequote.cold	0x10521b	sqlite3Dequote	0x1051f0	yes	unknown	1	1
+sqlite	sqlite3HasExplicitNulls.cold	0x105270	sqlite3HasExplicitNulls	0x105260	yes	unknown	1	1
+sqlite	sqlite3SrcListLookup.cold	0x1052f2	sqlite3SrcListLookup	0x1052d0	yes	unknown	1	1
+sqlite	sqlite3RefillIndex.cold	0x1054e3	sqlite3RefillIndex	0x1054a0	yes	unknown	1	1
+sqlite	fixSelectCb.cold	0x105e10	fixSelectCb	0x105da0	yes	unknown	1	1
+sqlite	sqlite3GenerateIndexKey.cold	0x106089	sqlite3GenerateIndexKey	0x106050	yes	1	1	1
+sqlite	sqlite3ExprCodeLoadIndexColumn.cold	0x10685a	sqlite3ExprCodeLoadIndexColumn	0x106840	yes	unknown	1	1
+sqlite	sqlite3GenerateColumnNames.cold	0x106c33	sqlite3GenerateColumnNames	0x106890	yes	unknown	1	1
+sqlite	pushDownWhereTerms.cold	0x106ec0	pushDownWhereTerms	0x106e90	yes	unknown	1	1
+sqlite	sqlite3KeyInfoFromExprList.cold	0x1071c2	sqlite3KeyInfoFromExprList	0x107170	yes	unknown	1	1
+sqlite	computeLimitRegisters.cold	0x1072ed	computeLimitRegisters	0x1072d0	yes	unknown	1	1
+sqlite	sqlite3WhereBegin.cold	0x108c49	sqlite3WhereBegin	0x107640	yes	unknown	1	1
+sqlite	selectInnerLoop.cold	0x10d3f1	selectInnerLoop	0x10d1a0	yes	unknown	0	0
+sqlite	sqlite3WhereEnd.cold	0x10e655	sqlite3WhereEnd	0x10e160	yes	unknown	1	1
+sqlite	sqlite3ExprAnalyzeAggList.cold	0x10f19e	sqlite3ExprAnalyzeAggList	0x10f190	yes	unknown	1	1
+sqlite	analyzeAggFuncArgs.cold	0x10f340	analyzeAggFuncArgs	0x10f2c0	yes	unknown	1	1
+sqlite	updateAccumulator.cold	0x10f640	updateAccumulator	0x10f540	yes	unknown	1	1
+sqlite	finalizeAggFunctions.cold	0x1101e0	finalizeAggFunctions	0x110100	yes	unknown	1	1
+sqlite	resetAccumulator.cold	0x110601	resetAccumulator	0x1105f0	yes	unknown	1	1
+sqlite	exprListAppendList.cold	0x110b40	exprListAppendList	0x110b10	yes	unknown	1	1
+sqlite	selectWindowRewriteEList.cold	0x110d6a	selectWindowRewriteEList	0x110d00	yes	unknown	1	1
+sqlite	sqlite3WindowExtraAggFuncDepth.cold	0x110dcc	sqlite3WindowExtraAggFuncDepth	0x110dc0	yes	unknown	1	1
+sqlite	agginfoPersistExprCb.cold	0x110e1c	agginfoPersistExprCb	0x110df0	yes	unknown	1	1
+sqlite	selectWindowRewriteExprCb.cold	0x110f20	selectWindowRewriteExprCb	0x110ef0	yes	unknown	1	1
+sqlite	sqlite3LogEstAdd.cold	0x111157	sqlite3LogEstAdd	0x111140	yes	unknown	1	1
+sqlite	findConstInWhere.cold	0x11126e	findConstInWhere	0x1111b0	yes	unknown	1	1
+sqlite	propagateConstantExprRewrite.cold	0x11133f	propagateConstantExprRewrite	0x1112c0	yes	unknown	1	1
+sqlite	constInsert.cold	0x1115f0	constInsert	0x111530	yes	unknown	1	1
+sqlite	heightOfSelect.cold	0x1116e0	heightOfSelect	0x1116d0	yes	unknown	1	1
+sqlite	sqlite3WhereSplit.cold	0x111904	sqlite3WhereSplit	0x1118a0	yes	unknown	1	1
+sqlite	sqlite3WhereAddLimit.cold	0x111960	sqlite3WhereAddLimit	0x111940	yes	unknown	1	1
+sqlite	wherePathSolver.cold	0x112170	wherePathSolver	0x111a70	yes	unknown	1	1
+sqlite	whereInterstageHeuristic.cold	0x112a05	whereInterstageHeuristic	0x1129d0	yes	unknown	1	1
+sqlite	whereInfoFree.cold	0x112af9	whereInfoFree	0x112a70	yes	unknown	1	1
+sqlite	whereClauseInsert.cold	0x112c3b	whereClauseInsert	0x112ba0	yes	unknown	1	1
+sqlite	exprAnalyze.cold	0x1132bc	exprAnalyze	0x112d70	yes	unknown	1	1
+sqlite	sqlite3WhereExprUsage.cold	0x11476e	sqlite3WhereExprUsage	0x114760	yes	unknown	1	1
+sqlite	sqlite3WhereExprListUsage.cold	0x1147de	sqlite3WhereExprListUsage	0x1147d0	yes	unknown	1	1
+sqlite	sqlite3WhereExprUsageFull.cold	0x114960	sqlite3WhereExprUsageFull	0x1148a0	yes	unknown	1	1
+sqlite	sqlite3WhereFindTerm.cold	0x114ce7	sqlite3WhereFindTerm	0x114c30	yes	unknown	1	1
+sqlite	whereScanNext.cold	0x114faa	whereScanNext	0x114d80	yes	unknown	1	1
+sqlite	sqlite3IndexAffinityOk.cold	0x115216	sqlite3IndexAffinityOk	0x1151f0	yes	unknown	1	1
+sqlite	whereLoopAddVirtual.cold	0x11534c	whereLoopAddVirtual	0x115290	yes	unknown	1	1
+sqlite	whereLoopAddBtree.cold	0x115e71	whereLoopAddBtree	0x115630	yes	unknown	1	1
+sqlite	whereLoopClear.cold	0x11640a	whereLoopClear	0x1163c0	yes	unknown	1	1
+sqlite	allocateIndexInfo.cold	0x1164e0	allocateIndexInfo	0x116490	yes	unknown	1	1
+sqlite	whereLoopResize.cold	0x116fa3	whereLoopResize	0x116f90	yes	unknown	1	1
+sqlite	whereLoopInsert.cold	0x117338	whereLoopInsert	0x117030	yes	unknown	1	1
+sqlite	whereLoopFindLesser.cold	0x1176b4	whereLoopFindLesser	0x1176a0	yes	unknown	1	1
+sqlite	whereLoopDelete.cold	0x1177be	whereLoopDelete	0x117760	yes	unknown	1	1
+sqlite	estLog.cold	0x11785f	estLog	0x117850	yes	unknown	1	1
+sqlite	termCanDriveIndex.cold	0x1179b6	termCanDriveIndex	0x1178f0	yes	unknown	1	1
+sqlite	whereLoopOutputAdjust.cold	0x117c17	whereLoopOutputAdjust	0x117a60	yes	unknown	1	1
+sqlite	whereLoopAddBtreeIndex.cold	0x1183c2	whereLoopAddBtreeIndex	0x117cb0	yes	unknown	1	1
+sqlite	columnIsGoodIndexCandidate.cold	0x118d03	columnIsGoodIndexCandidate	0x118cc0	yes	unknown	1	1
+sqlite	exprIdxCover.cold	0x118d7c	exprIdxCover	0x118d30	yes	unknown	1	1
+sqlite	wherePathSatisfiesOrderBy.cold	0x119322	wherePathSatisfiesOrderBy	0x118d90	yes	unknown	1	1
+sqlite	wherePathMatchSubqueryOB.cold	0x119a97	wherePathMatchSubqueryOB	0x119a70	yes	unknown	1	1
+sqlite	computeIndexAffStr.cold	0x119cc0	computeIndexAffStr	0x119c90	yes	unknown	1	1
+sqlite	codeExprOrVector.cold	0x119e7f	codeExprOrVector	0x119e40	yes	unknown	1	1
+sqlite	disableTerm.cold	0x119f62	disableTerm	0x119f20	yes	unknown	1	1
+sqlite	codeAllEqualityTerms.cold	0x11a17d	codeAllEqualityTerms	0x11a0b0	yes	unknown	1	1
+sqlite	updateRangeAffinityStr.cold	0x11a92b	updateRangeAffinityStr	0x11a890	yes	unknown	0	0
+sqlite	codeApplyAffinity.cold	0x11aa5f	codeApplyAffinity	0x11aa50	yes	unknown	1	1
+sqlite	sqlite3WhereClauseClear.cold	0x11ab5b	sqlite3WhereClauseClear	0x11aac0	yes	unknown	1	1
+sqlite	windowAggFinal.cold	0x11ac40	windowAggFinal	0x11ac20	yes	unknown	1	1
+sqlite	windowReturnOneRow.cold	0x11b03b	windowReturnOneRow	0x11b010	yes	unknown	1	1
+sqlite	windowIfNewPeer.cold	0x11b4ed	windowIfNewPeer	0x11b4c0	yes	unknown	1	1
+sqlite	windowCodeOp.cold	0x11b873	windowCodeOp	0x11b820	yes	unknown	1	1
+sqlite	windowReadPeerValues.cold	0x11bf32	windowReadPeerValues	0x11bf10	yes	unknown	1	1
+sqlite	windowAggStep.cold	0x11c0b0	windowAggStep	0x11c070	yes	unknown	1	1
+sqlite	pushOntoSorter.cold	0x11c8bc	pushOntoSorter	0x11c860	yes	unknown	1	1
+sqlite	analyzeAggregate.cold	0x11d057	analyzeAggregate	0x11cf80	yes	unknown	0	0
+sqlite	findOrCreateAggInfoColumn.cold	0x11d3c0	findOrCreateAggInfoColumn	0x11d340	yes	unknown	1	1
+sqlite	sqlite3ExprListAppendNew.cold	0x11d53d	sqlite3ExprListAppendNew	0x11d500	yes	unknown	1	1
+sqlite	sqlite3ExprListAppendGrow.cold	0x11d5b1	sqlite3ExprListAppendGrow	0x11d560	yes	unknown	1	1
+sqlite	sqlite3TriggersExist.cold	0x11d5f0	sqlite3TriggersExist	0x11d5e0	yes	unknown	1	1
+sqlite	sqlite3FkRequired.cold	0x11d650	sqlite3FkRequired	0x11d620	yes	unknown	1	1
+sqlite	sqlite3IsReadOnly.cold	0x11d947	sqlite3IsReadOnly	0x11d8e0	yes	unknown	1	1
+sqlite	sqlite3OpenTableAndIndices.cold	0x11dbc6	sqlite3OpenTableAndIndices	0x11d9e0	yes	unknown	1	1
+sqlite	sqlite3GenerateRowDelete.cold	0x11dec0	sqlite3GenerateRowDelete	0x11de40	yes	unknown	1	1
+sqlite	sqlite3TriggerColmask.cold	0x11e46a	sqlite3TriggerColmask	0x11e440	yes	unknown	1	1
+sqlite	sqlite3GenerateRowIndexDelete.cold	0x11e58b	sqlite3GenerateRowIndexDelete	0x11e550	yes	unknown	1	1
+sqlite	indexColumnIsBeingUpdated.cold	0x11e96a	indexColumnIsBeingUpdated	0x11e950	yes	unknown	1	1
+sqlite	sqlite3GenerateConstraintChecks.cold	0x11edc0	sqlite3GenerateConstraintChecks	0x11e990	yes	unknown	1	1
+sqlite	sqlite3CompleteInsertion.cold	0x121030	sqlite3CompleteInsertion	0x120f30	yes	unknown	1	1
+sqlite	sqlite3RowidConstraint.cold	0x1213b8	sqlite3RowidConstraint	0x121390	yes	unknown	1	1
+sqlite	autoIncBegin.cold	0x1214bd	autoIncBegin	0x1214b0	yes	unknown	1	1
+sqlite	setPragmaResultColumnNames.cold	0x1215dd	setPragmaResultColumnNames	0x1215a0	yes	unknown	1	1
+sqlite	integrityCheckResultRow.cold	0x1219eb	integrityCheckResultRow	0x121920	yes	unknown	1	1
+sqlite	sqlite3SchemaGet.cold	0x121a62	sqlite3SchemaGet	0x121a50	yes	unknown	1	1
+sqlite	sqlite3ParseUri.cold	0x121b40	sqlite3ParseUri	0x121af0	yes	unknown	1	1
+sqlite	analyzeOneTable.cold	0x12225e	analyzeOneTable	0x122220	yes	unknown	1	1
+sqlite	callStatGet.cold	0x12360e	callStatGet	0x1235e0	yes	unknown	1	1
+sqlite	statInit.cold	0x1236cd	statInit	0x1236a0	yes	unknown	1	1
+sqlite	statAccumDestructor.cold	0x123972	statAccumDestructor	0x123960	yes	unknown	1	1
+sqlite	statPush.cold	0x123a30	statPush	0x9c2a0	yes	1	1	1
+sqlite	statGet.cold	0x123b79	statGet	0x123b50	yes	unknown	1	1
+sqlite	addArgumentToVtab.cold	0x123dfe	addArgumentToVtab	0x123de0	yes	unknown	1	1
+sqlite	sqlite3WindowOffsetExpr.cold	0x123f1d	sqlite3WindowOffsetExpr	0x123ee0	yes	unknown	1	1
+sqlite	printfFunc.cold	0x123fa5	printfFunc	0x9c350	yes	1	1	1
+sqlite	sumStep.cold	0x12408c	sumStep	0x9c630	yes	1	1	1
+sqlite	sumFinalize.cold	0x1242c1	sumFinalize	0x124270	yes	unknown	1	1
+sqlite	avgFinalize.cold	0x124348	avgFinalize	0x124330	yes	unknown	1	1
+sqlite	countStep.cold	0x1243fe	countStep	0x9c710	yes	1	1	1
+sqlite	countFinalize.cold	0x124458	countFinalize	0x124420	yes	unknown	1	1
+sqlite	sqlite3InsertBuiltinFuncs.cold	0x124561	sqlite3InsertBuiltinFuncs	0x124480	yes	unknown	1	1
+sqlite	dense_rankValueFunc.cold	0x124617	dense_rankValueFunc	0x1245c0	yes	unknown	1	1
+sqlite	jsonExtractFunc.cold	0x1247ae	jsonExtractFunc	0x124620	yes	unknown	1	1
+sqlite	jsonObjectFunc.cold	0x124d3a	jsonObjectFunc	0x124bb0	yes	unknown	1	1
+sqlite	jsonParseFuncArg.cold	0x12511f	jsonParseFuncArg	0x124e60	yes	unknown	1	1
+sqlite	jsonLookupStep.cold	0x1255b0	jsonLookupStep	0x1253f0	yes	unknown	1	1
+sqlite	jsonParseFree.cold	0x125c64	jsonParseFree	0x125b70	yes	unknown	1	1
+sqlite	jsonConvertTextToBlob.cold	0x125da7	jsonConvertTextToBlob	0x125d40	yes	unknown	1	1
+sqlite	jsonCacheInsert.cold	0x125e91	jsonCacheInsert	0x125e30	yes	unknown	1	1
+sqlite	jsonbPayloadSize.cold	0x126089	jsonbPayloadSize	0x126020	yes	unknown	1	1
+sqlite	jsonTranslateTextToBlob.cold	0x1264a6	jsonTranslateTextToBlob	0x1261c0	yes	unknown	0	0
+sqlite	jsonBlobAppendNode.cold	0x12786d	jsonBlobAppendNode	0x127810	yes	unknown	1	1
+sqlite	jsonBlobChangePayloadSize.cold	0x12799a	jsonBlobChangePayloadSize	0x1278f0	yes	unknown	1	1
+sqlite	jsonBlobExpandAndAppendNode.cold	0x127b31	jsonBlobExpandAndAppendNode	0x127ac0	yes	unknown	1	1
+sqlite	jsonReturnString.cold	0x127bbf	jsonReturnString	0x127b40	yes	unknown	1	1
+sqlite	jsonAppendRaw.cold	0x127ce1	jsonAppendRaw	0x127cd0	yes	unknown	1	1
+sqlite	jsonAppendString.cold	0x127e2e	jsonAppendString	0x127d20	yes	unknown	1	1
+sqlite	jsonAppendSeparator.cold	0x127f82	jsonAppendSeparator	0x127f70	yes	unknown	1	1
+sqlite	jsonAppendSqlValue.cold	0x128052	jsonAppendSqlValue	0x127fc0	yes	unknown	1	1
+sqlite	jsonReturnFromBlob.cold	0x128280	jsonReturnFromBlob	0x128220	yes	unknown	1	1
+sqlite	sqlite3MemMalloc.cold	0x128993	sqlite3MemMalloc	0x128970	yes	1	1	1
+sqlite	sqlite3MemRealloc.cold	0x1289f6	sqlite3MemRealloc	0x1289c0	yes	unknown	1	1
+sqlite	pcache1Create.cold	0x128a79	pcache1Create	0x128a40	yes	unknown	1	1
+sqlite	pcache1Cachesize.cold	0x128ba7	pcache1Cachesize	0x128b50	yes	unknown	1	1
+sqlite	pcache1Unpin.cold	0x128bb4	pcache1Unpin	0x9c7c0	yes	1	1	1
+sqlite	pcache1Rekey.cold	0x128c29	pcache1Rekey	0x128bd0	yes	unknown	1	1
+sqlite	pcache1Destroy.cold	0x128c79	pcache1Destroy	0x128c60	yes	unknown	1	1
+sqlite	pcache1ResizeHash.cold	0x128eef	pcache1ResizeHash	0x128e20	yes	unknown	1	1
+sqlite	pcache1EnforceMaxPage.cold	0x128fde	pcache1EnforceMaxPage	0x128fb0	yes	unknown	1	1
+sqlite	pcache1RemoveFromHash.cold	0x1290d2	pcache1RemoveFromHash	0x1290b0	yes	unknown	1	1
+sqlite	pcache1FetchStage2.cold	0x1293d8	pcache1FetchStage2	0x129130	yes	1	1	1
+sqlite	pcache1TruncateUnsafe.cold	0x129671	pcache1TruncateUnsafe	0x1295a0	yes	1	1	1
+sqlite	disconnectAllVtab.cold	0x1296f0	disconnectAllVtab	0x1296d0	yes	unknown	1	1
+sqlite	functionDestroy.cold	0x1297f5	functionDestroy	0x1297e0	yes	unknown	1	1
+sqlite	sqlite3AutoLoadExtensions.cold	0x129910	sqlite3AutoLoadExtensions	0x1298f0	yes	unknown	1	1
+sqlite	fts5FilterMethod.cold	0x129ae0	fts5FilterMethod	0x129a80	yes	unknown	1	1
+sqlite	fts5NextMethod.cold	0x12a111	fts5NextMethod	0x9c800	yes	1	1	1
+sqlite	fts5UpdateMethod.cold	0x12a269	fts5UpdateMethod	0x12a230	yes	unknown	1	1
+sqlite	fts5ShadowName.cold	0x12a755	fts5ShadowName	0x12a6f0	yes	unknown	1	1
+sqlite	fts5CreateAux.cold	0x12a853	fts5CreateAux	0x12a820	yes	unknown	1	1
+sqlite	fts5CreateTokenizer.cold	0x12a9e2	fts5CreateTokenizer	0x12a9a0	yes	unknown	1	1
+sqlite	sqlite3Fts5MallocZero.cold	0x12aab3	sqlite3Fts5MallocZero	0x12aaa0	yes	unknown	1	1
+sqlite	sqlite3Fts5ConfigParse.cold	0x12ab3e	sqlite3Fts5ConfigParse	0x12ab00	yes	unknown	1	1
+sqlite	sqlite3Fts5StorageOpen.cold	0x12b070	sqlite3Fts5StorageOpen	0x12b030	yes	unknown	1	1
+sqlite	sqlite3Fts5ConfigLoad.cold	0x12b3a1	sqlite3Fts5ConfigLoad	0x12b310	yes	unknown	1	1
+sqlite	sqlite3Fts5Strndup.cold	0x12b666	sqlite3Fts5Strndup	0x12b650	yes	unknown	1	1
+sqlite	fts5ConfigGobbleWord.cold	0x12b75b	fts5ConfigGobbleWord	0x12b6d0	yes	unknown	1	1
+sqlite	fts5ConfigParseSpecial.cold	0x12b930	fts5ConfigParseSpecial	0x12b870	yes	unknown	1	1
+sqlite	fts5ConfigParseColumn.cold	0x12d29c	fts5ConfigParseColumn	0x12d280	yes	unknown	1	1
+sqlite	sqlite3Fts5Mprintf.cold	0x12d3ac	sqlite3Fts5Mprintf	0x12d390	yes	unknown	1	1
+sqlite	fts5ConfigMakeExprlist.cold	0x12d510	fts5ConfigMakeExprlist	0x12d4c0	yes	unknown	1	1
+sqlite	sqlite3Fts5Dequote.cold	0x12d660	sqlite3Fts5Dequote	0x12d640	yes	unknown	1	1
+sqlite	sqlite3Fts5BufferAppendPrintf.cold	0x12d6ee	sqlite3Fts5BufferAppendPrintf	0x12d6d0	yes	unknown	1	1
+sqlite	sqlite3Fts5BufferAppendBlob.cold	0x12d88f	sqlite3Fts5BufferAppendBlob	0x9c8b0	yes	1	1	1
+sqlite	fts5LocateTokenizer.cold	0x12d97e	fts5LocateTokenizer	0x12d970	yes	unknown	1	1
+sqlite	sqlite3Fts5CreateTable.cold	0x12da4b	sqlite3Fts5CreateTable	0x12d9e0	yes	unknown	1	1
+sqlite	sqlite3Fts5IndexReinit.cold	0x12da9d	sqlite3Fts5IndexReinit	0x12da80	yes	unknown	1	1
+sqlite	fts5ExecPrintf.cold	0x12db62	fts5ExecPrintf	0x12db30	yes	unknown	1	1
+sqlite	fts5StructureWrite.cold	0x12dc8f	fts5StructureWrite	0x12dc80	yes	unknown	1	1
+sqlite	fts5StructureRelease.cold	0x12e15f	fts5StructureRelease	0x12e130	yes	unknown	1	1
+sqlite	sqlite3Fts5HashClear.cold	0x12e3cf	sqlite3Fts5HashClear	0x12e330	yes	unknown	1	1
+sqlite	fts5IndexPrepareStmt.cold	0x12e4b9	fts5IndexPrepareStmt	0x12e4a0	yes	unknown	1	1
+sqlite	sqlite3Fts5BufferAppendVarint.cold	0x12e50c	sqlite3Fts5BufferAppendVarint	0x9d000	yes	1	1	1
+sqlite	sqlite3Fts5BufferFree.cold	0x12e575	sqlite3Fts5BufferFree	0x12e560	yes	unknown	1	1
+sqlite	fts5PutVarint64.cold	0x12e6fd	fts5PutVarint64	0x12e600	yes	1	1	1
+sqlite	sqlite3Fts5StorageConfigValue.cold	0x12e79e	sqlite3Fts5StorageConfigValue	0x12e770	yes	unknown	1	1
+sqlite	fts5StorageGetStmt.cold	0x12e955	fts5StorageGetStmt	0x12e920	yes	unknown	1	1
+sqlite	fts5NewTransaction.cold	0x12eca2	fts5NewTransaction	0x12ec90	yes	unknown	1	1
+sqlite	sqlite3Fts5ExprFree.cold	0x12ed9e	sqlite3Fts5ExprFree	0x12ed90	yes	unknown	1	1
+sqlite	sqlite3Fts5ParseNodeFree.cold	0x12edde	sqlite3Fts5ParseNodeFree	0x12edd0	yes	unknown	1	1
+sqlite	fts5ExprPhraseFree.cold	0x12ee9e	fts5ExprPhraseFree	0x12ee90	yes	unknown	1	1
+sqlite	fts5IterClose.cold	0x12ef60	fts5IterClose	0x12ef50	yes	unknown	1	1
+sqlite	fts5TokendataIterDelete.cold	0x12f020	fts5TokendataIterDelete	0x12f010	yes	unknown	1	1
+sqlite	fts5MultiIterFree.cold	0x12f160	fts5MultiIterFree	0x12f080	yes	unknown	1	1
+sqlite	fts5DataRelease.cold	0x12f53c	fts5DataRelease	0x12f530	yes	unknown	1	1
+sqlite	fts5DlidxIterFree.cold	0x12f639	fts5DlidxIterFree	0x12f5b0	yes	unknown	1	1
+sqlite	sqlite3Fts5ExprNew.cold	0x12f800	sqlite3Fts5ExprNew	0x12f790	yes	unknown	0	0
+sqlite	fts5GetRowidLimit.cold	0x1300b2	fts5GetRowidLimit	0x1300a0	yes	unknown	1	1
+sqlite	sqlite3Fts5IsLocaleValue.cold	0x13011a	sqlite3Fts5IsLocaleValue	0x130100	yes	unknown	1	1
+sqlite	sqlite3Fts5ParseNode.cold	0x130196	sqlite3Fts5ParseNode	0x130170	yes	unknown	1	1
+sqlite	sqlite3Fts5ParseNearset.cold	0x1304cd	sqlite3Fts5ParseNearset	0x1304b0	yes	unknown	1	1
+sqlite	sqlite3Fts5ParseTerm.cold	0x130658	sqlite3Fts5ParseTerm	0x1305e0	yes	unknown	1	1
+sqlite	fts5ExprAssignXNext.cold	0x130890	fts5ExprAssignXNext	0x130880	yes	unknown	1	1
+sqlite	fts5ExprAddChildren.cold	0x130909	fts5ExprAddChildren	0x1308f0	yes	unknown	1	1
+sqlite	parseGrowPhraseArray.cold	0x1309cd	parseGrowPhraseArray	0x1309b0	yes	unknown	1	1
+sqlite	fts5ExprNodeNext_TERM.cold	0x130a13	fts5ExprNodeNext_TERM	0x9d5f0	yes	1	1	1
+sqlite	fts5ExprNodeNext_STRING.cold	0x130a2b	fts5ExprNodeNext_STRING	0x9d670	yes	1	1	1
+sqlite	fts5ExprNodeNext_AND.cold	0x130b3d	fts5ExprNodeNext_AND	0x9d710	yes	1	1	1
+sqlite	sqlite3Fts5IterNextFrom.cold	0x130b8e	sqlite3Fts5IterNextFrom	0x9d810	yes	1	1	1
+sqlite	sqlite3Fts5IterNext.cold	0x130d6d	sqlite3Fts5IterNext	0x9db70	yes	1	1	1
+sqlite	fts5DlidxIterNextR.cold	0x130ea3	fts5DlidxIterNextR	0x130e60	yes	1	1	1
+sqlite	fts5DlidxLvlNext.cold	0x130ffb	fts5DlidxLvlNext	0x130f20	yes	1	1	1
+sqlite	fts5DataRead.cold	0x131161	fts5DataRead	0x131070	yes	1	1	1
+sqlite	sqlite3Fts5GetVarint32.cold	0x13123b	sqlite3Fts5GetVarint32	0x131210	yes	unknown	1	1
+sqlite	sqlite3Fts5GetVarint.cold	0x131282	sqlite3Fts5GetVarint	0x9dd90	yes	1	1	1
+sqlite	fts5SegIterNextPage.cold	0x1314e1	fts5SegIterNextPage	0x131390	yes	unknown	1	1
+sqlite	fts5SegIterLoadNPos.cold	0x1315eb	fts5SegIterLoadNPos	0x131590	yes	unknown	1	1
+sqlite	fts5LeafRead.cold	0x131699	fts5LeafRead	0x131670	yes	unknown	1	1
+sqlite	sqlite3Fts5PoslistReaderInit.cold	0x131845	sqlite3Fts5PoslistReaderInit	0x1317d0	yes	unknown	1	1
+sqlite	sqlite3Fts5PoslistSafeAppend.cold	0x1319a0	sqlite3Fts5PoslistSafeAppend	0x131900	yes	unknown	1	1
+sqlite	sqlite3Fts5PoslistNext64.cold	0x1319ee	sqlite3Fts5PoslistNext64	0x9dde0	yes	unknown	1	1
+sqlite	fts5ExprNodeTest_STRING.cold	0x131ac0	fts5ExprNodeTest_STRING	0x9de70	yes	1	1	1
+sqlite	fts5ExprNodeTest_AND.cold	0x1322c0	fts5ExprNodeTest_AND	0x132290	yes	unknown	1	1
+sqlite	fts5ExprSetEof.cold	0x1323e7	fts5ExprSetEof	0x1323d0	yes	unknown	1	1
+sqlite	sqlite3Fts5Tokenize.cold	0x13248f	sqlite3Fts5Tokenize	0x132430	yes	unknown	1	1
+sqlite	fts5ParseTokenize.cold	0x132523	fts5ParseTokenize	0x132500	yes	1	1	1
+sqlite	fts5StructureRead.cold	0x1327b7	fts5StructureRead	0x132770	yes	unknown	1	1
+sqlite	fts5ExprNodeFirst.cold	0x1332dc	fts5ExprNodeFirst	0x1332b0	yes	unknown	1	1
+sqlite	sqlite3Fts5IndexQuery.cold	0x133610	sqlite3Fts5IndexQuery	0x1335b0	yes	unknown	1	1
+sqlite	fts5MultiIterNew.cold	0x133911	fts5MultiIterNew	0x1338e0	yes	unknown	1	1
+sqlite	fts5IndexFlush.cold	0x134480	fts5IndexFlush	0x9eaa0	yes	1	1	1
+sqlite	fts5SegIterSeekInit.cold	0x135460	fts5SegIterSeekInit	0x135040	yes	unknown	1	1
+sqlite	fts5MultiIterFinishSetup.cold	0x135994	fts5MultiIterFinishSetup	0x135970	yes	unknown	1	1
+sqlite	fts5WriteInit.cold	0x135c45	fts5WriteInit	0x135bf0	yes	unknown	1	1
+sqlite	sqlite3Fts5HashScanInit.cold	0x136526	sqlite3Fts5HashScanInit	0x135d40	yes	unknown	1	1
+sqlite	sqlite3Fts5HashScanEntry.cold	0x136702	sqlite3Fts5HashScanEntry	0x136670	yes	unknown	1	1
+sqlite	fts5WriteAppendTerm.cold	0x13698f	fts5WriteAppendTerm	0x1367d0	yes	1	1	1
+sqlite	fts5WriteDlidxAppend.cold	0x136b5e	fts5WriteDlidxAppend	0x136a20	yes	unknown	1	1
+sqlite	fts5WriteFinish.cold	0x136c7d	fts5WriteFinish	0x136c60	yes	unknown	1	1
+sqlite	fts5StructureAddLevel.cold	0x137080	fts5StructureAddLevel	0x137070	yes	unknown	1	1
+sqlite	fts5StructurePromote.cold	0x1372e0	fts5StructurePromote	0x1372d0	yes	unknown	1	1
+sqlite	fts5HashAddPoslistSize.cold	0x1375f3	fts5HashAddPoslistSize	0x137580	yes	unknown	1	1
+sqlite	fts5WriteFlushBtree.cold	0x137806	fts5WriteFlushBtree	0x1376a0	yes	unknown	1	1
+sqlite	fts5IndexMerge.cold	0x1378e0	fts5IndexMerge	0x137830	yes	unknown	1	1
+sqlite	fts5IndexMergeLevel.cold	0x137f40	fts5IndexMergeLevel	0x137ad0	yes	1	1	1
+sqlite	fts5DataDelete.cold	0x13840f	fts5DataDelete	0x138400	yes	unknown	1	1
+sqlite	fts5SegIterLoadTerm.cold	0x1385cf	fts5SegIterLoadTerm	0x1384a0	yes	unknown	1	1
+sqlite	fts5SegIterNext.cold	0x1386b7	fts5SegIterNext	0x9f110	yes	1	1	1
+sqlite	fts5LeafFirstTermOff.cold	0x138b04	fts5LeafFirstTermOff	0x138ae0	yes	unknown	1	1
+sqlite	fts5DlidxIterInit.cold	0x138c5e	fts5DlidxIterInit	0x138b50	yes	1	1	1
+sqlite	fts5SegIterInit.cold	0x138ccf	fts5SegIterInit	0x138cc0	yes	unknown	1	1
+sqlite	fts5SegiterPoslist.cold	0x138db2	fts5SegiterPoslist	0x9f440	yes	1	1	1
+sqlite	sqlite3Fts5IndexGetAverages.cold	0x139190	sqlite3Fts5IndexGetAverages	0x139130	yes	unknown	1	1
+sqlite	fts5SpecialInsert.cold	0x139236	fts5SpecialInsert	0x139210	yes	unknown	1	1
+sqlite	sqlite3Fts5StorageRebuild.cold	0x139819	sqlite3Fts5StorageRebuild	0x1394a0	yes	1	1	1
+sqlite	sqlite3Fts5FlushToDisk.cold	0x139b84	sqlite3Fts5FlushToDisk	0x139b70	yes	unknown	1	1
+sqlite	sqlite3Fts5IndexBeginWrite.cold	0x139c9e	sqlite3Fts5IndexBeginWrite	0x139c50	yes	unknown	1	1
+sqlite	fts5StorageInsertCallback.cold	0x139cf3	fts5StorageInsertCallback	0x9f5e0	yes	1	1	1
+sqlite	fts5StorageInsertDocsize.cold	0x13a025	fts5StorageInsertDocsize	0x9fb10	yes	1	1	1
+sqlite	fts5StorageSaveTotals.cold	0x13a589	fts5StorageSaveTotals	0x13a540	yes	unknown	1	1
+sqlite	sqlite3Fts5IndexIntegrityCheck.cold	0x13a620	sqlite3Fts5IndexIntegrityCheck	0x9fe80	yes	1	1	1
+sqlite	sqlite3Fts5IndexEntryCksum.cold	0x13b409	sqlite3Fts5IndexEntryCksum	0xa0b50	yes	unknown	1	1
+sqlite	fts5UnicodeTokenize.cold	0x13b41b	fts5UnicodeTokenize	0xa0c00	yes	1	1	1
+sqlite	unicodeSetCategories.cold	0x13b690	unicodeSetCategories	0x13b680	yes	unknown	1	1
+sqlite	sqlite3Fts5UnicodeAscii.cold	0x13bafd	sqlite3Fts5UnicodeAscii	0x13ba90	yes	unknown	1	1
+sqlite	verify_uninitialized.cold	0x13bb3b	verify_uninitialized	0x13bb20	yes	unknown	1	1
+sqlite	cmdline_option_value.cold	0x13bb6d	cmdline_option_value	0x13bb60	yes	unknown	1	1
+sqlite	open_db.cold	0x13bbf4	open_db	0x13bbb0	yes	unknown	1	1
+sqlite	do_meta_command.cold	0x13c1d0	do_meta_command	0x13c180	yes	unknown	1	1
+sqlite	shell_exec.cold	0x145dd6	shell_exec	0x145bd0	yes	1	1	1
+sqlite	echo_group_input.cold	0x1460ee	echo_group_input	0x1460e0	yes	unknown	1	1
+sqlite	find_home_dir.cold	0x146138	find_home_dir	0x146120	yes	unknown	1	1
+sqlite	process_input.cold	0x146360	process_input	0x1461e0	yes	unknown	1	1
+sqlite	set_table_name.cold	0x146920	set_table_name	0x146900	yes	unknown	1	1
+sqlite	clearTempFile.cold	0x146a01	clearTempFile	0x1469f0	yes	unknown	1	1
+sqlite	booleanValue.cold	0x146a60	booleanValue	0x146a40	yes	unknown	1	1
+sqlite	bind_prepared_stmt.cold	0x146bac	bind_prepared_stmt	0x146b70	yes	1	1	1
+sqlite	shell_callback.cold	0x14740e	shell_callback	0x146fe0	yes	unknown	0	0
+sqlite	escapeOutput.cold	0x148c74	escapeOutput	0x148ba0	yes	unknown	1	1
+sqlite	eqp_render.cold	0x148e50	eqp_render	0x148e30	yes	unknown	1	1
+sqlite	exec_prepared_stmt.cold	0x14911b	exec_prepared_stmt	0x148f50	yes	1	1	1
+sqlite	quickscan.cold	0x14940f	quickscan	0x149290	yes	unknown	0	0
+sqlite	runOneSqlLine.cold	0x1495fc	runOneSqlLine	0x149540	yes	unknown	1	1
+sqlite	local_getline.cold	0x149ad2	local_getline	0x149a20	yes	unknown	1	1

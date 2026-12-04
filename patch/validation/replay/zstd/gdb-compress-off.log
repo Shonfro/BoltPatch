@@ -1,0 +1,11 @@
+
+Program stopped.
+0x00007af48e8a7540 in _start () from /lib64/ld-linux-x86-64.so.2
+Temporary breakpoint 1 at 0x5ece2b2035da
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+[New Thread 0x7af48e5ff6c0 (LWP 3034258)]
+[New Thread 0x7af48dcf66c0 (LWP 3034259)]
+
+Thread 1 "off.elf" hit Temporary breakpoint 1, 0x00005ece2b2035da in ZSTD_adjustCParams_internal.cold ()
+RESULT {"value": null, "register": 9282866, "display": "No symbol \"srcSize\" in current context."}

@@ -1,0 +1,920 @@
+--- a/bolt/include/bolt/Core/BinaryBasicBlock.h
++++ b/bolt/include/bolt/Core/BinaryBasicBlock.h
+@@ -99,6 +99,7 @@
+   /// control transfer in the output binary back to the original binary.
+   using LocSymsTy = std::vector<std::pair<uint32_t, const MCSymbol *>>;
+   std::unique_ptr<LocSymsTy> LocSyms;
++  std::unique_ptr<LocSymsTy> DWARFLocSyms;
+ 
+   /// Alignment requirements for the block.
+   uint32_t Alignment{1};
+@@ -821,6 +822,18 @@
+   uint64_t getOutputStartAddress() const { return OutputAddressRange.first; }
+   uint64_t getOutputEndAddress() const { return OutputAddressRange.second; }
+ 
++  void addDWARFLocSym(uint32_t Offset, const MCSymbol *Symbol) {
++    if (!DWARFLocSyms)
++      DWARFLocSyms = std::make_unique<LocSymsTy>();
++    DWARFLocSyms->emplace_back(Offset, Symbol);
++  }
++
++  ArrayRef<std::pair<uint32_t, const MCSymbol *>> getDWARFLocSyms() const {
++    if (DWARFLocSyms)
++      return *DWARFLocSyms;
++    return {};
++  }
++
+   bool hasLocSyms() const { return LocSyms != nullptr; }
+ 
+   /// Return mapping of input offsets to symbols in the output.
+--- a/bolt/include/bolt/Core/BinaryFunction.h
++++ b/bolt/include/bolt/Core/BinaryFunction.h
+@@ -2609,7 +2609,8 @@
+   /// Translate a contiguous range of addresses in the input binary into a set
+   /// of ranges in the output binary.
+   DebugAddressRangesVector
+-  translateInputToOutputRange(DebugAddressRange InRange) const;
++  translateInputToOutputRange(DebugAddressRange InRange,
++                              bool UsePreciseInstructionMap = false) const;
+ 
+   /// Return true if the function is an AArch64 linker inserted veneer
+   bool isAArch64Veneer() const;
+--- a/bolt/lib/Core/AddressMap.cpp
++++ b/bolt/lib/Core/AddressMap.cpp
+@@ -51,11 +51,14 @@
+       Streamer.switchSection(BC.getDataSection(LabelSectionName));
+       emitLabel(Streamer, BB.getLabel());
+ 
+-      if (!BB.hasLocSyms())
++      if (!BB.hasLocSyms() && BB.getDWARFLocSyms().empty())
+         continue;
+ 
+       Streamer.switchSection(BC.getDataSection(AddressSectionName));
+-      for (auto [Offset, Symbol] : BB.getLocSyms())
++      if (BB.hasLocSyms())
++        for (auto [Offset, Symbol] : BB.getLocSyms())
++          emitAddress(Streamer, BFAddress + Offset, Symbol);
++      for (auto [Offset, Symbol] : BB.getDWARFLocSyms())
+         emitAddress(Streamer, BFAddress + Offset, Symbol);
+     }
+   }
+--- a/bolt/lib/Core/BinaryEmitter.cpp
++++ b/bolt/lib/Core/BinaryEmitter.cpp
+@@ -32,6 +32,8 @@
+ 
+ namespace opts {
+ 
++extern cl::opt<bool> EnableFragmentAwareDWARFRecovery;
++
+ extern cl::opt<JumpTableSupportLevel> JumpTables;
+ 
+ static cl::list<std::string>
+@@ -489,6 +491,21 @@
+           BB->getLocSyms().emplace_back(Offset, InstrLabel);
+         }
+ 
++        if (opts::EnableFragmentAwareDWARFRecovery && opts::UpdateDebugSections &&
++            !BF.getDWARFUnits().empty() &&
++            !(BF.requiresAddressTranslation() && BC.MIB->getOffset(Instr))) {
++          auto Offset = BC.MIB->getOffset(Instr);
++          if (!Offset)
++            if (auto Extra = BC.MIB->tryGetAnnotationAs<uint32_t>(
++                    Instr, "DWARFLocationOffset"))
++              Offset = *Extra;
++          if (Offset) {
++            if (!InstrLabel)
++              InstrLabel = BC.Ctx->createTempSymbol();
++            BB->addDWARFLocSym(*Offset, InstrLabel);
++          }
++        }
++
+         if (InstrLabel)
+           Streamer.emitLabel(InstrLabel);
+       }
+--- a/bolt/lib/Core/BinaryFunction.cpp
++++ b/bolt/lib/Core/BinaryFunction.cpp
+@@ -56,6 +56,8 @@
+ 
+ namespace opts {
+ 
++extern cl::opt<bool> EnableFragmentAwareDWARFRecovery;
++
+ extern cl::OptionCategory BoltCategory;
+ extern cl::OptionCategory BoltOptCategory;
+ 
+@@ -1553,6 +1555,10 @@
+     // Record offset of the instruction for profile matching.
+     if (BC.keepOffsetForInstruction(Instruction))
+       MIB->setOffset(Instruction, static_cast<uint32_t>(Offset));
++    else if (opts::EnableFragmentAwareDWARFRecovery && opts::UpdateDebugSections &&
++             !getDWARFUnits().empty())
++      MIB->addAnnotation(Instruction, "DWARFLocationOffset",
++                         static_cast<uint32_t>(Offset));
+ 
+     if (BC.isX86() && BC.MIB->isNoop(Instruction)) {
+       // NOTE: disassembly loses the correct size information for noops on x86.
+@@ -4640,14 +4646,28 @@
+                                 FF.getAddress() + FF.getImageSize());
+   }
+ 
+-  if (isSimple())
++  if (!opts::EnableFragmentAwareDWARFRecovery || isIgnored() ||
++      !isEmitted()) {
++    if (isSimple())
++      return OutputRanges;
++  
++    for (BinaryFunction *Frag : Fragments) {
++      assert(!Frag->isSimple() &&
++             "fragment of non-simple function should also be non-simple");
++      OutputRanges.emplace_back(Frag->getOutputAddress(),
++                                Frag->getOutputAddress() + Frag->getOutputSize());
++    }
+     return OutputRanges;
++  }
+ 
+-  for (BinaryFunction *Frag : Fragments) {
+-    assert(!Frag->isSimple() &&
+-           "fragment of non-simple function should also be non-simple");
+-    OutputRanges.emplace_back(Frag->getOutputAddress(),
+-                              Frag->getOutputAddress() + Frag->getOutputSize());
++  for (const BinaryFunction *Frag : Fragments) {
++    const uint64_t Begin = Frag->getOutputAddress();
++    const uint64_t End = Begin + Frag->getOutputSize();
++    if (Begin && Begin < End &&
++        llvm::none_of(OutputRanges, [&](const DebugAddressRange &Range) {
++          return Range.LowPC == Begin && Range.HighPC == End;
++        }))
++      OutputRanges.emplace_back(Begin, End);
+   }
+ 
+   return OutputRanges;
+@@ -4688,7 +4708,8 @@
+ }
+ 
+ DebugAddressRangesVector
+-BinaryFunction::translateInputToOutputRange(DebugAddressRange InRange) const {
++BinaryFunction::translateInputToOutputRange(
++    DebugAddressRange InRange, bool UsePreciseInstructionMap) const {
+   DebugAddressRangesVector OutRanges;
+ 
+   // The function was removed from the output. Return an empty range.
+@@ -4740,6 +4761,10 @@
+     // to /p Offset. The output address should fall within the same basic
+     // block boundaries.
+     auto translateBlockOffset = [&](const uint64_t Offset) {
++      if (UsePreciseInstructionMap && BC.hasIOAddressMap())
++        if (auto Address = BC.getIOAddressMap().lookup(
++                getAddress() + BB.getOffset() + Offset))
++          return *Address;
+       const uint64_t OutAddress = BB.getOutputAddressRange().first + Offset;
+       return std::min(OutAddress, BB.getOutputAddressRange().second);
+     };
+--- a/bolt/lib/Rewrite/DWARFRewriter.cpp
++++ b/bolt/lib/Rewrite/DWARFRewriter.cpp
+@@ -32,6 +32,7 @@
+ #include "llvm/DebugInfo/DWARF/LowLevel/DWARFExpression.h"
+ #include "llvm/MC/MCAsmBackend.h"
+ #include "llvm/MC/MCAssembler.h"
++#include "llvm/MC/MCDisassembler/MCDisassembler.h"
+ #include "llvm/MC/MCObjectWriter.h"
+ #include "llvm/MC/MCStreamer.h"
+ #include "llvm/MC/MCTargetOptionsCommandFlags.h"
+@@ -150,6 +151,245 @@
+   return MergedRanges;
+ }
+ 
++static llvm::cl::opt<bool> DebugLoclistFailClosed(
++    "debug-loclist-failclosed", llvm::cl::Hidden,
++    llvm::cl::desc("Trace owner and mapping decisions for DWARF location lists"));
++
++static bool isLiveLocationSection(const BinarySection *Section, uint64_t Low,
++                                  uint64_t High) {
++  return Section && Section->isText() &&
++         !Section->getOutputName().starts_with(".bolt.org.") &&
++         Low >= Section->getOutputAddress() && High > Low &&
++         High - Section->getOutputAddress() <= Section->getOutputSize();
++}
++
++static bool isSupportedLocationExpression(ArrayRef<uint8_t> Expr) {
++  const auto IsRegister = [](uint8_t Op) {
++    return Op >= dwarf::DW_OP_reg0 && Op <= dwarf::DW_OP_reg31;
++  };
++  if (Expr.size() == 4 && Expr[0] == dwarf::DW_OP_entry_value &&
++      Expr[1] == 1 && IsRegister(Expr[2]) &&
++      Expr[3] == dwarf::DW_OP_stack_value)
++    return true;
++  if (Expr.size() == 1)
++    return IsRegister(Expr[0]);
++  // Only simple register pieces with a one-byte nonzero size.
++  if (Expr.empty() || Expr.size() % 3 != 0)
++    return false;
++  for (size_t I = 0; I != Expr.size(); I += 3)
++    if (!IsRegister(Expr[I]) || Expr[I + 1] != dwarf::DW_OP_piece ||
++        Expr[I + 2] == 0 || Expr[I + 2] >= 128)
++      return false;
++  return true;
++}
++
++static bool verifyLocationMapping(const BinaryContext &BC,
++                                  const BinaryFunction &Owner,
++                                  const DebugLocationEntry &Entry,
++                                  const DebugAddressRangesVector &Ranges,
++                                  raw_ostream &Trace) {
++  if (!BC.hasIOAddressMap() || Ranges.empty())
++    return false;
++
++  // Extending verification to multiple output runs is limited to direct
++  // register locations. Other expressions can depend on addresses or DIE
++  // offsets and need their own relocation validation before copying.
++  if (Ranges.size() > 1 &&
++      (Entry.Expr.size() != 1 || Entry.Expr.front() < dwarf::DW_OP_reg0 ||
++       Entry.Expr.front() > dwarf::DW_OP_reg31))
++    return false;
++
++  // The translator emits ranges in input order, which need not be address
++  // order after splitting. Distinct output runs must not overlap.
++  DebugAddressRangesVector Sorted(Ranges);
++  llvm::sort(Sorted, [](const auto &A, const auto &B) {
++    return A.LowPC < B.LowPC;
++  });
++  uint64_t PreviousEnd = 0;
++  for (const auto &Range : Sorted) {
++    if (Range.LowPC < PreviousEnd || Range.LowPC >= Range.HighPC)
++      return false;
++    PreviousEnd = Range.HighPC;
++  }
++
++  const auto &Map = BC.getIOAddressMap();
++  auto Range = Ranges.begin();
++  uint64_t Expected = Range->LowPC;
++  for (uint64_t PC = Entry.LowPC; PC < Entry.HighPC;) {
++    const auto *BB =
++        Owner.getBasicBlockContainingOffset(PC - Owner.getAddress());
++    if (!BB)
++      return false;
++    const uint64_t InputStart = Owner.getAddress() + BB->getOffset();
++    const uint64_t InputEnd = Owner.getAddress() + BB->getEndOffset();
++    const auto Output = BB->getOutputAddressRange();
++    const uint64_t Start = Output.first, End = Output.second;
++    Trace << " bb-in=" << DebugAddressRange{InputStart, InputEnd}
++          << " bb-out=" << DebugAddressRange{Start, End};
++    if (PC < InputStart || PC >= InputEnd || !Start || Start >= End ||
++        Map.lookup(BB->getLabel()) != Start)
++      return false;
++
++    auto Section = Owner.getCodeSection(
++        Owner.isSimple() ? BB->getFragmentNum() : FragmentNum::main());
++    if (!Section || !isLiveLocationSection(&*Section, Start, End))
++      return false;
++
++    // Interior boundaries require a linked instruction label from this BB.
++    // The parsed global map can collapse duplicates, so check local labels too.
++    auto interior = [&](uint64_t Address) -> std::optional<uint64_t> {
++      unsigned Labels = 0;
++      if (BB->hasLocSyms())
++        for (const auto &[Offset, Symbol] : BB->getLocSyms())
++          Labels += Owner.getAddress() + Offset == Address;
++      for (const auto &[Offset, Symbol] : BB->getDWARFLocSyms())
++        Labels += Owner.getAddress() + Offset == Address;
++      auto Mapped = Map.lookup(Address);
++      if (Labels != 1 || !Mapped || *Mapped <= Start || *Mapped >= End)
++        return std::nullopt;
++      return Mapped;
++    };
++    const uint64_t Next = std::min(InputEnd, Entry.HighPC);
++    const std::optional<uint64_t> Low =
++        PC == InputStart ? std::optional<uint64_t>(Start) : interior(PC);
++    const std::optional<uint64_t> High =
++        Next == InputEnd ? std::optional<uint64_t>(End) : interior(Next);
++    if (!Low || !High || Range == Ranges.end() || *Low != Expected ||
++        *Low >= *High || *High > Range->HighPC)
++      return false;
++    Trace << " verified=" << DebugAddressRange{*Low, *High};
++    if (*High == Range->HighPC) {
++      ++Range;
++      if (Range != Ranges.end())
++        Expected = Range->LowPC;
++    } else {
++      Expected = *High;
++    }
++    PC = Next;
++  }
++  return Range == Ranges.end();
++}
++
++// Check the input and linked output bytes. MCInsts retained for DWARF
++// rewriting are not a reliable view of the emitted instructions.
++static bool scanEntryPrefix(const BinaryContext &BC, ArrayRef<uint8_t> Bytes,
++                            uint64_t Address, DebugAddressRange Prefix,
++                            MCRegister Reg, raw_ostream &Trace) {
++  BitVector Writes(BC.MRI->getNumRegs());
++  for (uint64_t Offset = 0; Offset < Bytes.size();) {
++    MCInst Inst;
++    uint64_t Size = 0;
++    const uint64_t PC = Address + Offset;
++    auto Reject = [&](StringRef Reason) {
++      Trace << " entry-prefix=" << Reason << " pc=" << format_hex(PC, 0);
++      return false;
++    };
++    if (BC.DisAsm->getInstruction(Inst, Size, Bytes.drop_front(Offset), PC,
++                                  nulls()) != MCDisassembler::Success ||
++        !Size || Size > Bytes.size() - Offset)
++      return Reject("DECODE_FAILED");
++    Offset += Size;
++
++    if (BC.MIB->isIndirectBranch(Inst))
++      return Reject("INDIRECT_BRANCH");
++    if (BC.MIB->isBranch(Inst)) {
++      uint64_t Target;
++      if (!BC.MIB->evaluateBranch(Inst, PC, Size, Target) ||
++          (Prefix.LowPC <= Target && Target < Prefix.HighPC))
++        return Reject("UNVERIFIED_BRANCH_TARGET");
++    }
++    if (PC < Prefix.LowPC || PC >= Prefix.HighPC)
++      continue;
++    if (Size > Prefix.HighPC - PC || BC.MIB->isCall(Inst) ||
++        (BC.MIB->isTerminator(Inst) && PC + Size != Prefix.HighPC))
++      return Reject("UNSAFE_PREFIX_BOUNDARY");
++    BC.MIB->getClobberedRegs(Inst, Writes);
++    if (Writes.test(Reg.id()))
++      return Reject("REGISTER_ALIAS_CLOBBER");
++  }
++  return true;
++}
++
++static std::optional<DebugLocationEntry> recoverEntryRegisterPrefix(
++    const BinaryContext &BC, const BinaryFunction &Owner,
++    const DebugLocationEntry &Entry, raw_ostream &Trace) {
++  if (!BC.isX86() || !BC.HasRelocations || !Owner.isSimple() ||
++      Owner.isFragment() || Owner.isMultiEntry() ||
++      Owner.hasIndirectTargetToSplitFragment() || Owner.hasUnknownControlFlow() ||
++      Owner.hasJumpTables() || Owner.isSplit() ||
++      Entry.LowPC != Owner.getAddress() || Entry.Expr.size() != 1 ||
++      Entry.Expr.front() < dwarf::DW_OP_reg0 ||
++      Entry.Expr.front() > dwarf::DW_OP_reg15)
++    return std::nullopt;
++
++  const BinaryBasicBlock *Head = Owner.getBasicBlockContainingOffset(0);
++  if (!Head || Head != &Owner.front() || Head->getOffset() ||
++      !Head->pred_empty() || Head->isLandingPad())
++    return std::nullopt;
++  const uint64_t End = Owner.getAddress() + Head->getEndOffset();
++  if (End <= Entry.LowPC || End >= Entry.HighPC)
++    return std::nullopt;
++  const BinaryBasicBlock *Tail =
++      Owner.getBasicBlockContainingOffset(End - Owner.getAddress());
++  if (!Tail || Tail->getOffset() != End - Owner.getAddress() ||
++      Tail->getEndOffset() != Entry.HighPC - Owner.getAddress() ||
++      Tail->getOutputAddressRange().first)
++    return std::nullopt;
++
++  const auto Reg =
++      BC.MRI->getLLVMRegNum(Entry.Expr.front() - dwarf::DW_OP_reg0, false);
++  if (!Reg)
++    return std::nullopt;
++  const auto [Start, Finish] = Head->getOutputAddressRange();
++  if (Start != Owner.getOutputAddress())
++    return std::nullopt;
++  const DebugAddressRange Out{Start, Finish};
++  DebugLocationEntry Prefix{Entry.LowPC, End, Entry.Expr};
++  if (!verifyLocationMapping(BC, Owner, Prefix, {Out}, Trace))
++    return std::nullopt;
++
++  // Reject reentry from anywhere in the known fragment family.
++  SmallVector<const BinaryFunction *, 4> Family{&Owner};
++  for (BinaryFunction *Child : Owner.getFragments()) {
++    if (Child->getParentFragments()->size() != 1 ||
++        !Child->getFragments().empty())
++      return std::nullopt;
++    Family.push_back(Child);
++  }
++
++  // Compilation units are rewritten on multiple threads. Serialize access
++  // to the context's decoder, which may carry target-specific state.
++  static std::mutex DecoderMutex;
++  std::lock_guard<std::mutex> Lock(DecoderMutex);
++  for (const BinaryFunction *BF : Family) {
++    if (!BF->isSimple() || !BF->isEmitted() || BF->hasUnknownControlFlow() ||
++        BF->hasJumpTables() || BF->isSplit())
++      return std::nullopt;
++    auto Input = BF->getData();
++    auto Section = BF->getCodeSection();
++    if (!Section)
++      return std::nullopt;
++    const uint64_t OutputAddress = BF->getOutputAddress();
++    const uint64_t SectionAddress = Section->getOutputAddress();
++    const StringRef Raw = Section->getOutputContents();
++    const ArrayRef<uint8_t> Contents(
++        reinterpret_cast<const uint8_t *>(Raw.data()), Raw.size());
++    if (!Input || Input->size() < BF->getSize() ||
++        OutputAddress < SectionAddress ||
++        OutputAddress - SectionAddress > Contents.size() ||
++        BF->getOutputSize() > Contents.size() - (OutputAddress - SectionAddress))
++      return std::nullopt;
++    if (!scanEntryPrefix(BC, Input->take_front(BF->getSize()), BF->getAddress(),
++                         {Prefix.LowPC, Prefix.HighPC}, *Reg, Trace) ||
++        !scanEntryPrefix(BC, Contents.slice(OutputAddress - SectionAddress,
++                                           BF->getOutputSize()),
++                         OutputAddress, Out, *Reg, Trace))
++      return std::nullopt;
++  }
++  Trace << " verified-entry-prefix=" << DebugAddressRange{Entry.LowPC, End};
++  return DebugLocationEntry{Start, Finish, Entry.Expr};
++}
++
+ /// Similar to translateInputToOutputRanges() but operates on location lists.
+ static DebugLocationsVector
+ translateInputToOutputLocationList(const BinaryFunction &BF,
+@@ -200,6 +440,337 @@
+   return MergedLL;
+ }
+ 
++struct LocationAnchor {
++  const BinaryFunction *Function = nullptr;
++  uint64_t SubprogramOffset = 0;
++  std::string LinkageName;
++  StringRef LinkageSource;
++  uint64_t LinkageUnitOffset = 0;
++  uint64_t LinkageDIEOffset = 0;
++  uint64_t SubprogramUnitOffset = 0;
++  DWARFAddressRangesVector Ranges;
++  StringRef Status = "NO_CONTEXT";
++  bool IsOutsideFragmentRecovery = false;
++};
++
++// Traverse the two identity edges independently. The concrete DIE remains
++// the sole owner of the input ranges, even when its name is inherited.
++static bool resolveLocationLinkageName(DWARFDie Concrete,
++                                       LocationAnchor &Result) {
++  struct IdentityFrame {
++    DWARFDie Die;
++    StringRef Source;
++    unsigned NextReference = 0;
++  };
++  constexpr dwarf::Attribute References[] = {dwarf::DW_AT_specification,
++                                              dwarf::DW_AT_abstract_origin};
++  constexpr StringRef Sources[] = {"specification", "abstract_origin"};
++  SmallVector<IdentityFrame, 4> Stack{{Concrete, "concrete"}};
++  SmallVector<DWARFDie, 4> Complete;
++  while (!Stack.empty()) {
++    IdentityFrame &Frame = Stack.back();
++    if (Frame.NextReference == 0) {
++      if (const auto Name = Frame.Die.find(dwarf::DW_AT_linkage_name)) {
++        const char *Text = dwarf::toString(Name, nullptr);
++        if (!Text || !*Text ||
++            (!Result.LinkageName.empty() && Result.LinkageName != Text))
++          return false;
++        if (Result.LinkageName.empty()) {
++          Result.LinkageName = Text;
++          Result.LinkageSource = Frame.Source;
++          Result.LinkageUnitOffset = Frame.Die.getDwarfUnit()->getOffset();
++          Result.LinkageDIEOffset = Frame.Die.getOffset();
++        }
++      }
++    }
++    if (Frame.NextReference == std::size(References)) {
++      Complete.push_back(Frame.Die);
++      Stack.pop_back();
++      continue;
++    }
++    const unsigned Edge = Frame.NextReference++;
++    const auto Reference = Frame.Die.find(References[Edge]);
++    if (!Reference)
++      continue;
++    DWARFDie Target = Frame.Die.getAttributeValueAsReferencedDie(*Reference);
++    if (!Target || Target.getTag() != dwarf::DW_TAG_subprogram)
++      return false;
++    const DWARFUnit *From = Frame.Die.getDwarfUnit();
++    const DWARFUnit *To = Target.getDwarfUnit();
++    if (!To || To->isTypeUnit() || &From->getContext() != &To->getContext() ||
++        From->isDWOUnit() != To->isDWOUnit() ||
++        (Reference->getAsRelativeReference() && From != To))
++      return false;
++    if (llvm::any_of(Stack, [&](const IdentityFrame &Active) {
++          return Active.Die == Target;
++        }))
++      return false;
++    if (!llvm::is_contained(Complete, Target))
++      Stack.push_back({Target, Frame.Die == Concrete ? Sources[Edge]
++                                                       : Frame.Source});
++  }
++  return true;
++}
++
++static LocationAnchor resolveLocationAnchor(const BinaryContext &BC,
++                                           DWARFDie Subprogram,
++                                           uint64_t MaxFunctionSize) {
++  LocationAnchor Result;
++  if (!Subprogram || Subprogram.getTag() != dwarf::DW_TAG_subprogram ||
++      !Subprogram.getDwarfUnit() || Subprogram.getDwarfUnit()->isTypeUnit())
++    return Result;
++  Result.SubprogramOffset = Subprogram.getOffset();
++  Result.SubprogramUnitOffset = Subprogram.getDwarfUnit()->getOffset();
++  auto Ranges = Subprogram.getAddressRanges();
++  if (!Ranges) {
++    consumeError(Ranges.takeError());
++    return Result;
++  }
++  Result.Ranges = std::move(*Ranges);
++  if (Result.Ranges.empty() || llvm::any_of(Result.Ranges, [](const auto &R) {
++        return R.LowPC >= R.HighPC;
++      }))
++    return Result;
++
++  Result.Status = "AMBIGUOUS_ANCHOR";
++  if (!resolveLocationLinkageName(Subprogram, Result))
++    return Result;
++
++  SmallVector<SmallVector<const BinaryFunction *, 2>, 2> Matches;
++  const BinaryFunction *Named = nullptr;
++  for (const auto &Range : Result.Ranges) {
++    auto &Covering = Matches.emplace_back();
++    const auto &Functions = BC.getBinaryFunctions();
++    // A function starting earlier than HighPC - MaxFunctionSize cannot
++    // contain HighPC - 1. Retain the full containment/uniqueness checks.
++    const uint64_t Earliest = Range.HighPC > MaxFunctionSize
++                                  ? Range.HighPC - MaxFunctionSize : 0;
++    const auto End = Functions.upper_bound(Range.LowPC);
++    for (auto It = Functions.lower_bound(std::min(Earliest, Range.LowPC));
++         It != End; ++It) {
++      const BinaryFunction &BF = It->second;
++      if (!BF.containsAddress(Range.LowPC) ||
++          !BF.containsAddress(Range.HighPC - 1))
++        continue;
++      Covering.push_back(&BF);
++      // Exact original start avoids accepting an alias on a folded survivor.
++      if (BF.getAddress() != Range.LowPC || !BF.hasName(Result.LinkageName))
++        continue;
++      if (BF.isFolded() || (Named && Named != &BF))
++        return Result;
++      Named = &BF;
++    }
++  }
++  if (Result.LinkageName.empty() && BC.HasRelocations) {
++    // Exact CU ownership can prove that all ranges are outside the fragment
++    // recovery domain even when they do not identify a single family.
++    const DWARFUnit *CU = Subprogram.getDwarfUnit();
++    Result.IsOutsideFragmentRecovery =
++        llvm::all_of(llvm::zip(Result.Ranges, Matches), [&](const auto &Pair) {
++          const auto &[Range, Covering] = Pair;
++          if (Covering.size() != 1)
++            return false;
++          const BinaryFunction &BF = *Covering.front();
++          return !BF.isFolded() && BF.isEmitted() && !BF.isFragment() &&
++                 BF.getFragments().empty() && !BF.isSplit() &&
++                 BF.getAddress() == Range.LowPC &&
++                 BF.getSize() == Range.HighPC - Range.LowPC &&
++                 BF.getDWARFUnits().size() == 1 &&
++                 BF.getDWARFUnits().lookup(CU->getOffset()) == CU;
++        });
++  }
++
++  if (Result.LinkageName.empty()) {
++    // Without linkage metadata, require exactly one original owner per
++    // range, a common compile unit, and one non-fragment representative.
++    const DWARFUnit *CU = Subprogram.getDwarfUnit();
++    for (const auto &[Range, Covering] : llvm::zip(Result.Ranges, Matches)) {
++      if (Covering.size() != 1)
++        return Result;
++      const BinaryFunction *BF = Covering.front();
++      if (BF->isFolded() || BF->getAddress() != Range.LowPC ||
++          BF->getSize() != Range.HighPC - Range.LowPC ||
++          BF->getDWARFUnits().size() != 1 ||
++          BF->getDWARFUnits().lookup(CU->getOffset()) != CU)
++        return Result;
++      if (!BF->isFragment()) {
++        if (Named && Named != BF)
++          return Result;
++        Named = BF;
++      }
++    }
++  }
++  if (!Named)
++    return Result;
++
++  for (const auto &Covering : Matches) {
++    if (!llvm::any_of(Covering, [&](const BinaryFunction *BF) {
++          return !BF->isFolded() && BC.areRelatedFragments(Named, BF);
++        }))
++      return Result;
++    if (llvm::any_of(Covering, [&](const BinaryFunction *BF) {
++          return BF->isFolded() && BC.areRelatedFragments(Named, BF);
++        }))
++      return Result;
++  }
++
++  Result.Function = Named;
++  Result.Status = "RESOLVED";
++  return Result;
++}
++
++/// Translate each location using the resolved physical fragment family.
++static DebugLocationsVector
++translateInputToOutputLocationList(const BinaryContext &BC,
++                                   const DebugLocationsVector &InputLL,
++                                   uint64_t CUOffset, uint64_t DIEOffset,
++                                   const LocationAnchor &Identity,
++                                   uint64_t MaxFunctionSize) {
++  const BinaryFunction *Anchor = Identity.Function;
++  DebugLocationsVector OutputLL;
++  std::optional<DebugLocationEntry> EntryPrefix;
++  for (const DebugLocationEntry &Entry : InputLL) {
++    const BinaryFunction *Owner =
++        BC.getBinaryFunctionContainingAddress(Entry.LowPC);
++    const bool Related = Anchor && Owner && BC.areRelatedFragments(Anchor, Owner);
++    std::string Message;
++    raw_string_ostream Trace(Message);
++    raw_null_ostream Quiet;
++    raw_ostream &Detail = DebugLoclistFailClosed
++                              ? static_cast<raw_ostream &>(Trace)
++                              : static_cast<raw_ostream &>(Quiet);
++    Detail << formatv("P0-A CU={0:x} DIE={1:x}", CUOffset, DIEOffset)
++           << " input=" << DebugAddressRange{Entry.LowPC, Entry.HighPC}
++           << formatv(" physical={0:x}", Identity.SubprogramOffset)
++           << formatv(" physical-cu={0:x}", Identity.SubprogramUnitOffset)
++           << " linkage=" << Identity.LinkageName
++           << " linkage-source=" << Identity.LinkageSource
++           << formatv(" linkage-cu={0:x} linkage-die={1:x}",
++                      Identity.LinkageUnitOffset, Identity.LinkageDIEOffset)
++           << " anchor-status=" << Identity.Status
++           << " context/anchor=" << (Anchor ? Anchor->getPrintName() : "none")
++           << " owner=" << (Owner ? Owner->getPrintName() : "none")
++           << " related=" << Related << " reloc=" << BC.HasRelocations;
++    if (DebugLoclistFailClosed) {
++      Detail << " expr=";
++      for (uint8_t Byte : Entry.Expr)
++        Detail << format_hex_no_prefix(Byte, 2);
++      for (const auto &R : Identity.Ranges)
++        Detail << " original-range=" << DebugAddressRange{R.LowPC, R.HighPC};
++    }
++    if (Owner)
++      Detail << " emitted=" << Owner->isEmitted()
++             << " folded=" << Owner->isFolded();
++
++    StringRef Rejected;
++    DebugAddressRangesVector OutRanges;
++    if (Entry.LowPC >= Entry.HighPC)
++      Rejected = "INVALID_RANGE";
++    else if (!Anchor)
++      Rejected = Identity.Status;
++    else if (!isSupportedLocationExpression(Entry.Expr))
++      Rejected = "UNSUPPORTED_EXPRESSION";
++    else if (!Owner)
++      Rejected = "NO_OWNER";
++    else if (!Related)
++      Rejected = "FOREIGN_FAMILY";
++    else if (!Owner->containsAddress(Entry.HighPC - 1))
++      Rejected = "INVALID_RANGE";
++    else {
++      const auto &Functions = BC.getBinaryFunctions();
++      const uint64_t Earliest = Entry.HighPC > MaxFunctionSize
++                                    ? Entry.HighPC - MaxFunctionSize : 0;
++      const auto End = Functions.upper_bound(Entry.LowPC);
++      for (auto It = Functions.lower_bound(std::min(Earliest, Entry.LowPC));
++           It != End; ++It) {
++        const BinaryFunction &Candidate = It->second;
++        if (&Candidate != Owner && Candidate.containsAddress(Entry.LowPC) &&
++            Candidate.containsAddress(Entry.HighPC - 1) &&
++            BC.areRelatedFragments(Anchor, &Candidate)) {
++          Rejected = "AMBIGUOUS_OWNER";
++          break;
++        }
++      }
++      if (Rejected.empty()) {
++        if (Owner->isFolded()) {
++          Rejected = "FOLDED_OR_DELETED";
++        } else if (!Owner->isEmitted()) {
++          const auto *Section = Owner->getOriginSection();
++          if (BC.HasRelocations)
++            Rejected = "RELOC_UNEMITTED";
++          else if (Section && Section->getOutputAddress() == Section->getAddress() &&
++                   isLiveLocationSection(Section, Entry.LowPC, Entry.HighPC))
++            OutRanges.emplace_back(Entry.LowPC, Entry.HighPC);
++          else
++            Rejected = "INVALID_IN_PLACE";
++        } else {
++          OutRanges = Owner->translateInputToOutputRange(
++              {Entry.LowPC, Entry.HighPC}, /*UsePreciseInstructionMap=*/true);
++          for (const auto &R : OutRanges)
++            Detail << " translated=" << R;
++          if (OutRanges.empty())
++            Rejected = "TRANSLATION_FAILED";
++          else if (!verifyLocationMapping(BC, *Owner, Entry, OutRanges, Detail)) {
++            Rejected = "UNVERIFIED_MAPPING";
++            if (!EntryPrefix && llvm::none_of(InputLL, [&](const auto &Other) {
++                  return &Other != &Entry && Other.LowPC < Entry.HighPC &&
++                         Entry.LowPC < Other.HighPC;
++                }))
++              EntryPrefix = recoverEntryRegisterPrefix(BC, *Owner, Entry, Detail);
++          }
++        }
++      }
++    }
++    if (Rejected.empty())
++      for (const DebugAddressRange &Range : OutRanges) {
++        OutputLL.push_back({Range.LowPC, Range.HighPC, Entry.Expr});
++        Detail << " output=" << Range;
++      }
++    else
++      Detail << " rejected=" << Rejected << " output=none";
++    if (DebugLoclistFailClosed)
++      errs() << Message << '\n';
++  }
++  if (EntryPrefix && llvm::none_of(OutputLL, [&](const auto &Entry) {
++        return Entry.LowPC < EntryPrefix->HighPC &&
++               EntryPrefix->LowPC < Entry.HighPC;
++      })) {
++    if (DebugLoclistFailClosed)
++      errs() << "P0-A verified-entry-prefix output="
++             << DebugAddressRange{EntryPrefix->LowPC, EntryPrefix->HighPC}
++             << '\n';
++    OutputLL.insert(OutputLL.begin(), std::move(*EntryPrefix));
++  }
++  return OutputLL;
++}
++
++// Keep the legacy location list intact. Supplement only address gaps with
++// entries which passed fragment-aware recovery.
++static void addRecoveredLocationGaps(DebugLocationsVector &Existing,
++                                     const DebugLocationsVector &Recovered) {
++  for (const DebugLocationEntry &Entry : Recovered) {
++    SmallVector<DebugAddressRange, 4> Occupied;
++    for (const DebugLocationEntry &Prior : Existing)
++      if (Prior.LowPC < Prior.HighPC && Prior.LowPC < Entry.HighPC &&
++          Entry.LowPC < Prior.HighPC)
++        Occupied.emplace_back(Prior.LowPC, Prior.HighPC);
++    llvm::sort(Occupied);
++    uint64_t Cursor = Entry.LowPC;
++    for (const DebugAddressRange &Prior : Occupied) {
++      if (Cursor < Prior.LowPC)
++        Existing.push_back({Cursor, Prior.LowPC, Entry.Expr});
++      Cursor = std::max(Cursor, Prior.HighPC);
++      if (Cursor >= Entry.HighPC)
++        break;
++    }
++    if (Cursor < Entry.HighPC)
++      Existing.push_back({Cursor, Entry.HighPC, Entry.Expr});
++  }
++  llvm::stable_sort(Existing, [](const auto &A, const auto &B) {
++    return A.LowPC < B.LowPC;
++  });
++}
++
+ using namespace dwarf_linker;
+ using namespace dwarf_linker::classic;
+ 
+@@ -339,6 +910,14 @@
+ using namespace bolt;
+ 
+ namespace opts {
++extern cl::OptionCategory BoltCategory;
++cl::opt<bool> EnableFragmentAwareDWARFRecovery(
++    "enable-fragment-aware-dwarf-recovery",
++    cl::desc("Enable validated fragment-aware DWARF location recovery"),
++    cl::init(false), cl::cat(BoltCategory));
++} // namespace opts
++
++namespace opts {
+ 
+ extern cl::OptionCategory BoltCategory;
+ extern cl::opt<unsigned> Verbosity;
+@@ -985,6 +1564,9 @@
+ }
+ 
+ void DWARFRewriter::updateDebugInfo() {
++  BC.outs() << "BOLT-INFO: fragment-aware DWARF recovery "
++            << (opts::EnableFragmentAwareDWARFRecovery ? "enabled" : "disabled")
++            << '\n';
+   ErrorOr<BinarySection &> DebugInfo = BC.getUniqueSectionByName(".debug_info");
+   if (!DebugInfo)
+     return;
+@@ -1124,6 +1706,35 @@
+   const std::vector<std::unique_ptr<DIEBuilder::DIEInfo>> &DIs =
+       DIEBldr.getDIEsByUnit(Unit);
+ 
++  // Snapshot concrete original identities before rewriting any DIE in this
++  // unit. Lookup is keyed by cloned DIE pointer, never by a rewritten PC.
++  DenseMap<const DIE *, LocationAnchor> LocationAnchors;
++  uint64_t MaxFunctionSize = 0;
++  if (opts::EnableFragmentAwareDWARFRecovery) {
++    for (const auto &[Address, Function] : BC.getBinaryFunctions())
++      MaxFunctionSize = std::max(MaxFunctionSize, Function.getSize());
++    for (const auto &DI : DIs) {
++      const DIE *Die = DI->Die;
++      if (Die->getTag() != dwarf::DW_TAG_subprogram)
++        continue;
++      if (DWARFDie Original = Unit.getDIEForOffset(Die->getOffset())) {
++        auto Ranges = Original.getAddressRanges();
++        if (!Ranges) {
++          consumeError(Ranges.takeError());
++          continue;
++        }
++        if (llvm::any_of(*Ranges, [&](const DWARFAddressRange &Range) {
++              const auto *BF = BC.getBinaryFunctionAtAddress(Range.LowPC);
++              return BF && !BF->isIgnored() && BF->isEmitted() &&
++                     (BF->isFragment() || BF->isSplit() ||
++                      !BF->getFragments().empty());
++            }))
++          LocationAnchors.try_emplace(
++              Die, resolveLocationAnchor(BC, Original, MaxFunctionSize));
++      }
++    }
++  }
++
+   // Either updates or normalizes DW_AT_range to DW_AT_low_pc and DW_AT_high_pc.
+   auto updateLowPCHighPC = [&](DIE *Die, const DIEValue &LowPCVal,
+                                const DIEValue &HighPCVal, uint64_t LowPC,
+@@ -1429,22 +2040,30 @@
+                    << " in CU at 0x" << Twine::utohexstr(Unit.getOffset())
+                    << '\n';
+           } else {
+-            const uint64_t Address = InputLL.front().LowPC;
+             DebugLocationsVector OutputLL;
+             if (const BinaryFunction *Function =
+-                    BC.getBinaryFunctionContainingAddress(Address)) {
++                    BC.getBinaryFunctionContainingAddress(InputLL.front().LowPC))
+               OutputLL = translateInputToOutputLocationList(*Function, InputLL);
+-              LLVM_DEBUG(if (OutputLL.empty()) {
+-                dbgs() << "BOLT-DEBUG: location list translated to an empty "
+-                          "one at 0x"
+-                       << Die << " in CU at 0x"
+-                       << Twine::utohexstr(Unit.getOffset()) << '\n';
+-              });
+-            } else {
+-              // It's possible for a subprogram to be removed and to have
+-              // address of 0. Adding this entry to output to preserve debug
+-              // information.
++            else
+               OutputLL = InputLL;
++
++            if (opts::EnableFragmentAwareDWARFRecovery) {
++              const DIE *Physical = Die->getParent();
++              while (Physical && Physical->getTag() != dwarf::DW_TAG_subprogram)
++                Physical = Physical->getParent();
++              const auto Identity = LocationAnchors.find(Physical);
++              if (Identity != LocationAnchors.end()) {
++                const BinaryFunction *Anchor = Identity->second.Function;
++                if (Anchor && !Anchor->isIgnored() && Anchor->isEmitted() &&
++                    (Anchor->isFragment() || Anchor->isSplit() ||
++                     !Anchor->getFragments().empty())) {
++                  const auto Recovered = translateInputToOutputLocationList(
++                      BC, InputLL, Unit.getOffset() + Unit.getHeaderSize(),
++                      Die->getOffset(), Identity->second, MaxFunctionSize);
++                  if (!Recovered.empty())
++                    addRecoveredLocationGaps(OutputLL, Recovered);
++                }
++              }
+             }
+             DebugLocWriter.addList(DIEBldr, *Die, LocAttrInfo, OutputLL);
+           }
+--- a/bolt/lib/Rewrite/RewriteInstance.cpp
++++ b/bolt/lib/Rewrite/RewriteInstance.cpp
+@@ -857,6 +857,13 @@
+   return Error::success();
+ }
+ 
++// LLVM Regex searches for a substring. Fragment naming requires a full
++// symbol match, both during discovery and when extracting the parent name.
++static bool matchFragmentName(const Regex &Pattern, StringRef Name,
++                              SmallVectorImpl<StringRef> &Matches) {
++  return Pattern.match(Name, &Matches) && Matches.front() == Name;
++}
++
+ void RewriteInstance::discoverFileObjects() {
+   NamedRegionTimer T("discoverFileObjects", "discover file objects",
+                      TimerGroupName, TimerGroupDesc, opts::TimeRewrite);
+@@ -1174,6 +1181,7 @@
+     // Sometimes assembly functions are not marked as functions and neither are
+     // their local labels. The only way to tell them apart is to look at
+     // symbol scope - global vs local.
++    SmallVector<StringRef, 4> FragmentMatches;
+     if (PreviousFunction && SymbolType != SymbolRef::ST_Function) {
+       if (PreviousFunction->containsAddress(SymbolAddress)) {
+         if (PreviousFunction->isSymbolValidInScope(Symbol, SymbolSize)) {
+@@ -1190,6 +1198,8 @@
+         registerName(SymbolSize);
+         continue;
+       } else if (PreviousFunction->getSize() == 0 &&
++                 !matchFragmentName(FunctionFragmentTemplate, SymName,
++                                    FragmentMatches) &&
+                  PreviousFunction->isSymbolValidInScope(Symbol, SymbolSize)) {
+         LLVM_DEBUG(dbgs() << "BOLT-DEBUG: symbol is a function local symbol\n");
+         registerName(SymbolSize);
+@@ -1312,7 +1322,7 @@
+     }
+ 
+     // Check if it's a cold function fragment.
+-    if (FunctionFragmentTemplate.match(SymName)) {
++    if (matchFragmentName(FunctionFragmentTemplate, SymName, FragmentMatches)) {
+       static bool PrintedWarning = false;
+       if (!PrintedWarning) {
+         PrintedWarning = true;
+@@ -1702,7 +1712,7 @@
+       StringRef BaseName = NR.restore(Name);
+       const bool IsGlobal = BaseName == Name;
+       SmallVector<StringRef> Matches;
+-      if (!FunctionFragmentTemplate.match(BaseName, &Matches))
++      if (!matchFragmentName(FunctionFragmentTemplate, BaseName, Matches))
+         continue;
+       StringRef ParentName = Matches[1];
+       const BinaryData *BD = BC->getBinaryDataByName(ParentName);

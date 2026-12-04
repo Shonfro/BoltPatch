@@ -1,0 +1,4 @@
+scope	mapped	unmapped	off_missing	on_missing	off_missing_bytes	on_missing_bytes
+selected	2074	0	1388	558	134070	51806
+outside_selection	10526	16	0	0	0	0
+full_elf	12600	16	1388	558	134070	51806

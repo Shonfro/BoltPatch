@@ -1,0 +1,11 @@
+
+Program stopped.
+0x00007ffa0e6e6540 in _start () from /lib64/ld-linux-x86-64.so.2
+Temporary breakpoint 1 at 0x5ca416605b98
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+[New Thread 0x7ffa0e3ff6c0 (LWP 3034341)]
+[New Thread 0x7ffa0db386c0 (LWP 3034342)]
+
+Thread 1 "on.elf" hit Temporary breakpoint 1, 0x00005ca416605b98 in FIO_decompressZstdFrame (fCtx=fCtx@entry=0x5ca440e6d330, ress=ress@entry=0x7fffc5a8c940, prefs=prefs@entry=0x5ca440e6d2a0, srcFileName=srcFileName@entry=0x7fffc5a8d229 "/home/yyliu/project/pass-design/51295903059/docker/workload/zstd/host-perf.elf.3.zst", alreadyDecoded=alreadyDecoded@entry=0)
+RESULT {"value": 0, "register": 0, "display": "0"}

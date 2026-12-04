@@ -1,0 +1,48 @@
+Verifying /home/yyliu/project/pass-design/51295903059/patch/validation/replay/probe/off.elf:	file format elf64-x86-64
+Verifying .debug_abbrev...
+Verifying .debug_info Unit Header Chain...
+Verifying .debug_types Unit Header Chain...
+Verifying non-dwo Units...
+Verifying unit: 1 / 1, "probe.c"
+error: DIE address ranges are not contained in its parent's ranges:
+0x0000004e: DW_TAG_subprogram [5] * (0x0000000c)
+              DW_AT_frame_base [DW_FORM_exprloc]	(DW_OP_reg7)
+              DW_AT_call_all_calls [DW_FORM_flag_present]	(true)
+              DW_AT_name [DW_FORM_strx1]	(indexed (00000006) string = "foo")
+              DW_AT_decl_file [DW_FORM_data1]	("/home/yyliu/project/pass-design/p0-a21-clang-build-audit/clang18-probe/probe.c")
+              DW_AT_decl_line [DW_FORM_data1]	(11)
+              DW_AT_prototyped [DW_FORM_flag_present]	(true)
+              DW_AT_type [DW_FORM_ref4]	(cu + 0x003f => {0x0000003f} "unsigned int")
+              DW_AT_external [DW_FORM_flag_present]	(true)
+              DW_AT_low_pc [DW_FORM_addrx]	(indexed (00000003) address = 0x0000000000400030)
+              DW_AT_high_pc [DW_FORM_data4]	(0x0000000d)
+
+0x00000066:   DW_TAG_lexical_block [7] * (0x0000004e)
+                DW_AT_low_pc [DW_FORM_addrx]	(indexed (00000004) address = 0x0000000000400147)
+                DW_AT_high_pc [DW_FORM_data4]	(0x0000000f)
+
+error: DIE address ranges are not contained in its parent's ranges:
+0x00000097: DW_TAG_subprogram [5] * (0x0000000c)
+              DW_AT_frame_base [DW_FORM_exprloc]	(DW_OP_reg7)
+              DW_AT_call_all_calls [DW_FORM_flag_present]	(true)
+              DW_AT_name [DW_FORM_strx1]	(indexed (00000008) string = "main")
+              DW_AT_decl_file [DW_FORM_data1]	("/home/yyliu/project/pass-design/p0-a21-clang-build-audit/clang18-probe/probe.c")
+              DW_AT_decl_line [DW_FORM_data1]	(20)
+              DW_AT_prototyped [DW_FORM_flag_present]	(true)
+              DW_AT_type [DW_FORM_ref4]	(cu + 0x00d8 => {0x000000d8} "int")
+              DW_AT_external [DW_FORM_flag_present]	(true)
+              DW_AT_low_pc [DW_FORM_addrx]	(indexed (00000006) address = 0x0000000000400040)
+              DW_AT_high_pc [DW_FORM_data4]	(0x0000001d)
+
+0x000000c1:   DW_TAG_lexical_block [7] * (0x00000097)
+                DW_AT_low_pc [DW_FORM_addrx]	(indexed (00000008) address = 0x0000000000400158)
+                DW_AT_high_pc [DW_FORM_data4]	(0x00000011)
+
+Verifying dwo Units...
+Verifying .debug_line...
+Verifying .debug_str_offsets...
+error: .debug_str_offsets: contribution 0x0: index 0x9: invalid string offset *0x2C == 0x85, is neither zero nor immediately following a null character
+error: Aggregated error counts:
+error: DIE address ranges are not contained by parent ranges occurred 2 time(s).
+error: Section contribution contains invalid string offset occurred 1 time(s).
+Errors detected.

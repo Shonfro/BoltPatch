@@ -1,0 +1,10 @@
+
+Program stopped.
+0x000070f01c668540 in _start () from /lib64/ld-linux-x86-64.so.2
+Temporary breakpoint 1 at 0x5b6ffd5ba183: file probe.c, line 13.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+Temporary breakpoint 1, foo (value=0) at probe.c:13
+13	    unsigned result = handle_error(value);
+RESULT {"value": 0, "register": 0, "display": "0"}

@@ -1,0 +1,5 @@
+program	site	mode	variable	elf_va	gdb	register	raw_value
+zstd	compress	stock	srcSize	0x40cf1a	"No symbol ""srcSize"" in current context."	rsi	9282866
+zstd	decompress	stock	alreadyDecoded	0x419b58	"No symbol ""alreadyDecoded"" in current context."	r12	0
+sqlite	blob	stock	iRow	0x414580	"No symbol ""iRow"" in current context."	r15	1
+sqlite	fts5	stock	nToken	0x412380	"No symbol ""nToken"" in current context."	rcx	9

@@ -1,0 +1,11 @@
+
+Program stopped.
+0x00007d2a41ce5540 in _start () from /lib64/ld-linux-x86-64.so.2
+Temporary breakpoint 1 at 0x5b1949a05b98
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+[New Thread 0x7d2a419ff6c0 (LWP 3034322)]
+[New Thread 0x7d2a411386c0 (LWP 3034323)]
+
+Thread 1 "off.elf" hit Temporary breakpoint 1, 0x00005b1949a05b98 in FIO_decompressZstdFrame.cold ()
+RESULT {"value": null, "register": 0, "display": "No symbol \"alreadyDecoded\" in current context."}

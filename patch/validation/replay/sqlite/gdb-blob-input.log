@@ -1,0 +1,14 @@
+
+Program stopped.
+0x00007ba8cfc50540 in _start () from /lib64/ld-linux-x86-64.so.2
+Temporary breakpoint 1 at 0x60c6b4265ef9: file ../analysis/workload-screening/build/sqlite/sqlite3.c, line 103650.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+memory
+0|-1|-1
+20|1|87
+20|87
+
+Temporary breakpoint 1, blobSeekToRow (p=0x60c6d89790f8, iRow=1, pzErr=0x7fff53c683e8) at ../analysis/workload-screening/build/sqlite/sqlite3.c:103650
+103650	    rc = sqlite3_step(p->pStmt);
+RESULT {"value": 1, "register": 1, "display": "1"}

@@ -1,0 +1,7 @@
+mode	scope	fragments	cu_resolved	fully_covered	distinct_covering_cus
+off	all	706	706	638	2
+off	selected	71	71	3	1
+off	.text.cold	64	64	3	1
+on	all	706	706	706	2
+on	selected	71	71	71	2
+on	.text.cold	64	64	64	2

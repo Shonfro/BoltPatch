@@ -1,0 +1,84 @@
+time="2026-12-04T11:57:19.213082253+08:00" level=info msg="starting containerd" revision=c787fb98911740dd3ff2d0e45ce88cdf01410486 version=v2.1.3
+time="2026-12-04T11:57:19.224802219+08:00" level=info msg="loading plugin" id=io.containerd.content.v1.content type=io.containerd.content.v1
+time="2026-12-04T11:57:19.224902435+08:00" level=info msg="loading plugin" id=io.containerd.image-verifier.v1.bindir type=io.containerd.image-verifier.v1
+time="2026-12-04T11:57:19.224923244+08:00" level=info msg="loading plugin" id=io.containerd.internal.v1.opt type=io.containerd.internal.v1
+time="2026-12-04T11:57:19.224966417+08:00" level=info msg="loading plugin" id=io.containerd.warning.v1.deprecations type=io.containerd.warning.v1
+time="2026-12-04T11:57:19.224991076+08:00" level=info msg="loading plugin" id=io.containerd.snapshotter.v1.blockfile type=io.containerd.snapshotter.v1
+time="2026-12-04T11:57:19.225057035+08:00" level=info msg="skip loading plugin" error="no scratch file generator: skip plugin" id=io.containerd.snapshotter.v1.blockfile type=io.containerd.snapshotter.v1
+time="2026-12-04T11:57:19.225072360+08:00" level=info msg="loading plugin" id=io.containerd.snapshotter.v1.btrfs type=io.containerd.snapshotter.v1
+time="2026-12-04T11:57:19.225662718+08:00" level=info msg="loading plugin" id=io.containerd.snapshotter.v1.devmapper type=io.containerd.snapshotter.v1
+time="2026-12-04T11:57:19.225684435+08:00" level=info msg="skip loading plugin" error="devmapper not configured: skip plugin" id=io.containerd.snapshotter.v1.devmapper type=io.containerd.snapshotter.v1
+time="2026-12-04T11:57:19.225695964+08:00" level=info msg="loading plugin" id=io.containerd.snapshotter.v1.erofs type=io.containerd.snapshotter.v1
+time="2026-12-04T11:57:19.226108498+08:00" level=info msg="skip loading plugin" error="EROFS unsupported, please `modprobe erofs`: skip plugin" id=io.containerd.snapshotter.v1.erofs type=io.containerd.snapshotter.v1
+time="2026-12-04T11:57:19.226365838+08:00" level=info msg="loading plugin" id=io.containerd.snapshotter.v1.native type=io.containerd.snapshotter.v1
+time="2026-12-04T11:57:19.226770473+08:00" level=info msg="loading plugin" id=io.containerd.snapshotter.v1.overlayfs type=io.containerd.snapshotter.v1
+time="2026-12-04T11:57:19.227395128+08:00" level=info msg="loading plugin" id=io.containerd.snapshotter.v1.zfs type=io.containerd.snapshotter.v1
+time="2026-12-04T11:57:19.227509817+08:00" level=info msg="skip loading plugin" error="lstat /tmp/bolt-docker-final.yGNHri/containerd-root/io.containerd.snapshotter.v1.zfs: no such file or directory: skip plugin" id=io.containerd.snapshotter.v1.zfs type=io.containerd.snapshotter.v1
+time="2026-12-04T11:57:19.227553750+08:00" level=info msg="loading plugin" id=io.containerd.event.v1.exchange type=io.containerd.event.v1
+time="2026-12-04T11:57:19.227630553+08:00" level=info msg="loading plugin" id=io.containerd.monitor.task.v1.cgroups type=io.containerd.monitor.task.v1
+time="2026-12-04T11:57:19.228232368+08:00" level=info msg="loading plugin" id=io.containerd.metadata.v1.bolt type=io.containerd.metadata.v1
+time="2026-12-04T11:57:19.228339374+08:00" level=info msg="metadata content store policy set" policy=shared
+time="2026-12-04T11:57:19.229924365+08:00" level=info msg="loading plugin" id=io.containerd.gc.v1.scheduler type=io.containerd.gc.v1
+time="2026-12-04T11:57:19.229966103+08:00" level=info msg="loading plugin" id=io.containerd.differ.v1.erofs type=io.containerd.differ.v1
+time="2026-12-04T11:57:19.230075537+08:00" level=info msg="skip loading plugin" error="could not find mkfs.erofs: exec: \"mkfs.erofs\": executable file not found in $PATH: skip plugin" id=io.containerd.differ.v1.erofs type=io.containerd.differ.v1
+time="2026-12-04T11:57:19.230088992+08:00" level=info msg="loading plugin" id=io.containerd.differ.v1.walking type=io.containerd.differ.v1
+time="2026-12-04T11:57:19.230103998+08:00" level=info msg="loading plugin" id=io.containerd.lease.v1.manager type=io.containerd.lease.v1
+time="2026-12-04T11:57:19.230117338+08:00" level=info msg="loading plugin" id=io.containerd.service.v1.containers-service type=io.containerd.service.v1
+time="2026-12-04T11:57:19.230142761+08:00" level=info msg="loading plugin" id=io.containerd.service.v1.content-service type=io.containerd.service.v1
+time="2026-12-04T11:57:19.230158896+08:00" level=info msg="loading plugin" id=io.containerd.service.v1.diff-service type=io.containerd.service.v1
+time="2026-12-04T11:57:19.230173258+08:00" level=info msg="loading plugin" id=io.containerd.service.v1.images-service type=io.containerd.service.v1
+time="2026-12-04T11:57:19.230185841+08:00" level=info msg="loading plugin" id=io.containerd.service.v1.introspection-service type=io.containerd.service.v1
+time="2026-12-04T11:57:19.230197723+08:00" level=info msg="loading plugin" id=io.containerd.service.v1.namespaces-service type=io.containerd.service.v1
+time="2026-12-04T11:57:19.230210101+08:00" level=info msg="loading plugin" id=io.containerd.service.v1.snapshots-service type=io.containerd.service.v1
+time="2026-12-04T11:57:19.230222286+08:00" level=info msg="loading plugin" id=io.containerd.shim.v1.manager type=io.containerd.shim.v1
+time="2026-12-04T11:57:19.230235057+08:00" level=info msg="loading plugin" id=io.containerd.runtime.v2.task type=io.containerd.runtime.v2
+time="2026-12-04T11:57:19.230321446+08:00" level=info msg="loading plugin" id=io.containerd.service.v1.tasks-service type=io.containerd.service.v1
+time="2026-12-04T11:57:19.230341767+08:00" level=info msg="loading plugin" id=io.containerd.grpc.v1.containers type=io.containerd.grpc.v1
+time="2026-12-04T11:57:19.230355974+08:00" level=info msg="loading plugin" id=io.containerd.grpc.v1.content type=io.containerd.grpc.v1
+time="2026-12-04T11:57:19.230367589+08:00" level=info msg="loading plugin" id=io.containerd.grpc.v1.diff type=io.containerd.grpc.v1
+time="2026-12-04T11:57:19.230379500+08:00" level=info msg="loading plugin" id=io.containerd.grpc.v1.events type=io.containerd.grpc.v1
+time="2026-12-04T11:57:19.230391409+08:00" level=info msg="loading plugin" id=io.containerd.grpc.v1.images type=io.containerd.grpc.v1
+time="2026-12-04T11:57:19.230405139+08:00" level=info msg="loading plugin" id=io.containerd.grpc.v1.introspection type=io.containerd.grpc.v1
+time="2026-12-04T11:57:19.230417323+08:00" level=info msg="loading plugin" id=io.containerd.grpc.v1.leases type=io.containerd.grpc.v1
+time="2026-12-04T11:57:19.230430297+08:00" level=info msg="loading plugin" id=io.containerd.grpc.v1.namespaces type=io.containerd.grpc.v1
+time="2026-12-04T11:57:19.230445749+08:00" level=info msg="loading plugin" id=io.containerd.sandbox.store.v1.local type=io.containerd.sandbox.store.v1
+time="2026-12-04T11:57:19.230457377+08:00" level=info msg="loading plugin" id=io.containerd.transfer.v1.local type=io.containerd.transfer.v1
+time="2026-12-04T11:57:19.230485143+08:00" level=info msg="loading plugin" id=io.containerd.cri.v1.images type=io.containerd.cri.v1
+time="2026-12-04T11:57:19.230544931+08:00" level=info msg="Get image filesystem path \"/tmp/bolt-docker-final.yGNHri/containerd-root/io.containerd.snapshotter.v1.overlayfs\" for snapshotter \"overlayfs\""
+time="2026-12-04T11:57:19.230560175+08:00" level=info msg="Start snapshots syncer"
+time="2026-12-04T11:57:19.230583641+08:00" level=info msg="loading plugin" id=io.containerd.cri.v1.runtime type=io.containerd.cri.v1
+time="2026-12-04T11:57:19.230881853+08:00" level=info msg="starting cri plugin" config="{\"containerd\":{\"defaultRuntimeName\":\"runc\",\"runtimes\":{\"checkstore\":{\"runtimeType\":\"io.containerd.checkstore.v1\",\"runtimePath\":\"/usr/bin/nvidia-container-runtime\",\"PodAnnotations\":null,\"ContainerAnnotations\":null,\"options\":null,\"privileged_without_host_devices\":false,\"privileged_without_host_devices_all_devices_allowed\":false,\"cgroupWritable\":false,\"baseRuntimeSpec\":\"\",\"cniConfDir\":\"\",\"cniMaxConfNum\":0,\"snapshotter\":\"\",\"sandboxer\":\"podsandbox\",\"io_type\":\"\"},\"runc\":{\"runtimeType\":\"io.containerd.runc.v2\",\"runtimePath\":\"\",\"PodAnnotations\":[],\"ContainerAnnotations\":[],\"options\":{\"BinaryName\":\"\",\"CriuImagePath\":\"\",\"CriuWorkPath\":\"\",\"IoGid\":0,\"IoUid\":0,\"NoNewKeyring\":false,\"Root\":\"\",\"ShimCgroup\":\"\"},\"privileged_without_host_devices\":false,\"privileged_without_host_devices_all_devices_allowed\":false,\"cgroupWritable\":false,\"baseRuntimeSpec\":\"\",\"cniConfDir\":\"\",\"cniMaxConfNum\":0,\"snapshotter\":\"\",\"sandboxer\":\"podsandbox\",\"io_type\":\"\"}},\"ignoreBlockIONotEnabledErrors\":false,\"ignoreRdtNotEnabledErrors\":false},\"cni\":{\"binDir\":\"\",\"binDirs\":[\"/opt/cni/bin\"],\"confDir\":\"/etc/cni/net.d\",\"maxConfNum\":1,\"setupSerially\":false,\"confTemplate\":\"\",\"ipPref\":\"\",\"useInternalLoopback\":false},\"enableSelinux\":false,\"selinuxCategoryRange\":1024,\"maxContainerLogLineSize\":16384,\"disableApparmor\":false,\"restrictOOMScoreAdj\":false,\"disableProcMount\":false,\"unsetSeccompProfile\":\"\",\"tolerateMissingHugetlbController\":true,\"disableHugetlbController\":true,\"device_ownership_from_security_context\":false,\"ignoreImageDefinedVolumes\":false,\"netnsMountsUnderStateDir\":false,\"enableUnprivilegedPorts\":true,\"enableUnprivilegedICMP\":true,\"enableCDI\":true,\"cdiSpecDirs\":[\"/etc/cdi\",\"/var/run/cdi\"],\"drainExecSyncIOTimeout\":\"0s\",\"ignoreDeprecationWarnings\":null,\"containerdRootDir\":\"/tmp/bolt-docker-final.yGNHri/containerd-root\",\"containerdEndpoint\":\"/tmp/bolt-docker-final.yGNHri/containerd.sock\",\"rootDir\":\"/tmp/bolt-docker-final.yGNHri/containerd-root/io.containerd.grpc.v1.cri\",\"stateDir\":\"/tmp/bolt-docker-final.yGNHri/containerd-state/io.containerd.grpc.v1.cri\"}"
+time="2026-12-04T11:57:19.230941817+08:00" level=info msg="loading plugin" id=io.containerd.podsandbox.controller.v1.podsandbox type=io.containerd.podsandbox.controller.v1
+time="2026-12-04T11:57:19.231001171+08:00" level=info msg="loading plugin" id=io.containerd.sandbox.controller.v1.shim type=io.containerd.sandbox.controller.v1
+time="2026-12-04T11:57:19.231075303+08:00" level=info msg="loading plugin" id=io.containerd.grpc.v1.sandbox-controllers type=io.containerd.grpc.v1
+time="2026-12-04T11:57:19.231095195+08:00" level=info msg="loading plugin" id=io.containerd.grpc.v1.sandboxes type=io.containerd.grpc.v1
+time="2026-12-04T11:57:19.231107599+08:00" level=info msg="loading plugin" id=io.containerd.grpc.v1.snapshots type=io.containerd.grpc.v1
+time="2026-12-04T11:57:19.231123972+08:00" level=info msg="loading plugin" id=io.containerd.streaming.v1.manager type=io.containerd.streaming.v1
+time="2026-12-04T11:57:19.231140451+08:00" level=info msg="loading plugin" id=io.containerd.grpc.v1.streaming type=io.containerd.grpc.v1
+time="2026-12-04T11:57:19.231155423+08:00" level=info msg="loading plugin" id=io.containerd.grpc.v1.tasks type=io.containerd.grpc.v1
+time="2026-12-04T11:57:19.231169266+08:00" level=info msg="loading plugin" id=io.containerd.grpc.v1.transfer type=io.containerd.grpc.v1
+time="2026-12-04T11:57:19.231180674+08:00" level=info msg="loading plugin" id=io.containerd.grpc.v1.version type=io.containerd.grpc.v1
+time="2026-12-04T11:57:19.231191204+08:00" level=info msg="loading plugin" id=io.containerd.monitor.container.v1.restart type=io.containerd.monitor.container.v1
+time="2026-12-04T11:57:19.231218167+08:00" level=info msg="loading plugin" id=io.containerd.tracing.processor.v1.otlp type=io.containerd.tracing.processor.v1
+time="2026-12-04T11:57:19.231233966+08:00" level=info msg="skip loading plugin" error="skip plugin: tracing endpoint not configured" id=io.containerd.tracing.processor.v1.otlp type=io.containerd.tracing.processor.v1
+time="2026-12-04T11:57:19.231244651+08:00" level=info msg="loading plugin" id=io.containerd.internal.v1.tracing type=io.containerd.internal.v1
+time="2026-12-04T11:57:19.231255799+08:00" level=info msg="skip loading plugin" error="skip plugin: tracing endpoint not configured" id=io.containerd.internal.v1.tracing type=io.containerd.internal.v1
+time="2026-12-04T11:57:19.231265209+08:00" level=info msg="loading plugin" id=io.containerd.ttrpc.v1.otelttrpc type=io.containerd.ttrpc.v1
+time="2026-12-04T11:57:19.231276600+08:00" level=info msg="loading plugin" id=io.containerd.grpc.v1.healthcheck type=io.containerd.grpc.v1
+time="2026-12-04T11:57:19.231293706+08:00" level=info msg="loading plugin" id=io.containerd.nri.v1.nri type=io.containerd.nri.v1
+time="2026-12-04T11:57:19.231312088+08:00" level=info msg="runtime interface created"
+time="2026-12-04T11:57:19.231319258+08:00" level=info msg="created NRI interface"
+time="2026-12-04T11:57:19.231333211+08:00" level=info msg="loading plugin" id=io.containerd.grpc.v1.cri type=io.containerd.grpc.v1
+time="2026-12-04T11:57:19.231342811+08:00" level=info msg="Connect containerd service"
+time="2026-12-04T11:57:19.231365205+08:00" level=info msg="using experimental NRI integration - disable nri plugin to prevent this"
+time="2026-12-04T11:57:19.231427948+08:00" level=warning msg="Running CRI plugin in a user namespace typically requires disable_apparmor and restrict_oom_score_adj to be true"
+time="2026-12-04T11:57:19.234276767+08:00" level=warning msg="failed to load plugin" error="failed to create CRI service: failed to create cni conf monitor for default: failed to watch cni conf dir /etc/cni/net.d: permission denied" id=io.containerd.grpc.v1.cri type=io.containerd.grpc.v1
+time="2026-12-04T11:57:19.234500745+08:00" level=info msg=serving... address=/tmp/bolt-docker-final.yGNHri/containerd.sock.ttrpc
+time="2026-12-04T11:57:19.234555473+08:00" level=info msg=serving... address=/tmp/bolt-docker-final.yGNHri/containerd.sock
+time="2026-12-04T11:57:19.234578836+08:00" level=info msg="containerd successfully booted in 0.022553s"
+time="2026-12-04T11:57:23.656839032+08:00" level=info msg="connecting to shim eefc87ebe380775606641431a93163f24193d4fc16f2af8a7120166557b48908" address="unix:///run/containerd/s/43d6fe645a98c738ad8e96fcf558180877243a40c3106aa4687b985936357153" namespace=moby protocol=ttrpc version=3
+time="2026-12-04T11:57:23.684805001+08:00" level=info msg="shim disconnected" id=eefc87ebe380775606641431a93163f24193d4fc16f2af8a7120166557b48908 namespace=moby
+time="2026-12-04T11:57:23.684849664+08:00" level=info msg="cleaning up after shim disconnected" id=eefc87ebe380775606641431a93163f24193d4fc16f2af8a7120166557b48908 namespace=moby
+time="2026-12-04T11:57:23.684862102+08:00" level=info msg="cleaning up dead shim" id=eefc87ebe380775606641431a93163f24193d4fc16f2af8a7120166557b48908 namespace=moby
+time="2026-12-04T11:57:23.694493628+08:00" level=warning msg="warnings while cleaning up dead shim" id=eefc87ebe380775606641431a93163f24193d4fc16f2af8a7120166557b48908 namespace=moby warnings="time=\"2026-12-04T11:57:23+08:00\" level=warning msg=\"failed to read init pid file\" error=\"open /tmp/bolt-docker-final.yGNHri/containerd-state/io.containerd.runtime.v2.task/moby/eefc87ebe380775606641431a93163f24193d4fc16f2af8a7120166557b48908/init.pid: no such file or directory\" runtime=io.containerd.runc.v2\n"
+time="2026-12-04T11:57:23.697921042+08:00" level=error msg="copy shim log" error="read /proc/self/fd/12: file already closed" namespace=moby

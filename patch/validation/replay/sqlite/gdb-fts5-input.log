@@ -1,0 +1,13 @@
+
+Program stopped.
+0x00007aff0d551540 in _start () from /lib64/ld-linux-x86-64.so.2
+Temporary breakpoint 1 at 0x628c91e12523
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+memory
+0|-1|-1
+20|1|87
+20|87
+
+Temporary breakpoint 1, 0x0000628c91e12523 in fts5ParseTokenize (pContext=0x7ffd904c1b80, tflags=0, pToken=0x628cc0c159e8 "warehouse\321瑌b", nToken=9, iUnused1=<optimized out>, iUnused2=<optimized out>)
+RESULT {"value": 9, "register": 9, "display": "9"}

@@ -1,0 +1,19 @@
+program	site	mode	variable	elf_va	gdb	register	raw_value
+zstd	compress	input	srcSize	0x8601e	9282866	rsi	9282866
+zstd	compress	off	srcSize	0x4035da	"No symbol ""srcSize"" in current context."	rsi	9282866
+zstd	compress	on	srcSize	0x4035da	9282866	rsi	9282866
+zstd	decompress	input	alreadyDecoded	0x9935b	0	r12	0
+zstd	decompress	off	alreadyDecoded	0x405b98	"No symbol ""alreadyDecoded"" in current context."	r12	0
+zstd	decompress	on	alreadyDecoded	0x405b98	0	r12	0
+sqlite	blob	input	iRow	0xaaef9	1	r15	1
+sqlite	blob	off	iRow	0x409880	"No symbol ""iRow"" in current context."	r15	1
+sqlite	blob	on	iRow	0x409880	1	r15	1
+sqlite	fts5	input	nToken	0x132523	9	rcx	9
+sqlite	fts5	off	nToken	0x408e00	"No symbol ""nToken"" in current context."	rcx	9
+sqlite	fts5	on	nToken	0x408e00	9	rcx	9
+probe	pre_call	input	value	0x1183	0	rdi	0
+probe	pre_call	off	value	0x400147	"No symbol ""value"" in current context."	rdi	0
+probe	pre_call	on	value	0x400147	0	rdi	0
+probe	entry_value	input	value	0x1188	<optimized out>	rdi	0
+probe	entry_value	off	value	0x40014c	"No symbol ""value"" in current context."	rdi	0
+probe	entry_value	on	value	0x40014c	<optimized out>	rdi	0

@@ -1,0 +1,11 @@
+
+Program stopped.
+0x0000746f9cafa540 in _start () from /lib64/ld-linux-x86-64.so.2
+Temporary breakpoint 1 at 0x5be233819b58
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+[New Thread 0x746f9c7ff6c0 (LWP 3242809)]
+[New Thread 0x746f9bf596c0 (LWP 3242810)]
+
+Thread 1 "stock-zstd" hit Temporary breakpoint 1, 0x00005be233819b58 in FIO_decompressZstdFrame.cold ()
+RESULT {"value": null, "register": 0, "display": "No symbol \"alreadyDecoded\" in current context."}

@@ -1,0 +1,13 @@
+program	phase	metric	pairs	off_median_ms	on_median_ms	paired_median_pct	ci95_lower_pct	ci95_upper_pct
+zstd	rewrite	wall	7	293.070	319.138	9.103	8.813	9.235
+zstd	rewrite	child_cpu	7	292.717	318.833	9.121	8.820	9.239
+zstd	application	wall	7	71.437	71.613	0.270	-1.025	0.683
+zstd	application	child_cpu	7	70.940	71.019	0.222	-1.092	0.781
+sqlite	rewrite	wall	7	829.673	877.852	5.615	5.449	5.772
+sqlite	rewrite	child_cpu	7	829.289	877.456	5.607	5.449	5.782
+sqlite	application	wall	7	782.495	782.296	0.022	-0.376	0.188
+sqlite	application	child_cpu	7	775.179	774.576	0.066	-0.341	0.191
+probe	rewrite	wall	7	6.023	6.067	1.731	0.597	2.513
+probe	rewrite	child_cpu	7	5.816	5.862	1.583	0.463	2.026
+probe	application	wall	7	16.617	16.682	0.221	-0.412	0.639
+probe	application	child_cpu	7	13.292	13.297	0.000	-0.135	0.385

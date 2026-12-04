@@ -1,0 +1,4 @@
+case	mapped	unmapped	off_missing	on_missing	subprogram	compile_unit	off_existing_coverage_lost	machine_equal	bat_equal
+zstd	12600	16	1388	558	40	17	0	True	True
+sqlite	64822	0	2722	948	68	2	0	True	True
+probe	3	0	2	0	2	1	0	True	True

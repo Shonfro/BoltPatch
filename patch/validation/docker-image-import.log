@@ -1,0 +1,5 @@
+Loaded image: bolt-dwarf-51295903059:23.1.5
+sha256:1c580a10920a14ae9e5ff875acffaf0186c20186aaffc5110c96c6129d564000 linux/amd64
+docker: Error response from daemon: failed to create task for container: failed to create shim task: OCI runtime create failed: runc create failed: unable to start container process: unable to apply cgroup configuration: mkdir /sys/fs/cgroup/docker: permission denied
+
+Run 'docker run --help' for more information

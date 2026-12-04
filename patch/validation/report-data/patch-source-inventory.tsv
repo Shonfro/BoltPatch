@@ -1,0 +1,17 @@
+llvm_relative_path	patched_lines	function_or_symbol	responsibility
+bolt/include/bolt/Core/BinaryBasicBlock.h	102,825–835	BinaryBasicBlock::DWARFLocSyms; addDWARFLocSym; getDWARFLocSyms	独立保存 DWARF 使用的指令输入 offset 与输出 label
+bolt/include/bolt/Core/BinaryFunction.h	2612–2614	BinaryFunction::translateInputToOutputRange	声明可选的精确指令映射参数，默认关闭
+bolt/lib/Core/AddressMap.cpp	33,54–64	AddressMap::emit	把 DWARF 专用 label 对写入内部地址映射，同时保留已有映射
+bolt/lib/Core/BinaryEmitter.cpp	34,441,494–508	BinaryEmitter::emitFunctionBody	需要更新 DWARF 时发射指令 label，复用已有 label 或建立专用映射
+bolt/lib/Core/BinaryFunction.cpp	59,1307,1558–1561	BinaryFunction::disassemble	为缺少常规 offset 的 DWARF 指令记录 DWARFLocationOffset
+bolt/lib/Core/BinaryFunction.cpp	4631,4649–4674	BinaryFunction::getOutputAddressRanges	遍历 BOLT 内部所有 FunctionFragment 和已登记的外部冷 BF，收录有效输出区间
+bolt/lib/Core/BinaryFunction.cpp	4711–4713,4764–4767	BinaryFunction::translateInputToOutputRange	回译输入区间时按需用精确指令映射校正重叠边界
+bolt/lib/Rewrite/DWARFRewriter.cpp	35,154,913–921	DebugLoclistFailClosed; opts::EnableFragmentAwareDWARFRecovery	增加反汇编依赖、诊断开关与恢复总开关
+bolt/lib/Rewrite/DWARFRewriter.cpp	158,166,186	isLiveLocationSection; isSupportedLocationExpression; verifyLocationMapping	检查目标区间、表达式白名单及映射证据
+bolt/lib/Rewrite/DWARFRewriter.cpp	275,313	scanEntryPrefix; recoverEntryRegisterPrefix	反汇编输入和链接后输出，验证可恢复的入口寄存器前缀
+bolt/lib/Rewrite/DWARFRewriter.cpp	443,458,515	LocationAnchor; resolveLocationLinkageName; resolveLocationAnchor	从具体 Subprogram 建立物理片段归属，沿 abstract_origin 和 specification 解析 linkage name
+bolt/lib/Rewrite/DWARFRewriter.cpp	624,749	translateInputToOutputLocationList; addRecoveredLocationGaps	验证各物理片段的 Location 映射，将通过验证的区间填入基线空隙
+bolt/lib/Rewrite/DWARFRewriter.cpp	1566–1569	DWARFRewriter::updateDebugInfo	记录本次恢复开关状态
+bolt/lib/Rewrite/DWARFRewriter.cpp	1697,1709–1737,2043–2072	DWARFRewriter::updateUnitDebugInfo	在改写前缓存原始 Subprogram 锚点，仅为具备发射资格的片段家族补充已验证 Location
+bolt/lib/Rewrite/RewriteInstance.cpp	862,867,1184,1201–1203,1325	matchFragmentName; RewriteInstance::discoverFileObjects	按完整符号匹配，避免把可识别的 NOTYPE 冷符号误归到前一个零大小函数
+bolt/lib/Rewrite/RewriteInstance.cpp	1699,1715	RewriteInstance::registerFragments	用同一完整匹配规则提取父函数名并登记片段

@@ -1,0 +1,14 @@
+checking file bolt/include/bolt/Core/BinaryBasicBlock.h
+checking file bolt/include/bolt/Core/BinaryFunction.h
+checking file bolt/lib/Core/AddressMap.cpp
+checking file bolt/lib/Core/BinaryEmitter.cpp
+checking file bolt/lib/Core/BinaryFunction.cpp
+checking file bolt/lib/Rewrite/DWARFRewriter.cpp
+checking file bolt/lib/Rewrite/RewriteInstance.cpp
+patching file bolt/include/bolt/Core/BinaryBasicBlock.h
+patching file bolt/include/bolt/Core/BinaryFunction.h
+patching file bolt/lib/Core/AddressMap.cpp
+patching file bolt/lib/Core/BinaryEmitter.cpp
+patching file bolt/lib/Core/BinaryFunction.cpp
+patching file bolt/lib/Rewrite/DWARFRewriter.cpp
+patching file bolt/lib/Rewrite/RewriteInstance.cpp

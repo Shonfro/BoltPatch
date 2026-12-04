@@ -1,0 +1,13 @@
+program	mode	exit	diagnostics	invalid_string_offset	invalid_expression	range_outside_parent
+zstd	input	1	2020	2020	0	0
+zstd	stock	1	3173	2020	826	327
+zstd	off	1	2982	2020	877	85
+zstd	on	1	2940	2020	877	43
+sqlite	input	1	1527	1527	0	0
+sqlite	stock	1	4134	1527	2167	440
+sqlite	off	1	3935	1527	2213	195
+sqlite	on	1	3864	1527	2213	124
+probe	input	1	1	1	0	0
+probe	stock	1	1	1	0	0
+probe	off	1	3	1	0	2
+probe	on	1	1	1	0	0

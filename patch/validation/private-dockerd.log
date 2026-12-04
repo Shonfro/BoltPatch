@@ -1,0 +1,24 @@
+time="2026-12-04T11:57:20.229184179+08:00" level=info msg="Starting up"
+time="2026-12-04T11:57:20.231789610+08:00" level=info msg="OTEL tracing is not configured, using no-op tracer provider"
+time="2026-12-04T11:57:20.235984163+08:00" level=info msg="CDI directory does not exist, skipping: failed to monitor for changes: no such file or directory" dir=/var/run/cdi
+time="2026-12-04T11:57:20.245070389+08:00" level=error msg="Failed to ensure default apparmor profile is loaded" error="Could not check if docker-default AppArmor profile was loaded: open /sys/kernel/security/apparmor/profiles: permission denied"
+time="2026-12-04T11:57:20.245370398+08:00" level=info msg="Creating a containerd client" address=/tmp/bolt-docker-final.yGNHri/containerd.sock timeout=1m0s
+time="2026-12-04T11:57:20.250314237+08:00" level=info msg="[graphdriver] trying configured driver: vfs"
+time="2026-12-04T11:57:20.250919834+08:00" level=info msg="Loading containers: start."
+time="2026-12-04T11:57:20.253708146+08:00" level=info msg="Loading containers: done."
+time="2026-12-04T11:57:20.258939923+08:00" level=info msg="Docker daemon" commit=e77ff99 containerd-snapshotter=false storage-driver=vfs version=28.3.2
+time="2026-12-04T11:57:20.259008233+08:00" level=info msg="Initializing buildkit"
+time="2026-12-04T11:57:20.278949624+08:00" level=info msg="Completed buildkit initialization"
+time="2026-12-04T11:57:20.283784631+08:00" level=info msg="Daemon has completed initialization"
+time="2026-12-04T11:57:20.283856521+08:00" level=info msg="API listen on /tmp/bolt-docker-final.yGNHri/docker.sock"
+time="2026-12-04T11:57:23.699121461+08:00" level=error msg="copy stream failed" error="reading from a closed fifo" stream=stdout
+time="2026-12-04T11:57:23.699176638+08:00" level=error msg="copy stream failed" error="reading from a closed fifo" stream=stderr
+time="2026-12-04T11:57:23.750977023+08:00" level=info msg="Processing signal 'terminated'"
+time="2026-12-04T11:57:23.751437430+08:00" level=error msg="Failed to get event" error="rpc error: code = Unavailable desc = error reading from server: EOF" module=libcontainerd namespace=plugins.moby
+time="2026-12-04T11:57:23.751503716+08:00" level=info msg="Waiting for containerd to be ready to restart event processing" module=libcontainerd namespace=plugins.moby
+time="2026-12-04T11:57:23.751474386+08:00" level=error msg="Failed to get event" error="rpc error: code = Unavailable desc = error reading from server: EOF" module=libcontainerd namespace=moby
+time="2026-12-04T11:57:23.751626954+08:00" level=info msg="Waiting for containerd to be ready to restart event processing" module=libcontainerd namespace=moby
+time="2026-12-04T11:57:23.752018569+08:00" level=warning msg="Error while testing if containerd API is ready" error="Canceled: grpc: the client connection is closing"
+time="2026-12-04T11:57:23.754625635+08:00" level=info msg="Daemon shutdown complete"
+time="2026-12-04T11:57:23.754639235+08:00" level=info msg="stopping event stream following graceful shutdown" error="context canceled" module=libcontainerd namespace=moby
+time="2026-12-04T11:57:23.754724097+08:00" level=warning msg="Error while testing if containerd API is ready" error="Canceled: context canceled while waiting for connections to become ready"

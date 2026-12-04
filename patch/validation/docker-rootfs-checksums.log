@@ -1,0 +1,9 @@
+../workload/zstd/input.elf: OK
+zstd/off.elf: OK
+zstd/on.elf: OK
+../workload/sqlite/input.elf: OK
+sqlite/off.elf: OK
+sqlite/on.elf: OK
+../workload/probe/input.elf: OK
+probe/off.elf: OK
+probe/on.elf: OK
