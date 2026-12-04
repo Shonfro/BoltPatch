@@ -1,1 +1,0 @@
-bin/patch-a/llvm-bolt workload/regression/route-b.elf -o results/regression/patch-a-route-b.elf --update-debug-sections --debug-loclist-failclosed --enable-bat --print-cache-metrics -v=1 

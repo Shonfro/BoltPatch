@@ -1,1 +1,0 @@
-bin/patch-a/llvm-bolt workload/clang-debug --data=profile/self-train.yaml -o results/C-patch-a.elf --reorder-blocks=ext-tsp --reorder-functions=cdsort --split-functions --split-strategy=cdsplit --split-eh --indirect-call-promotion=calls --enable-bat --update-debug-sections --print-cache-metrics -v=1 --debug-loclist-failclosed 

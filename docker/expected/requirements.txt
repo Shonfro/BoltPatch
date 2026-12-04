@@ -1,6 +1,0 @@
-LLVM llvmorg-23.1.5 / 392dfff97d29b59d77e5cac6d4b6ef2585fe7117.
-A-input is untouched. B-stock and C-patch-a use the same fixed YAML and optimization options.
-Patch A: three target lists, 12 input entries, 9 accepted inputs and 11 nonempty output intervals.
-GDB historical reference: Stock 6 correct and 2 externally blocked; Patch A 6 correct and 2 missing.
-Route B: verified cold-fragment locations, fail-closed on the deleted hot tail.
-Foreign and foreign-first: FOREIGN_FAMILY rejection. All three fixtures pass DWARF verification.

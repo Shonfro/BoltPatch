@@ -1,5 +1,0 @@
-variant	fixture	verifier	expected_signal
-patch-a	route-b	PASS	verified-fragment
-patch-a	foreign	PASS	FOREIGN_FAMILY
-patch-a	foreign-first	PASS	FOREIGN_FAMILY
-patch-a	non-sctc	PASS	no-sctc
