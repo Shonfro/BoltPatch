@@ -53,3 +53,7 @@ zstd 与 SQLite 的代码筛选分别固定 42 和 71 个函数家族，均已�
 ## 论文报告原始数据
 
 [证据索引](patch/validation/report-data/README.md)收录累计 Patch 的源码修改清单、两套负载的 Fragment 登记与父函数分类、四个 GDB 冷 PC 的完整日志入口、SQLite CU 冷范围、历史表达式拒绝、性能原始样本与置信区间，以及 Input、Stock、OFF、ON 的全量 verifier 分类。
+
+## AI使用情况
+
+使用Chatgpt讨论实验方案，辅助修订设计报告，辅助实验环境搭建
